@@ -18,7 +18,7 @@ Don't want a plugin here? Open an issue in https://github.com/vman26/deckhost-pl
 adding its id to `mirror/blocklist.json`). It is removed from the mirror, and its package deleted,
 by the next run (weekly) or at once when a maintainer runs the workflow.
 
-1899 plugins are listed from the Elgato Marketplace. 64 of 1977 plugins are copied:
+1933 plugins are listed from the Elgato Marketplace. 63 of 2011 plugins are copied:
 
 | Plugin | Author | Version | License | Source |
 |---|---|---|---|---|
@@ -55,7 +55,6 @@ by the next run (weekly) or at once when a maintainer runs the workflow.
 | Multi OBS Controller | the_ca11 | 0.2.0 | MIT | https://github.com/theca11/multi-obs-controller |
 | My IP | Nuagic | 1.3 | MIT | https://github.com/Nuagic/streamdeck-myip |
 | Obsideck | Jordan Duabe | 1.1.0 | MIT | https://github.com/j4ckofalltrades/obsideck |
-| On Air Clock | Marc Herrmann | 1.1.1 | MIT | https://github.com/wortkrieg/streamdeck-onairclock |
 | OSA Script | Gabriel Perales | 1.0.0 | MIT | https://github.com/gabrielperales/streamdeck-osascript |
 | Reminder | Vincent Courcelle | 1.0.0 | MIT | https://github.com/tubededentifrice/streamdeck-reminder |
 | Repository Watcher | Victor Grycuk | 1.1 | GPL-3.0 | https://github.com/VictorGrycuk/streamdeck-repository-watcher |
