@@ -1,0 +1,11 @@
+{
+  "id": "com.replay-buffer-pro.obs",
+  "name": "OBS Replay Buffer Pro",
+  "author": "jerptrs",
+  "description": "Toggle OBS's replay buffer and save the last 15 sec, 30 sec, 60 sec, 5 min, 15 min, 30 min or any length you choose with the Replay Buffer Pro OBS plugin — straight through OBS WebSocket, no OBS hotkeys needed. Optionally uploads clips to chibisafe and copies the link.",
+  "version": "2.1.0.0",
+  "repository": "https://github.com/jerptrs/streamdeck-replay-buffer-pro",
+  "download_url": "https://github.com/jerptrs/streamdeck-replay-buffer-pro/releases/download/v2.1.0/com.replay-buffer-pro.obs.streamDeckPlugin",
+  "sha256": "1c465d5c66893c2f6aed71622ba8069ab7770df3b9e098d07b2624f7a0f269c3",
+  "license": "MIT"
+}

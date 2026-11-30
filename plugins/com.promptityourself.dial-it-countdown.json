@@ -1,0 +1,11 @@
+{
+  "id": "com.promptityourself.dial-it-countdown",
+  "name": "Dial It Countdown",
+  "author": "Prompt It Yourself",
+  "description": "Countdown timers for the Stream Deck + dials and for ordinary keys. Tap to pause or resume, tap twice to reset, hold to put the clock right and again for the next preset — and on a dial, press to start or pause, turn to adjust by seconds, or push the dial in and turn to adjust by minutes.",
+  "version": "5.0.0.0",
+  "repository": "https://github.com/promptityourself/piy-dial-countdown",
+  "download_url": "https://github.com/promptityourself/piy-dial-countdown/releases/download/v5.0.0/com.promptityourself.dial-it-countdown.streamDeckPlugin",
+  "sha256": "3cc08c178f9e4991563608e0d3dbbcd2b49c80ea47ed3e102b15987b4072c3da",
+  "license": "MIT"
+}

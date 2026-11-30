@@ -1,0 +1,11 @@
+{
+  "id": "com.wegastudios.codex-usage",
+  "name": "Codex Usage",
+  "author": "Wega Studios",
+  "description": "Displays your Codex weekly usage limit on a Stream Deck + rotary encoder. Uses the locally installed, signed-in Codex CLI through its experimental app-server interface. Does not read or store credentials. Not affiliated with OpenAI.",
+  "version": "1.1.1.0",
+  "repository": "https://github.com/Lucxar/elgato-streamdeck-codex-usage",
+  "download_url": "https://github.com/Lucxar/elgato-streamdeck-codex-usage/releases/download/v1.1.1/com.wegastudios.codex-usage.streamDeckPlugin",
+  "sha256": "e1999b7db9b01532378d564fe242a8bcfa80c85b6966ba190cd967321db37ef3",
+  "license": "MIT"
+}

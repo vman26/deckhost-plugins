@@ -1,0 +1,11 @@
+{
+  "id": "com.christitustech.codex-status",
+  "name": "Codex Status",
+  "author": "Chris Titus Tech",
+  "description": "Monitors live local Codex sessions and displays their task state.",
+  "version": "1.0.1",
+  "repository": "https://github.com/ChrisTitusTech/streamdeck-dashboard",
+  "download_url": "https://github.com/ChrisTitusTech/streamdeck-dashboard/releases/download/v1.0.1/codex-status-v1.0.1.streamDeckPlugin",
+  "sha256": "64f23d5361621e024677c88d911ffebcc863b96de2f8c3eeb11c80132ca2222b",
+  "license": "MIT"
+}

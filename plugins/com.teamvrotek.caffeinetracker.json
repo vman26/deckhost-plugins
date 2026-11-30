@@ -1,0 +1,11 @@
+{
+  "id": "com.teamvrotek.caffeinetracker",
+  "name": "Caffeine Tracker",
+  "author": "VROTEK OÜ",
+  "description": "Caffeine Tracker tracks your caffeine intake and estimates its afterlife in your body, helping you judge whether another drink fits your planned bedtime.\n\nPress a Stream Deck key to log a drink or hold to undo the last entry. Set your drink amounts, bedtime and how quickly your body processes caffeine. A status key shows estimated caffeine remaining and when it should fall below your chosen level for sleep. You can customise drink icons and add or edit past drinks. Everything stays on your device.",
+  "version": "2.3",
+  "repository": "https://github.com/teamvrotek/caffeine-tracker",
+  "download_url": "https://github.com/teamvrotek/caffeine-tracker/releases/download/2.3/com.teamvrotek.caffeinetracker.streamDeckPlugin",
+  "sha256": "b5647741f53409bb584d16a278cf55f3c6e6c39d7ea595c64c3dea8d588d0825",
+  "license": "MIT"
+}

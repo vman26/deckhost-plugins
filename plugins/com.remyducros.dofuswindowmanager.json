@@ -1,0 +1,11 @@
+{
+  "id": "com.remyducros.dofuswindowmanager",
+  "name": "Dofus Window Manager",
+  "author": "Rémy Ducros",
+  "description": "Affiche les personnages détectés par Dofus Window Manager et permet d'activer rapidement leur fenêtre.",
+  "version": "0.8.1.0",
+  "repository": "https://github.com/Ducrosr/Dofus-Unity-Retro-Window-Manager-StreamDeck-Overlay",
+  "download_url": "https://github.com/Ducrosr/Dofus-Unity-Retro-Window-Manager-StreamDeck-Overlay/releases/download/v2.20.0-beta.6/DofusWindowManager-StreamDeck.streamDeckPlugin",
+  "sha256": "bdbb8c19511fdcd00e364e008e2a2b6f9636da03f1baa4cd82725475a184e581",
+  "license": "GPL-3.0"
+}

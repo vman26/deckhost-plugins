@@ -1,0 +1,11 @@
+{
+  "id": "com.gabe565.stopwatch",
+  "name": "Stopwatch Timekeeper",
+  "author": "Gabe Cook",
+  "description": "Stopwatch for the Stream Deck",
+  "version": "1.0.2",
+  "repository": "https://github.com/gabe565/streamdeck-stopwatch",
+  "download_url": "https://github.com/gabe565/streamdeck-stopwatch/releases/download/v1.0.2/com.gabe565.stopwatch.streamDeckPlugin",
+  "sha256": "957ea682e17636313fd3da8c2fe16008ee51b9cdf10283ef628a925b2c88decc",
+  "license": "MIT"
+}

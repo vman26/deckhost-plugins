@@ -1,0 +1,11 @@
+{
+  "id": "com.randombehavior.vjoycontrol",
+  "name": "vJoy control",
+  "author": "JeremyBeier",
+  "description": "vJoy control",
+  "version": "0.1",
+  "repository": "https://github.com/jeremybeier/StreamDeck-vJoyControl",
+  "download_url": "https://github.com/jeremybeier/StreamDeck-vJoyControl/releases/download/0.1/com.randombehavior.vjoycontrol.streamDeckPlugin",
+  "sha256": "6305251439253533dbab8221043fdf57d024b04f3a70a882975ac8f57044179f",
+  "license": "MIT"
+}

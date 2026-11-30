@@ -1,0 +1,10 @@
+{
+  "id": "de.wardogs.artillery",
+  "name": "WarDogs Artillery Calculator",
+  "author": "WarDogs",
+  "description": "Position & Ziel per Zwischenablage erfassen, Azimut & Reichweite automatisch berechnen.",
+  "version": "1.0.0",
+  "repository": "https://github.com/h04ry/Wardogs_StreamDeck",
+  "download_url": "https://github.com/h04ry/Wardogs_StreamDeck/releases/download/v1.1.0/de.wardogs.artillery.sdPlugin.zip",
+  "sha256": "ca2779362ed34280ffb9dd3c9bf8358a24de41786f735c2a00975af56ad46ee7"
+}

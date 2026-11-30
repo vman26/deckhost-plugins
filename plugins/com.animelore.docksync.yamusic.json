@@ -1,0 +1,11 @@
+{
+  "id": "com.animelore.docksync.yamusic",
+  "name": "DockSync",
+  "author": "AnimeLore",
+  "description": "DockSync это специальное расширение для управления приложением Yandex Music через плагин DockSync установленный в PulseSync",
+  "version": "0.0.1",
+  "repository": "https://github.com/AnimeLore/DockSync-MiraBox-plugin",
+  "download_url": "https://github.com/AnimeLore/DockSync-MiraBox-plugin/releases/download/v0.0.5/com.animelore.docksync.yamusic.sdPlugin.zip",
+  "sha256": "f50f70e5563997a02626c87cb9a84fd5c9b2fe22bb65866476a533a41055b652",
+  "license": "GPL-3.0"
+}

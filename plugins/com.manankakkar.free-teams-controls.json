@@ -1,0 +1,11 @@
+{
+  "id": "com.manankakkar.free-teams-controls",
+  "name": "Free Teams Controls",
+  "author": "Manan Kakkar",
+  "description": "Controls Microsoft Teams on Windows without the retired third-party API.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/kmanan/StreamDeckTeams",
+  "download_url": "https://github.com/kmanan/StreamDeckTeams/releases/download/v1.0.0/StreamDeckTeams-1.0.0.streamDeckPlugin",
+  "sha256": "97dc1e7e04210a67d409dada8fa060e7addbd2341aeb24d216d58f3f15d0877b",
+  "license": "MIT"
+}

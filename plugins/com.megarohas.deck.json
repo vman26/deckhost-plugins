@@ -1,0 +1,11 @@
+{
+  "id": "com.megarohas.deck",
+  "name": "megarohas",
+  "author": "megarohas",
+  "description": "Personal deck actions by megarohas: displays, volume, recording, gaming modes and desktop tools with live state",
+  "version": "1.5.0",
+  "repository": "https://github.com/megarohas/megarohas_deck",
+  "download_url": "https://github.com/megarohas/megarohas_deck/releases/download/v1.5.0/megarohas_deck-v1.5.0.zip",
+  "sha256": "690218d7d8bdb6597765ba4057a6ab51d57a4d108dd6433d486f7c68985b7dd1",
+  "license": "MIT"
+}

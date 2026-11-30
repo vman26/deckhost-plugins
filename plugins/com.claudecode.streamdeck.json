@@ -1,0 +1,10 @@
+{
+  "id": "com.claudecode.streamdeck",
+  "name": "Claude Code Launcher",
+  "author": "Edgar",
+  "description": "Launch Claude Code with one key: project + pinned chat.",
+  "version": "1.2.0",
+  "repository": "https://github.com/Elidder/Claude-Code-StreamDeck-Mirabox",
+  "download_url": "https://github.com/Elidder/Claude-Code-StreamDeck-Mirabox/releases/download/v1.2.0/Claude-Code-StreamDeck-Mirabox.zip",
+  "sha256": "bbddb5bf5d2b7d4b4b69ac5a911da81a91c31a9e74ea0b88fbd2af155d78b540"
+}

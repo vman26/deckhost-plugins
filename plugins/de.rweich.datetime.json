@@ -1,0 +1,11 @@
+{
+  "id": "de.rweich.datetime",
+  "name": "Datetime plugin",
+  "author": "rweich",
+  "description": "a simple datetime plugin for the elgato streamdeck",
+  "version": "2.1.1",
+  "repository": "https://github.com/rweich/streamdeck-datetime",
+  "download_url": "https://github.com/rweich/streamdeck-datetime/releases/download/v2.1.1/de.rweich.datetime.streamDeckPlugin",
+  "sha256": "1ee8cfdf873b881890b31e16f5d31298eb84c27ec98156cf4550938355182559",
+  "license": "MIT"
+}

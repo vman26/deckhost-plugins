@@ -1,0 +1,11 @@
+{
+  "id": "dev.flowingspdg.atem",
+  "name": "BMD ATEM [FlowingSPDG]",
+  "author": "Shugo Kawamura",
+  "description": "BMD ATEM",
+  "version": "0.1.0",
+  "repository": "https://github.com/FlowingSPDG/std-atem",
+  "download_url": "https://github.com/FlowingSPDG/std-atem/releases/download/v0.1.0/dev.flowingspdg.atem.streamDeckPlugin",
+  "sha256": "5ea860eeb4216fbee9dbb6cb800a02fb027a636c0d2e0f834ba7714b29768ddb",
+  "license": "MIT"
+}

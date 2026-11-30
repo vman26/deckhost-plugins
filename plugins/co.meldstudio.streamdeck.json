@@ -1,0 +1,11 @@
+{
+  "id": "co.meldstudio.streamdeck",
+  "name": "Meld Studio",
+  "author": "MeldStudio",
+  "description": "Control Meld Studio.",
+  "version": "0.2.0",
+  "repository": "https://github.com/MeldStudio/streamdeck",
+  "download_url": "https://github.com/MeldStudio/streamdeck/releases/download/v0.2.0/co.meldstudio.streamdeck.streamDeckPlugin",
+  "sha256": "05bf2f9403fa8784d3dc3c99c1b47b945a1acef37cc124d58ed3788956d8ba1d",
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "de.nichtlegacy.ilovemusic",
+  "name": "ILoveMusic",
+  "author": "nichtlegacy",
+  "description": "Remote-control the ILoveMusic macOS menubar app: playback, channel selection, live now-playing artwork, and app volume controls.",
+  "version": "0.1.1.0",
+  "repository": "https://github.com/nichtlegacy/ilovemusic-streamdeck",
+  "download_url": "https://github.com/nichtlegacy/ilovemusic-streamdeck/releases/download/v0.1.1/de.nichtlegacy.ilovemusic.streamDeckPlugin",
+  "sha256": "3875b3dfd9f5873e9659a33091b1c3515e054635bb3f7215ff7ca4289824cf86",
+  "license": "MIT"
+}

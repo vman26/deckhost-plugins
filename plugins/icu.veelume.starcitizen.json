@@ -1,0 +1,10 @@
+{
+  "id": "icu.veelume.starcitizen",
+  "name": "Star Citizen Tools",
+  "author": "Veelume",
+  "description": "Bridge Star Citizen keybindings with Stream Deck hardware",
+  "version": "0.3.0.6",
+  "repository": "https://github.com/VeeLume/streamdeck-starcitizen",
+  "download_url": "https://github.com/VeeLume/streamdeck-starcitizen/releases/download/v0.3.0/icu.veelume.starcitizen.streamDeckPlugin",
+  "sha256": "1a92801f304a89742243aa98356429f9947b46ce09d32acae4a1adcb0129b0eb"
+}

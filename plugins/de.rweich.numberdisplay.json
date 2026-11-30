@@ -1,0 +1,11 @@
+{
+  "id": "de.rweich.numberdisplay",
+  "name": "Numberdisplay (TS)",
+  "author": "rweich",
+  "description": "Example plugin to increment and display numbers using the streamdeck-ts-template",
+  "version": "2.1.2",
+  "repository": "https://github.com/rweich/streamdeck-ts-numberdisplay",
+  "download_url": "https://github.com/rweich/streamdeck-ts-numberdisplay/releases/download/v2.1.2/de.rweich.numberdisplay.streamDeckPlugin",
+  "sha256": "49192141f5be89e7a3aaae1e4130cc235847ca6b82ab87bd3a2fdd0fba4aae49",
+  "license": "MIT"
+}

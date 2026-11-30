@@ -1,0 +1,11 @@
+{
+  "id": "dev.theca11.multiobs",
+  "name": "Multi OBS Controller",
+  "author": "the_ca11",
+  "description": "Control one or multiple OBS Studio instances at the same time. Easily keep them synchronized or manage them individually. Stream, record, set current scene, toggle source visibility, mute audio, trigger hotkeys and much more. Advanced actions support any OBS Websockets protocol request.",
+  "version": "0.8.2",
+  "repository": "https://github.com/theca11/multi-obs-controller",
+  "download_url": "https://github.com/theca11/multi-obs-controller/releases/download/v0.8.2/Multi-OBS-Controller-Plugin-v0.8.2.streamDeckPlugin",
+  "sha256": "2a182fe3900f77714afc7be23a91597a6607d8ac88ac56d8e55953cabfb39e74",
+  "license": "MIT"
+}

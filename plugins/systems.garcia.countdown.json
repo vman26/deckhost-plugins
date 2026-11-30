@@ -1,0 +1,11 @@
+{
+  "id": "systems.garcia.countdown",
+  "name": "Countdown",
+  "author": "NyleGarcia",
+  "description": "Countdown timer, countdown to a date or daily time, stopwatch with laps, and pomodoro, with progress ring, snooze, sound and desktop notifications.",
+  "version": "0.3.0",
+  "repository": "https://github.com/NyleGarcia/countdown-opendeck",
+  "download_url": "https://github.com/NyleGarcia/countdown-opendeck/releases/download/v0.3.0/countdown-opendeck-0.3.0.zip",
+  "sha256": "5cf131884751d934ebade2148246e43620f0b74b5d0b4792cc8a6e08a8e9ee8d",
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "com.judd1.yandex_music",
+  "name": "Интеграция с Яндекс Музыкой",
+  "author": "judd1",
+  "description": "Интеграция с Яндекс Музыкой. Управляйте воспроизведением и получайте актуальную информацию в реальном времени прямо на вашем Stream Deck. Требуется подписка Яндекс Плюс.\r\nПомощь и контакты: https://github.com/Judd1zzz/yandex-music-streamdeck/issues.",
+  "version": "2.5.0",
+  "repository": "https://github.com/Judd1zzz/yandex-music-streamdeck",
+  "download_url": "https://github.com/Judd1zzz/yandex-music-streamdeck/releases/download/v2.5.0/YandexMusicPlugin-darwin-2.5.0.zip",
+  "sha256": "0b30178611ce486563e34c1053c7f2c11eab6e0f353fb8f893c2f818dd1cfc73"
+}

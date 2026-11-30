@@ -1,0 +1,10 @@
+{
+  "id": "com.skulldorom.bluetoothbattery",
+  "name": "Bluetooth Battery [Skulldorom]",
+  "author": "skulldorom",
+  "description": "Gets the battery for bluetooth devices in tandem with Bluetooth battery monitor",
+  "version": "2.9.0.0",
+  "repository": "https://github.com/Skulldorom/Bluetooth-Battery-Streamdeck",
+  "download_url": "https://github.com/Skulldorom/Bluetooth-Battery-Streamdeck/releases/download/V2.9/com.skulldorom.bluetoothbattery.streamDeckPlugin",
+  "sha256": "6570462b9a67e5187709279f0ba9476eb4a8e6c3990aafbdd14c14230d992c2f"
+}

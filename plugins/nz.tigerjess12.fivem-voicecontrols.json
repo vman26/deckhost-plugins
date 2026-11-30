@@ -1,0 +1,11 @@
+{
+  "id": "nz.tigerjess12.fivem-voicecontrols",
+  "name": "FiveM-VoiceControls",
+  "author": "tigerjess12",
+  "description": "Control FiveM commands with your voice.",
+  "version": "1.2.1.0",
+  "repository": "https://github.com/tigerjess12/fivem-voicecontrols",
+  "download_url": "https://github.com/tigerjess12/fivem-voicecontrols/releases/download/v1.2.2/fivem-voicecontrols-full.streamDeckPlugin",
+  "sha256": "6b330f55f7d4dd7500c349979930d8554ea2406f92833726d14ff2accc252ae2",
+  "license": "MIT"
+}
