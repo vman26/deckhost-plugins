@@ -1,0 +1,11 @@
+{
+  "id": "com.joern-arne.nagios",
+  "name": "Status Monitor for Nagios",
+  "author": "Joern-Arne",
+  "description": "Show Nagios host and service status on buttons",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/joern-arne/nagios-streamdeck-plugin",
+  "download_url": "https://github.com/joern-arne/nagios-streamdeck-plugin/releases/download/v1.0.0.0/com.joern-arne.nagios.streamDeckPlugin",
+  "sha256": "696b1cec411935cdec97b3d0b9676b2467757e2e823d4f52514868566adfa340",
+  "license": "MIT"
+}

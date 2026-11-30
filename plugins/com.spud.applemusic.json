@@ -1,0 +1,11 @@
+{
+  "id": "com.spud.applemusic",
+  "name": "Controls for Apple Music",
+  "author": "Spud",
+  "description": "Unofficial. Control Apple Music on Windows from Stream Deck. Play, pause, skip, shuffle, repeat, show the current song, and use Stream Deck+ dials for volume and scrubbing. Not affiliated with Apple.",
+  "version": "1.1.1.0",
+  "repository": "https://github.com/jeremyp15/streamdeck-apple-music",
+  "download_url": "https://github.com/jeremyp15/streamdeck-apple-music/releases/download/v1.1.1/com.spud.applemusic.streamDeckPlugin",
+  "sha256": "41ea9b9ef3ce844d245f22ecfe894068b08e3b31ec59c1d2a8ca797124d29d8c",
+  "license": "MIT"
+}

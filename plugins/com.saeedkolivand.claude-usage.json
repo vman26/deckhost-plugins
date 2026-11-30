@@ -1,0 +1,11 @@
+{
+  "id": "com.saeedkolivand.claude-usage",
+  "name": "AI Coding Usage Meter",
+  "author": "Saeed Kolivand",
+  "description": "Shows AI coding usage on Stream Deck keys: live session (5h) & weekly (7d) limits, plus tokens and cost parsed from local logs. Works with Claude Code. Windows + macOS.",
+  "version": "1.15.4.0",
+  "repository": "https://github.com/saeedkolivand/claude-usage-streamdeck-plugin",
+  "download_url": "https://github.com/saeedkolivand/claude-usage-streamdeck-plugin/releases/download/v1.15.4/com.saeedkolivand.claude-usage.streamDeckPlugin",
+  "sha256": "82cf9b1480d4aa3ed7dc0ab05e6435493be89919ebe4b20ccf0b7a8b423d8ff0",
+  "license": "MIT"
+}

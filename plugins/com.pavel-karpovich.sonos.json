@@ -1,0 +1,10 @@
+{
+  "id": "com.pavel-karpovich.sonos",
+  "name": "sonos",
+  "author": "Pavel Karpovich",
+  "description": "Plugin to control sonos speaker",
+  "version": "1.3.0.0",
+  "repository": "https://github.com/pkarpovich/streamdeck-sonos",
+  "download_url": "https://github.com/pkarpovich/streamdeck-sonos/releases/download/v1.3.0/com.pavel-karpovich.sonos.streamDeckPlugin",
+  "sha256": "54aa8092c55692875a393d52b66761a703a0da849b094fc2362e2e75a04c192f"
+}

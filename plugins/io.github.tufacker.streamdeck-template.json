@@ -1,0 +1,11 @@
+{
+  "id": "io.github.tufacker.streamdeck-template",
+  "name": "Stream Deck Template",
+  "author": "tufacker",
+  "description": "Starter plugin: a key with a settings panel and a Stream Deck + dial with touch strip.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/tufacker/streamdeck-plugin-template",
+  "download_url": "https://github.com/tufacker/streamdeck-plugin-template/releases/download/v1.0.0/StreamDeck-Template.streamDeckPlugin",
+  "sha256": "f0197dcc611b01d8dff8db1301efe8880ef01d8108db9a9d96f3e355e54add0a",
+  "license": "MIT"
+}

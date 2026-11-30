@@ -1,0 +1,10 @@
+{
+  "id": "com.tdharris.proxy-toggle",
+  "name": "Proxy Toggle",
+  "author": "tdharris",
+  "description": "Toggle the Windows Proxy Settings ON and OFF.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/tdharris/streamdeck-proxy-toggle",
+  "download_url": "https://github.com/tdharris/streamdeck-proxy-toggle/releases/download/v1.0.0/com.tdharris.proxy-toggle.streamDeckPlugin",
+  "sha256": "e2ec3c0aecef201a4afcd3a5284dfa554cdb11cea15f20d4d2bf080126ff972d"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "com.4xsdev.genetec-sd",
+  "name": "Deck for Genetec Security Desk",
+  "author": "Pavel Kotyza",
+  "description": "Genetec Security Desk's keyboard shortcuts on Stream Deck keys: play / pause, frame step, rewind / forward, bookmarks, instant replay, live / playback, alarm acknowledge and snooze, tile navigation and patterns, PTZ and presets, door unlock, hot actions — plus any entity by logical ID. Windows natively; on a Mac through Parallels, VMware or Remote Desktop. Ready-made profiles for Stream Deck, Mini and XL. Independent project, not affiliated with Genetec Inc. or Elgato. https://www.4xs.dev",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/kotyzap/Stream-Deck-Genetec-Plugin",
+  "download_url": "https://github.com/kotyzap/Stream-Deck-Genetec-Plugin/releases/download/v1.0.0/com.4xsdev.genetec-sd-kofi.streamDeckPlugin",
+  "sha256": "971c2238a8daa29f5fac194fa98ed33d93c6ee16a1ff7a70e25b58a8e6390732",
+  "license": "MIT"
+}

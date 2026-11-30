@@ -1,0 +1,11 @@
+{
+  "id": "com.wayzeer.claude-approve",
+  "name": "Claude Code Approve",
+  "author": "wayzeer",
+  "description": "Approve or deny Claude Code permission prompts from your Stream Deck.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/wayzeer/claude-code-streamdeck-approve",
+  "download_url": "https://github.com/wayzeer/claude-code-streamdeck-approve/releases/download/v1.0.0/com.wayzeer.claude-approve.streamDeckPlugin",
+  "sha256": "4bb09b8dc8029ed1d01ff4daff5842c582dd55f137318b3c61e00cd28440da8a",
+  "license": "MIT"
+}

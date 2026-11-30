@@ -1,0 +1,10 @@
+{
+  "id": "com.jeroen.beedeck",
+  "name": "beedeck",
+  "author": "Jeroen",
+  "description": "MusicBee now-playing info and control for Stream Deck",
+  "version": "1.1.0.0",
+  "repository": "https://github.com/johnEcash/beedeck",
+  "download_url": "https://github.com/johnEcash/beedeck/releases/download/Beta1/com.jeroen.beedeck.streamDeckPlugin",
+  "sha256": "4156735ae9cab9874f2a776969cb84aff0066309fea1501420de6cbcaa64d633"
+}
