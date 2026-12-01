@@ -155,7 +155,7 @@
   },
   "com.ags.info_clock": {
    "source": "openaction",
-   "version": "https://github.com/AlexGdevGT/infobar_clock/releases/download/v1.0.9/com.ags.info_clock.streamDeckPlugin",
+   "version": "https://github.com/AlexGdevGT/infobar_clock/releases/download/v1.0.10/com.ags.info_clock.streamDeckPlugin",
    "platforms": [
     "windows",
     "macos",
@@ -954,7 +954,7 @@
   },
   "com.emaspa.openxlr": {
    "source": "openaction",
-   "version": "https://github.com/emaspa/openxlr/releases/download/v0.9.4/com.emaspa.openxlr.sdPlugin.zip",
+   "version": "https://github.com/emaspa/openxlr/releases/download/v0.9.6/com.emaspa.openxlr.sdPlugin.zip",
    "platforms": [
     "linux"
    ]
@@ -3605,7 +3605,7 @@
   },
   "systems.garcia.countdown": {
    "source": "openaction",
-   "version": "https://github.com/NyleGarcia/countdown-opendeck/releases/download/v0.2.0/countdown-opendeck-0.2.0.zip",
+   "version": "https://github.com/NyleGarcia/countdown-opendeck/releases/download/v0.3.0/countdown-opendeck-0.3.0.zip",
    "platforms": [
     "linux"
    ]
@@ -3619,14 +3619,14 @@
   },
   "systems.garcia.gsr": {
    "source": "openaction",
-   "version": "https://github.com/NyleGarcia/gpu-screen-recorder-opendeck/releases/download/v2.0.0/gpu-screen-recorder-opendeck-2.0.0.zip",
+   "version": "https://github.com/NyleGarcia/gpu-screen-recorder-opendeck/releases/download/v2.1.0/gpu-screen-recorder-opendeck-2.1.0.zip",
    "platforms": [
     "linux"
    ]
   },
   "systems.garcia.openwave": {
    "source": "openaction",
-   "version": "https://github.com/NyleGarcia/openwave-opendeck/releases/download/v1.0.1/openwave-opendeck-1.0.1.zip",
+   "version": "https://github.com/NyleGarcia/openwave-opendeck/releases/download/v1.2.0/openwave-opendeck-1.2.0.zip",
    "platforms": [
     "linux"
    ]
