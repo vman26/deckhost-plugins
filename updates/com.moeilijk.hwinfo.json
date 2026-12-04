@@ -1,0 +1,9 @@
+{
+  "id": "com.moeilijk.hwinfo",
+  "version": "3.2.0.0",
+  "download_url": "https://github.com/moeilijk/hwinfo-streamdeck/releases/download/v3.2.0/com.moeilijk.hwinfo-3.2.0.streamDeckPlugin",
+  "sha256": "2b778e63ebbc7c01c8a699e7b2b9071fd2cebe65a86552d45e6f4f08a2cf1598",
+  "name": "HWiNFO",
+  "author": "moeilijk",
+  "description": "Display hardware sensor readings from HWiNFO64 (shared memory). Not affiliated with HWiNFO64; see https://www.hwinfo.com"
+}
