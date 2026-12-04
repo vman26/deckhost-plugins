@@ -1,8 +1,8 @@
 {
   "id": "com.edenmichal.musicdeck",
-  "version": "0.12.1.0",
-  "download_url": "https://github.com/EdenMichal/music-deck/releases/download/v1.3.1/com.edenmichal.musicdeck.streamDeckPlugin",
-  "sha256": "b434c03ddaf721ab85e980703cb067ca537be476fa727c57a4cf30d6cd75daa5",
+  "version": "0.12.2.0",
+  "download_url": "https://github.com/EdenMichal/music-deck/releases/download/v1.7.1/com.edenmichal.musicdeck.streamDeckPlugin",
+  "sha256": "5fee3a75b4cf03c605c03aac111bfb64315be32a4ba0309850e5915eade758c5",
   "name": "Music Deck",
   "author": "EdenMichal",
   "description": "Crossfade two music decks, switch track cues, ride the ambient level and fire SFX in Foundry VTT from your Stream Deck+."

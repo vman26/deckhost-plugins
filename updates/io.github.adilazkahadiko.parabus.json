@@ -1,0 +1,9 @@
+{
+  "id": "io.github.adilazkahadiko.parabus",
+  "version": "0.2.0.0",
+  "download_url": "https://github.com/adilazkahadiko/ParaBus-StreamDeck/releases/download/v0.2.0/io.github.adilazkahadiko.parabus.streamDeckPlugin",
+  "sha256": "65924c266bca0f25f3d12c385c90fec76a556da588412ffb5e8b56ef5120a247",
+  "name": "ParaBus",
+  "author": "adilazkahadiko",
+  "description": "Local and authenticated LAN buttons for ParaBus external control API v1."
+}
