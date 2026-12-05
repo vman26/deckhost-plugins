@@ -1,8 +1,8 @@
 {
   "id": "com.niklas970.faderust",
-  "version": "0.3.8.0",
-  "download_url": "https://github.com/Niklas970/faderust/releases/download/v0.8.8/com.niklas970.faderust.streamDeckPlugin",
-  "sha256": "aad50edad01595286f5131931ed91a590bb40e5b841b1542d170d82699ca763a",
+  "version": "0.3.10.0",
+  "download_url": "https://github.com/Niklas970/Faderust/releases/download/v0.8.9/com.niklas970.faderust.streamDeckPlugin",
+  "sha256": "a6d08162b61a8d7b693b22993b766a5043b1138a8196ea160224f1a60dcd4f9f",
   "name": "Faderust",
   "author": "Niklas970",
   "description": "Steuert den Faderust-Mixer: Fader, Stummschalten, Presets und Windows-Standardgeräte."
