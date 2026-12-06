@@ -1,0 +1,9 @@
+{
+  "id": "com.tj.livenbascores",
+  "version": "1.2.0.0",
+  "download_url": "https://github.com/ThatSportsGamer/live-nba-scores-for-stream-deck/releases/download/v1.2.0.0/Live.NBA.Scores.streamDeckPlugin",
+  "sha256": "c77b17008f7cf50474d33c0920efd4edcc4bc4ee84b23aeb7d056e9ce8651208",
+  "name": "Live NBA Scores",
+  "author": "T.J. Lauerman aka ThatSportsGamer",
+  "description": "Shows live NBA, WNBA, G League, and Division I men's and women's college basketball scores on your Stream Deck. Track one team per key, or lay out today's games with the Scoreboard action — score, quarter, clock and lead changes at a glance."
+}
