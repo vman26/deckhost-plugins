@@ -1,8 +1,8 @@
 {
   "id": "com.fcannizzaro.hoyodeck",
-  "version": "1.1.0.3",
-  "download_url": "https://github.com/fcannizzaro/hoyodeck/releases/download/v1.1.0.3/com.fcannizzaro.hoyodeck.streamDeckPlugin",
-  "sha256": "0c19bbcccf4de86b29589a4c9fe6e743cb40fd8087efe39673cb9cc9254e3deb",
+  "version": "1.1.0.4",
+  "download_url": "https://github.com/fcannizzaro/hoyodeck/releases/download/v1.1.0.4/com.fcannizzaro.hoyodeck.streamDeckPlugin",
+  "sha256": "57945f2d90dfe1f1c087a7e9c7c95e66e533e129606351e4edd5cd6f34d48e11",
   "name": "HoYo Deck",
   "author": "fcannizzaro",
   "description": "HoYoverse games utilities for Stream Deck (Genshin Impact, Honkai: Star Rail and Zenless Zone Zero)"
