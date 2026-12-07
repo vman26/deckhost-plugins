@@ -18,7 +18,7 @@ Don't want a plugin here? Open an issue in https://github.com/vman26/deckhost-pl
 adding its id to `mirror/blocklist.json`). It is removed from the mirror, and its package deleted,
 by the next run (weekly) or at once when a maintainer runs the workflow.
 
-1933 plugins are listed from the Elgato Marketplace. 63 of 2011 plugins are copied:
+1997 plugins are listed from the Elgato Marketplace. 63 of 2076 plugins are copied:
 
 | Plugin | Author | Version | License | Source |
 |---|---|---|---|---|
