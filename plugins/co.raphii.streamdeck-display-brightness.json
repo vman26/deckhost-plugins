@@ -1,0 +1,11 @@
+{
+  "id": "co.raphii.streamdeck-display-brightness",
+  "name": "Display Brightness Control",
+  "author": "Raphiiko",
+  "description": "Control display brightness and contrast via DDC/CI",
+  "version": "1.1.0.0",
+  "repository": "https://github.com/Raphiiko/streamdeck-display-brightness",
+  "download_url": "https://github.com/Raphiiko/streamdeck-display-brightness/releases/download/v1.1.0.0/co.raphii.streamdeck-display-brightness.streamDeckPlugin",
+  "sha256": "18b66ba8f9b9a60602ec558c16e253a5dd72c79e49eb8dd832f2ff9e58013978",
+  "license": "MIT"
+}

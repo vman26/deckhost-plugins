@@ -1,0 +1,11 @@
+{
+  "id": "com.nocture.bitbucketprvitals",
+  "name": "PR Vitals for Bitbucket",
+  "author": "Nocture",
+  "description": "Your open Bitbucket pull requests on Stream Deck keys: pipeline, review and Jira ticket at a glance.",
+  "version": "0.3.0.0",
+  "repository": "https://github.com/Nocture/bitbucket-pr-vitals-streamdeck",
+  "download_url": "https://github.com/Nocture/bitbucket-pr-vitals-streamdeck/releases/download/v0.3.0/com.nocture.bitbucketprvitals.streamDeckPlugin",
+  "sha256": "6d31a319f186e3cce2661134d23036d2a9fc51f9b67aba9fd6f95d50dd3d360c",
+  "license": "MIT"
+}

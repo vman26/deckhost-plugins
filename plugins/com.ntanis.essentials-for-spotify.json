@@ -1,0 +1,10 @@
+{
+  "id": "com.ntanis.essentials-for-spotify",
+  "name": "Essentials for Spotify",
+  "author": "Ntanis",
+  "description": "Effortlessly control your Spotify through your Elgato Stream Deck. A Spotify Premium account is required to use the full functionality of this plugin.",
+  "version": "1.2.0.0",
+  "repository": "https://github.com/ntanis-dev/essentials-for-spotify",
+  "download_url": "https://github.com/ntanis-dev/essentials-for-spotify/releases/download/v1.2.0.0/com.ntanis.essentials-for-spotify.streamDeckPlugin",
+  "sha256": "9e889a573a784f62e636d06a6e6f531e441322e3066935c6096e8080aba8e552"
+}

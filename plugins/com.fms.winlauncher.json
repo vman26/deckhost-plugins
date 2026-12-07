@@ -1,0 +1,11 @@
+{
+  "id": "com.fms.winlauncher",
+  "name": "Windows App Launcher",
+  "author": "FMS",
+  "description": "Launch Windows programs and shortcuts with a visual picker.",
+  "version": "1.1.1",
+  "repository": "https://github.com/Fractured-Mesh-Studios/winLauncher",
+  "download_url": "https://github.com/Fractured-Mesh-Studios/winLauncher/releases/download/1.1.1/com.fms.winlauncher.sdPlugin.zip",
+  "sha256": "cd14f7503c60288eac06ec23ae6d3fa300e521bd9efab4ad69e0a936334aac23",
+  "license": "GPL-3.0"
+}

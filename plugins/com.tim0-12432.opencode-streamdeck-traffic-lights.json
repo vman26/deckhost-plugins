@@ -1,0 +1,11 @@
+{
+  "id": "com.tim0-12432.opencode-streamdeck-traffic-lights",
+  "name": "OpenCode StreamDeck Traffic Lights",
+  "author": "tim0-12432",
+  "description": "Mirrors your OpenCode agent's status to a Stream Deck key: green when idle, yellow when it needs your input, red while it works.",
+  "version": "1.0.6.0",
+  "repository": "https://github.com/tim0-12432/opencode-streamdeck-traffic-lights",
+  "download_url": "https://github.com/tim0-12432/opencode-streamdeck-traffic-lights/releases/download/v1.0.6/com.tim0-12432.opencode-streamdeck-traffic-lights.streamDeckPlugin",
+  "sha256": "dd21c07c8407d48856c0df9363db63504bc138215514b792c39d68cfb1431d98",
+  "license": "MIT"
+}

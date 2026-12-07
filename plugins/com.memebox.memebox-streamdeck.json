@@ -1,0 +1,11 @@
+{
+  "id": "com.memebox.memebox-streamdeck",
+  "name": "MemeBox",
+  "author": "negue",
+  "description": "Trigger actions of MemeBox",
+  "version": "1.0.0",
+  "repository": "https://github.com/negue/meme-box",
+  "download_url": "https://github.com/negue/meme-box/releases/download/2025.1_draft/com.memebox.memebox-streamdeck.streamDeckPlugin",
+  "sha256": "87b795fad8d29dea81eff92ad25f20851e6fe13833eda23bed12f5855f2a20d9",
+  "license": "AGPL-3.0"
+}

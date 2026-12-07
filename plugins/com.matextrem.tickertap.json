@@ -1,0 +1,11 @@
+{
+  "id": "com.matextrem.tickertap",
+  "name": "Tickertap",
+  "author": "Mati Dastugue",
+  "description": "A Stream Deck plugin to visualize real-time asset values",
+  "version": "1.13.1.0",
+  "repository": "https://github.com/matextrem/streamdeck-tickertap",
+  "download_url": "https://github.com/matextrem/streamdeck-tickertap/releases/download/v1.13.1/com.matextrem.tickertap.streamDeckPlugin",
+  "sha256": "07f33d54bca7c410887cf4ace3ecce0734a207fc0fa846216759cf769dd42610",
+  "license": "MIT"
+}

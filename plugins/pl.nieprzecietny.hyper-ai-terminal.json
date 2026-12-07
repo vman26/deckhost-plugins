@@ -1,0 +1,11 @@
+{
+  "id": "pl.nieprzecietny.hyper-ai-terminal",
+  "name": "Hyper AI Terminal",
+  "author": "nieprzecietny",
+  "description": "See every Claude Code and Codex session running in Windows Terminal on your Stream Deck +, get alerted the moment one needs you, and approve, deny, interrupt or dictate from the deck.",
+  "version": "0.1.3.0",
+  "repository": "https://github.com/nieprzecietny/hyper-ai-terminal",
+  "download_url": "https://github.com/nieprzecietny/hyper-ai-terminal/releases/download/v0.1.3/pl.nieprzecietny.hyper-ai-terminal.streamDeckPlugin",
+  "sha256": "406cef1a30312440324bca941582e28a05285c9717cf9a5081db896b50a2801f",
+  "license": "Apache-2.0"
+}

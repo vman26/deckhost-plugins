@@ -1,0 +1,10 @@
+{
+  "id": "com.mcczarny.outlookunreadcounter",
+  "name": "Outlook Unread Counter",
+  "author": "Maciej Czarnecki",
+  "description": "Windows Outlook unread messages counter.",
+  "version": "0.2.0",
+  "repository": "https://github.com/McCzarny/OutlookUnreadCounter",
+  "download_url": "https://github.com/McCzarny/OutlookUnreadCounter/releases/download/v0.2.0/com.mcczarny.outlookunreadcounter.streamDeckPlugin",
+  "sha256": "d75af3eb5a8b8998c16a016738a5a032c1a21fc391d8c1aeb2118e829b122c59"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "com.matmolni.herdrdeck",
+  "name": "Herdr Deck",
+  "author": "Máté Molnár",
+  "description": "Your Herdr coding agents on Stream Deck keys: which are blocked, erroring, working, busy with sub-agents, or finished with a turn you have not seen yet. Press a key to jump to that agent, filter the deck by Herdr space in its own colours, and send commands or key presses without leaving what you are doing. Built on herdr-core (hc) and the Herdr desktop app.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/matmolni/herdr-deck",
+  "download_url": "https://github.com/matmolni/herdr-deck/releases/download/v1.0.0/HerdrDeck.streamDeckPlugin",
+  "sha256": "1cafe0f09f7b62c2c36f939e4fe1b3ce1cb1915e562ada0219d5869a97ed5616",
+  "license": "Apache-2.0"
+}

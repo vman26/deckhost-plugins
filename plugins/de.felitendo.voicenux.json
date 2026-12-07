@@ -1,0 +1,11 @@
+{
+  "id": "de.felitendo.voicenux",
+  "name": "Voicenux",
+  "author": "Felitendo",
+  "description": "Control the Voicenux voice changer from OpenDeck: voices with their pictures, the soundboard, mute, push to talk and push to change your voice.",
+  "version": "0.4.0",
+  "repository": "https://github.com/voicenux/voicenux-plugin",
+  "download_url": "https://github.com/voicenux/voicenux-plugin/releases/download/v0.4.0/Voicenux-v0.4.0.streamDeckPlugin",
+  "sha256": "36b690872eda4ded6e0f9b0ad1c0658a95fc59c74a3c92ad962a8eeb28cf36e2",
+  "license": "BSD-3-Clause"
+}

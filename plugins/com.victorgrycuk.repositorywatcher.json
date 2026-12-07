@@ -1,0 +1,11 @@
+{
+  "id": "com.victorgrycuk.repositorywatcher",
+  "name": "Repository Watcher",
+  "author": "Victor Grycuk",
+  "description": "Periodically checks a GitHub repository, and shows the count of issues or pull requests that meet certain criteria.",
+  "version": "1.1",
+  "repository": "https://github.com/VictorGrycuk/streamdeck-repository-watcher",
+  "download_url": "https://github.com/VictorGrycuk/streamdeck-repository-watcher/releases/download/v1.1/com.victorgrycuk.repositorywatcher.streamDeckPlugin",
+  "sha256": "4cb8a85f5890c9fc31ba4987b8bfddfe4f25310d149cf3f8e9f6890220416d13",
+  "license": "GPL-3.0"
+}

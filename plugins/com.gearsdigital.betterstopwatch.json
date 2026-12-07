@@ -1,0 +1,10 @@
+{
+  "id": "com.gearsdigital.betterstopwatch",
+  "name": "Better Stopwatch",
+  "author": "Steffen Giers",
+  "description": "An enhanced stopwatch with start/stop and reset functionality. Each key runs independently.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/gearsdigital/stream-deck-better-stopwatch",
+  "download_url": "https://github.com/gearsdigital/stream-deck-better-stopwatch/releases/download/v1.0.0/com.gearsdigital.betterstopwatch.streamDeckPlugin",
+  "sha256": "da39c27f1fa1450a957b29fe9659ba9848f248cab04f7e763baed2de4c8e63c6"
+}

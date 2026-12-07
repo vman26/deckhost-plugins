@@ -1,0 +1,11 @@
+{
+  "id": "com.gabe565.nightscout",
+  "name": "Nightscout",
+  "author": "Gabe Cook",
+  "description": "Nightscout for the Stream Deck",
+  "version": "1.1.0",
+  "repository": "https://github.com/gabe565/streamdeck-nightscout",
+  "download_url": "https://github.com/gabe565/streamdeck-nightscout/releases/download/v1.1.0/com.gabe565.nightscout.streamDeckPlugin",
+  "sha256": "c36505e435dd4d4298830c2368d353a18dec365aa66e6b300b8caffb42cbdef8",
+  "license": "MIT"
+}

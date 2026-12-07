@@ -1,0 +1,11 @@
+{
+  "id": "com.alexanderdalesio.focusrite-control",
+  "name": "Focusrite Control",
+  "author": "alexanderdalesio",
+  "description": "Control one or more Scarlett interfaces through saved local or network Focusrite APIs.",
+  "version": "1.1.4.0",
+  "repository": "https://github.com/alexanderdalesio/focusrite-control-stream-deck",
+  "download_url": "https://github.com/alexanderdalesio/focusrite-control-stream-deck/releases/download/v1.1.4/com.alexanderdalesio.focusrite-control.streamDeckPlugin",
+  "sha256": "18394ed62ad70f5aa03633ac8ad6c865d737661db52e54bf35188c0d3c4380e9",
+  "license": "MIT"
+}

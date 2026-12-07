@@ -1,0 +1,10 @@
+{
+  "id": "com.elgato.ffxivoceanfishing",
+  "name": "FFXIV Ocean Fishing Tracker",
+  "author": "Momoko tomoko",
+  "description": "Displays timers for FFXIV Ocean Fishing windows.",
+  "version": "2.03",
+  "repository": "https://github.com/momokotomoko/ffxivStreamDeckOceanFishingPlugin",
+  "download_url": "https://github.com/momokotomoko/ffxivStreamDeckOceanFishingPlugin/releases/download/v2.10/com.elgato.ffxivoceanfishing.streamDeckPlugin",
+  "sha256": "ff423141801fefa0907a47e14e6ba3be8fd82a698256c2cb4ddaa6b1bf18da7f"
+}

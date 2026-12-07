@@ -1,0 +1,11 @@
+{
+  "id": "com.local.cockpitdeck",
+  "name": "Cockpit Deck",
+  "author": "Local",
+  "description": "Live cockpit keys for Microsoft Flight Simulator 2024 (SimConnect) and a telemetry dash for Forza Horizon 6.",
+  "version": "1.2.3.0",
+  "repository": "https://github.com/PantMSO/cockpit-deck",
+  "download_url": "https://github.com/PantMSO/cockpit-deck/releases/download/v1.2.3/com.local.cockpitdeck.streamDeckPlugin",
+  "sha256": "081c20b3b5b128f87fe381e0b8d104cfe7e8c179e7cc581913710f6778efcc6f",
+  "license": "GPL-3.0"
+}
