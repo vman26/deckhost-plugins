@@ -1,0 +1,11 @@
+{
+  "id": "com.freak4pc.super-engineering",
+  "name": "super.engineering",
+  "author": "Shai Mishali",
+  "description": "Browse, activate, and safely remove super.engineering sessions from Stream Deck app devices with LCD keys.",
+  "version": "1.0.1.0",
+  "repository": "https://github.com/freak4pc/streamdeck-super-engineering",
+  "download_url": "https://github.com/freak4pc/streamdeck-super-engineering/releases/download/v1.0.1/com.freak4pc.super-engineering.streamDeckPlugin",
+  "sha256": "0f20f3808be358923f5d08fdc9de94405fcbf5819fedf4d2c6d77f7435e2ab7c",
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "dev.mdawson.agh",
+  "name": "AdGuard Home",
+  "author": "Matt Dawson",
+  "description": "Monitor and Control your AdGuard Home server from your Stream Deck",
+  "version": "0.1.0",
+  "repository": "https://github.com/mdawsonuk/streamdeck-agh",
+  "download_url": "https://github.com/mdawsonuk/streamdeck-agh/releases/download/v0.2.1/dev.mdawson.agh.streamDeckPlugin",
+  "sha256": "7df235e5f4dc4013262973e3c3cb690f9b040e61b33b2daf0b3e6682f70a784a",
+  "license": "MIT"
+}

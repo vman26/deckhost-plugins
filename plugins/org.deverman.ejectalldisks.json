@@ -1,0 +1,11 @@
+{
+  "id": "org.deverman.ejectalldisks",
+  "name": "SafeEject: One-Push Disk Manager",
+  "author": "Brent Deverman",
+  "description": "One-push safe ejection for all your external drives. Essential utility for macOS.",
+  "version": "4.0.0.0",
+  "repository": "https://github.com/deverman/eject_all_disks_streamdeck",
+  "download_url": "https://github.com/deverman/eject_all_disks_streamdeck/releases/download/v4.0.0/org.deverman.ejectalldisks.streamDeckPlugin",
+  "sha256": "7dd8f5a4a4f3a226919dee06e6a83c93fe4e805a8310a443e8a98a46f2633233",
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "com.jonioliveira.orca",
+  "name": "Orca Triage Deck",
+  "author": "Jóni Oliveira",
+  "description": "Surfaces Orca agents that need you — waiting and blocked first, then freshly finished. Press to jump to the agent's terminal, hold to dismiss.",
+  "version": "0.1.0.0",
+  "repository": "https://github.com/jonioliveira/orca-streamdeck",
+  "download_url": "https://github.com/jonioliveira/orca-streamdeck/releases/download/v0.1.0/com.jonioliveira.orca.streamDeckPlugin",
+  "sha256": "7a4937f6c0caf881bed13b2c4201da2be9d4ca92935f64d85d04230635a825f7",
+  "license": "MIT"
+}

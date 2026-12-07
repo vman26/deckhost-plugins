@@ -1,0 +1,11 @@
+{
+  "id": "com.darkdragon14.elgato-docker",
+  "name": "elgato-docker",
+  "author": "@Darkdragon14",
+  "description": "Control your docker's container with your Stream Deck",
+  "version": "2.2.0.1",
+  "repository": "https://github.com/Darkdragon14/streamdeck-docker",
+  "download_url": "https://github.com/Darkdragon14/streamdeck-docker/releases/download/v2.2.0.1/com.darkdragon14.elgato-docker.streamDeckPlugin",
+  "sha256": "39806d9040ac4404f7ed996b7746ac8247142c30be28b04a4dbe61de344f73a6",
+  "license": "MIT"
+}

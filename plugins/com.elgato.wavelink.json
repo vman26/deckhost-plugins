@@ -1,0 +1,10 @@
+{
+  "id": "com.elgato.wavelink",
+  "name": "Wave Link",
+  "author": "Elgato, enhanced by @Nevylish",
+  "description": "Control the Elgato Wave Link audio mixing application.",
+  "version": "2.3.0.60",
+  "repository": "https://github.com/Nevylish/com.elgato.wavelink.sdPlugin",
+  "download_url": "https://github.com/Nevylish/com.elgato.wavelink.sdPlugin/releases/download/v2.3.0.60-n1.1/com.elgato.wavelink.streamDeckPlugin",
+  "sha256": "532dcd7e2b3be4f3b8952c4ac57f21b53da9ad80ac8e7b3a472f9b896048ef23"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "com.dreadheadhippy.ampdeckplus",
+  "name": "Ampdeck+",
+  "author": "DreadHeadHippy",
+  "description": "Ampdeck+ brings Plexamp to your Stream Deck. See your album art, track info, playback time, and rate your tracks on the LCD keys. All updated in real time.",
+  "version": "2.0.23.0",
+  "repository": "https://github.com/DreadHeadHippy/AmpdeckPlus",
+  "download_url": "https://github.com/DreadHeadHippy/AmpdeckPlus/releases/download/v2.0.23/com.dreadheadhippy.ampdeckplus.streamDeckPlugin",
+  "sha256": "1ef50ef1e61ee809d9e2ecba8e7b77e1b1b956da1f1e469bc4d67ec8b6df94d1",
+  "license": "MIT"
+}

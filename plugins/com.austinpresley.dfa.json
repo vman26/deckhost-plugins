@@ -1,0 +1,10 @@
+{
+  "id": "com.austinpresley.dfa",
+  "name": "DFA",
+  "author": "Austin Presley",
+  "description": "Does F All. Pretend studio controls that press, turn and tink. Nothing in your other apps changes.",
+  "version": "0.5.0.0",
+  "repository": "https://github.com/austinpresley/DFA-Streamdeck",
+  "download_url": "https://github.com/austinpresley/DFA-Streamdeck/releases/download/v0.5.0/DFA-0.5.0.0.streamDeckPlugin",
+  "sha256": "4bb5cd53566d0fff73db784431f3d827cd24e379f642b729b261c50e307218d4"
+}

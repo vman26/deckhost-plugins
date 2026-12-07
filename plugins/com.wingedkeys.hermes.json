@@ -1,0 +1,11 @@
+{
+  "id": "com.wingedkeys.hermes",
+  "name": "Winged Keys",
+  "author": "overture-sys",
+  "description": "Winged Keys (beta) for Hermes Agent: status, usage, ask and stop keys for your self-hosted Hermes. Not affiliated with Nous Research.",
+  "version": "0.10.0.0",
+  "repository": "https://github.com/overture-sys/winged-keys",
+  "download_url": "https://github.com/overture-sys/winged-keys/releases/download/v0.10.0-beta/winged-keys-elgato-experimental-0.10.0.zip",
+  "sha256": "919a26168f5de899208c0c0881ac7310b723e6beb76c5c1616e19a5011936c28",
+  "license": "MIT"
+}

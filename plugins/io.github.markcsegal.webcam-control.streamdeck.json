@@ -1,0 +1,11 @@
+{
+  "id": "io.github.markcsegal.webcam-control.streamdeck",
+  "name": "Webcam Control",
+  "author": "Mark Segal",
+  "description": "Control OBSBOT webcams locally: AI framing, manual aim and zoom, HDR, white balance, brightness. No vendor software, no account, no network. Not affiliated with OBSBOT / Remo Tech.",
+  "version": "0.1.2.0",
+  "repository": "https://github.com/markcsegal/webcam-control",
+  "download_url": "https://github.com/markcsegal/webcam-control/releases/download/v0.1.2/io.github.markcsegal.webcam-control.streamdeck.streamDeckPlugin",
+  "sha256": "eb6f0a6bfcd338d3168e3e48687e5d428697450dc498ad9e3c82e4277352db48",
+  "license": "MIT"
+}

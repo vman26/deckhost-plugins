@@ -1,0 +1,11 @@
+{
+  "id": "com.gtun.alarmdotcom",
+  "name": "Alarm.com",
+  "author": "gtun",
+  "description": "Disarm, Arm Stay, Arm Away, a live-status Disarm/Stay toggle, and a door/window status panel for your Alarm.com system.",
+  "version": "1.2.0.0",
+  "repository": "https://github.com/gtun/streamDeckAlarm",
+  "download_url": "https://github.com/gtun/streamDeckAlarm/releases/download/v1.2.0/com.gtun.alarmdotcom.streamDeckPlugin",
+  "sha256": "b666d72559c6f021f324511d23576b30834d2b26b081da1b129457a7a110719c",
+  "license": "MIT"
+}

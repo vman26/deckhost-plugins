@@ -1,0 +1,11 @@
+{
+  "id": "de.shells.osc",
+  "name": "Send OSC Command",
+  "author": "shells",
+  "description": "Send OpenSoundControl messages to any device or application on your network.",
+  "version": "3.2.1.0",
+  "repository": "https://github.com/shells-dw/StreamDeck-OSC",
+  "download_url": "https://github.com/shells-dw/StreamDeck-OSC/releases/download/v3.2.1/de.shells.osc.streamDeckPlugin",
+  "sha256": "8c0fb1616e57cb1f2dc1fff2a4ad5d98c63db9d45614036753166e5d8982a2a7",
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "com.lukas.shutdown",
+  "name": "ShutDown",
+  "author": "Lukas",
+  "description": "Multi-key countdown that shuts down, restarts, sleeps, hibernates, logs off, locks the screen or turns off the display.",
+  "version": "0.3.0.0",
+  "repository": "https://github.com/LukasRahn/Streamdeck-Plugin",
+  "download_url": "https://github.com/LukasRahn/Streamdeck-Plugin/releases/download/v0.3.0/com.lukas.shutdown.streamDeckPlugin",
+  "sha256": "d1b300326059be3d59ea9e7485c5a9741b9f8648ba3581bda62ffef6b7f21bfc",
+  "license": "MIT"
+}

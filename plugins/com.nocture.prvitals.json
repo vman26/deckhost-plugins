@@ -1,0 +1,11 @@
+{
+  "id": "com.nocture.prvitals",
+  "name": "GitHub PR Vitals",
+  "author": "Nocture",
+  "description": "Your open GitHub pull requests on Stream Deck keys: pipeline, review and Jira ticket at a glance.",
+  "version": "1.2.0.0",
+  "repository": "https://github.com/Nocture/github-pr-vitals-streamdeck",
+  "download_url": "https://github.com/Nocture/github-pr-vitals-streamdeck/releases/download/v1.2.0/com.nocture.prvitals.streamDeckPlugin",
+  "sha256": "f0ea78fc40271d593eb692dc39e41b2aeb11c001d1084ff67cc7cccbe3b5329c",
+  "license": "MIT"
+}

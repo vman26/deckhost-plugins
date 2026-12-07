@@ -1,0 +1,10 @@
+{
+  "id": "it.giuseppelupo.bambux1c",
+  "name": "Bambu X1 Carbon",
+  "author": "Giuseppe Lupo",
+  "description": "Stato, temperature, AMS e comandi della stampante Bambu Lab X1 Carbon via MQTT locale.",
+  "version": "1.1.1.0",
+  "repository": "https://github.com/giuseppelupo1979/streamdeck-bambu-x1c",
+  "download_url": "https://github.com/giuseppelupo1979/streamdeck-bambu-x1c/releases/download/v1.1.1/it.giuseppelupo.bambux1c.streamDeckPlugin",
+  "sha256": "264e763576b98658abd1a903769d6f43c85738838cff7c311d228d53066de1cb"
+}

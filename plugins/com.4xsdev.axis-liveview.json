@@ -1,0 +1,11 @@
+{
+  "id": "com.4xsdev.axis-liveview",
+  "name": "Deck LiveView for Axis",
+  "author": "Pavel Kotyza",
+  "description": "Live view from an Axis camera spread across the Stream Deck keys. Put the tile on any block of keys and the picture fills that block. Independent project. https://github.com/kotyzap/Stream-Deck-Axis-LiveView-Plugin",
+  "version": "0.4.0.0",
+  "repository": "https://github.com/kotyzap/Stream-Deck-Axis-LiveView-Plugin",
+  "download_url": "https://github.com/kotyzap/Stream-Deck-Axis-LiveView-Plugin/releases/download/v0.4.0/com.4xsdev.axis-liveview-kofi.streamDeckPlugin",
+  "sha256": "680978aa2254193879ef81ac7eadfe4d0458b65b018bd13d8d45d62d5a5e481e",
+  "license": "MIT"
+}

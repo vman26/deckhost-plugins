@@ -1,0 +1,11 @@
+{
+  "id": "com.victorgrycuk.keepass",
+  "name": "StreamDeck-KeePass",
+  "author": "Victor Grycuk",
+  "description": "Simple interface to retrieve information from KeePass database. Unofficial.",
+  "version": "1.7.0",
+  "repository": "https://github.com/VictorGrycuk/StreamDeck-KeePass",
+  "download_url": "https://github.com/VictorGrycuk/StreamDeck-KeePass/releases/download/v1.7.0/com.victorgrycuk.keepass.streamDeckPlugin",
+  "sha256": "5fcb81193e30598d758e8ca10672e5dd4504476b4059d764407c2cda9cba7c1f",
+  "license": "GPL-3.0"
+}

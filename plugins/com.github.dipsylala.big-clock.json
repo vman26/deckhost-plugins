@@ -1,0 +1,11 @@
+{
+  "id": "com.github.dipsylala.big-clock",
+  "name": "BigTime",
+  "author": "Dipsylala",
+  "description": "Send time components to StreamDeck buttons with configurable HH:MM:SS mapping",
+  "version": "1.3.0.0",
+  "repository": "https://github.com/dipsylala/streamdeck-big-clock",
+  "download_url": "https://github.com/dipsylala/streamdeck-big-clock/releases/download/1.3.0/com.github.dipsylala.big-clock.streamDeckPlugin",
+  "sha256": "56f260fd4e1d97703e5ef3a3d7e5c193cf7fc6a30edb1d859d51363b35212418",
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "com.corrugator.streamdeck-musik-viewer",
+  "name": "Stream Deck Musik Viewer",
+  "author": "corrugator",
+  "description": "Shows the currently playing Apple Music track on the Stream Deck+ encoder display, with cover art as background and dial control for volume / mute / play-pause.",
+  "version": "1.0.0.11",
+  "repository": "https://github.com/Corrugator/streamdeck-musik-viewer",
+  "download_url": "https://github.com/Corrugator/streamdeck-musik-viewer/releases/download/v1.0.0.11/com.corrugator.streamdeck-musik-viewer.streamDeckPlugin",
+  "sha256": "3ab495d03b07863d4f059cc5a7d1d8558b38f80f8f743077643906de33fee739",
+  "license": "MIT"
+}
