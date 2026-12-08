@@ -1,8 +1,8 @@
 {
   "id": "com.tj.livenhlscores",
-  "version": "1.4.0.1",
-  "download_url": "https://github.com/ThatSportsGamer/live-nhl-scores-for-stream-deck/releases/download/v1.4.0.1/Live.NHL.Scores.streamDeckPlugin",
-  "sha256": "4319928c2713cf3d098856b4314ee53a4224cecd0c50e00f4b2204bec2e230ce",
+  "version": "1.4.0.2",
+  "download_url": "https://github.com/ThatSportsGamer/live-nhl-scores-for-stream-deck/releases/download/v1.4.0.2/Live.NHL.Scores.streamDeckPlugin",
+  "sha256": "375eb3e677189d7a8b376df7cdf2c63a39ae78198d377180213cbc7ff19a5032",
   "name": "Live NHL Scores",
   "author": "T.J. Lauerman aka ThatSportsGamer",
   "description": "Shows live NHL, AHL, ECHL, PWHL, and Division I men's and women's college hockey scores on your Stream Deck. Track one team per key, or lay out tonight's games with the Scoreboard action — score, period, goal lamp and game status at a glance."
