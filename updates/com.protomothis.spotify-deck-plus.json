@@ -1,8 +1,8 @@
 {
   "id": "com.protomothis.spotify-deck-plus",
-  "version": "0.2.0.0",
-  "download_url": "https://github.com/Protomothis/spotify-deck-plus/releases/download/v0.2.0/com.protomothis.spotify-deck-plus.streamDeckPlugin",
-  "sha256": "d314b26f5f85473ab3fda47e04dd4fd6e07ffc85477975709b419ee663e45b21",
+  "version": "0.3.0.0",
+  "download_url": "https://github.com/Protomothis/spotify-deck-plus/releases/download/v0.3.0/com.protomothis.spotify-deck-plus.streamDeckPlugin",
+  "sha256": "423fc5936f74bbd98944b775e982aaaf0538dcbb2f7bb9efbb9a30f08470d768",
   "name": "Spotify Deck+",
   "author": "Protomothis",
   "description": "Spotify controls for Stream Deck +: playback keys, a volume dial and a folder-style library browser."
