@@ -630,7 +630,7 @@
   },
   "com.darkdragon14.elgato-docker": {
    "source": "openaction",
-   "version": "https://github.com/Darkdragon14/streamdeck-docker/releases/download/v2.2.0.0/com.darkdragon14.elgato-docker.streamDeckPlugin",
+   "version": "https://github.com/Darkdragon14/streamdeck-docker/releases/download/v2.2.0.1/com.darkdragon14.elgato-docker.streamDeckPlugin",
    "platforms": [
     "windows",
     "macos"
@@ -954,7 +954,7 @@
   },
   "com.emaspa.openxlr": {
    "source": "openaction",
-   "version": "https://github.com/emaspa/openxlr/releases/download/v0.9.6/com.emaspa.openxlr.sdPlugin.zip",
+   "version": "https://github.com/emaspa/openxlr/releases/download/v0.9.9/com.emaspa.openxlr.sdPlugin.zip",
    "platforms": [
     "linux"
    ]
@@ -1192,7 +1192,7 @@
   },
   "com.gdwhisper.tikclock": {
    "source": "openaction",
-   "version": "https://github.com/GDWhisper/opendeck-tikclock/releases/download/v1.1.0/com.gdwhisper.tikclock.zip",
+   "version": "https://github.com/GDWhisper/opendeck-tikclock/releases/download/v1.1.1/com.gdwhisper.tikclock.zip",
    "platforms": [
     "windows",
     "macos",
@@ -2830,7 +2830,7 @@
   },
   "de.perdoctus.streamdeck.homeassistant": {
    "source": "openaction",
-   "version": "https://github.com/cgiesche/streamdeck-homeassistant/releases/download/3.8.4/de.perdoctus.streamdeck.homeassistant.streamDeckPlugin",
+   "version": "https://github.com/cgiesche/streamdeck-homeassistant/releases/download/3.9.0/de.perdoctus.streamdeck.homeassistant.streamDeckPlugin",
    "platforms": [
     "windows",
     "macos"
