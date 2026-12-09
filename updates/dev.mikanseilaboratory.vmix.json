@@ -1,0 +1,9 @@
+{
+  "id": "dev.mikanseilaboratory.vmix",
+  "version": "0.2.2.0",
+  "download_url": "https://github.com/MikanseiLaboratory/streamdeck-studiocoast-vmix/releases/download/v0.2.2.0/dev.mikanseilaboratory.vmix.streamDeckPlugin",
+  "sha256": "95190f5d9a6bc4796b0132ec16a1f109099971fcac4b6a5ebd083cc1ba0c3e6c",
+  "name": "vMix [MikanseiLaboratory]",
+  "author": "未完成成果物研究所",
+  "description": "Control any number of vMix instances from Stream Deck."
+}
