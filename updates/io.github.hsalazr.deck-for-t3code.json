@@ -1,8 +1,8 @@
 {
   "id": "io.github.hsalazr.deck-for-t3code",
-  "version": "1.3.1.0",
-  "download_url": "https://github.com/hsalazr/deck-for-t3code/releases/download/v1.3.1/io.github.hsalazr.deck-for-t3code.streamDeckPlugin",
-  "sha256": "98800b52edd748022c1777aa4662125520e2b400a5c3a0472ef92791668aeb18",
+  "version": "1.4.0.0",
+  "download_url": "https://github.com/hsalazr/deck-for-t3code/releases/download/v1.4.0/io.github.hsalazr.deck-for-t3code.streamDeckPlugin",
+  "sha256": "35b1c62d9b11ffd879170a25836c89899ee193934efc7736fe5a1a71a12094e6",
   "name": "Deck for T3 Code",
   "author": "hsalazr",
   "description": "Your T3 Code threads on Stream Deck. Live status, a flash when an agent needs you, and subagents folded into their thread."
