@@ -1,0 +1,11 @@
+{
+  "id": "com.mongeon.mm",
+  "name": "MM.StreamDeck",
+  "author": "Mongeon",
+  "description": "Manage MatterMost from your Stream Deck",
+  "version": "0.1",
+  "repository": "https://github.com/mongeon/MattermostAPI",
+  "download_url": "https://github.com/mongeon/MattermostAPI/releases/download/v0.1.1/com.mongeon.mm.streamDeckPlugin",
+  "sha256": "7a545e68b2a8e501a3375f1f99cffb0b039a67351bc55a45b16729728fe483a2",
+  "license": "MIT"
+}

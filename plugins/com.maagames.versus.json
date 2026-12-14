@@ -1,0 +1,11 @@
+{
+  "id": "com.maagames.versus",
+  "name": "Versus",
+  "author": "maaGames",
+  "description": "Show and control scores from 'Versus rEvolution' scoreboard",
+  "version": "2.4.0",
+  "repository": "https://github.com/Deviaphan/Versus",
+  "download_url": "https://github.com/Deviaphan/Versus/releases/download/StreamDeck/com.maagames.versus.streamDeckPlugin",
+  "sha256": "eff342a8f213b71e84da5bd6585a4f2eb41ab011865527a35979d3204d61b676",
+  "license": "GPL-3.0"
+}

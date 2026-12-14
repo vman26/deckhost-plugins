@@ -1,0 +1,11 @@
+{
+  "id": "dude.serveny.tile-rain-matrix",
+  "name": "Tile Rain Matrix",
+  "author": "Serveny",
+  "description": "Interactive tile rain matrix animation",
+  "version": "1.1.2.0",
+  "repository": "https://github.com/Serveny/streamdeck-matrix",
+  "download_url": "https://github.com/Serveny/streamdeck-matrix/releases/download/v1.1.2.0/dude.serveny.tile-rain-matrix.streamDeckPlugin",
+  "sha256": "639dab5d5a975b6afcb8485d4795f4a329bd306f695450c465c4868f87c312c6",
+  "license": "MIT"
+}

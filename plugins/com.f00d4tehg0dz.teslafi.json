@@ -1,0 +1,11 @@
+{
+  "id": "com.f00d4tehg0dz.teslafi",
+  "name": "Tesla Status",
+  "author": "f00d4tehg0dz",
+  "description": "The Tesla Status Plugin for the Elgato Stream Deck offers a powerful and customizable way to monitor your Tesla's vital stats at a glance. Stay informed with real-time updates on your car's status, including temperature, battery range, charging state, and more. Choose which four fields to display, ensuring you have the most relevant information right at your fingertips.",
+  "version": "4.1.2.0",
+  "repository": "https://github.com/f00d4tehg0dz/Teslafi-Status-Plugin-for-Eglato-Streamdeck",
+  "download_url": "https://github.com/f00d4tehg0dz/Teslafi-Status-Plugin-for-Eglato-Streamdeck/releases/download/release-4-2-1/com.f00d4tehg0dz.teslafi.streamDeckPlugin",
+  "sha256": "a30ee3d8d24913cb6cc11c24f86d9f80984655a6a5681304b61eb8406870e78c",
+  "license": "MIT"
+}

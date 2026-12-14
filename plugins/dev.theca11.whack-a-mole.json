@@ -1,0 +1,10 @@
+{
+  "id": "dev.theca11.whack-a-mole",
+  "name": "Whack-A-Mole",
+  "author": "the_ca11",
+  "description": "Whack the peeping moles before the time runs out and try to beat your score! Includes 3 predefined difficulty levels (easy/normal/hard) and a custom one that you can configure. Play limited-time games (5s/10s/20s/30s) or try the endless mode. Top scores for every level/time are saved so you can try to beat them",
+  "version": "1.1.0",
+  "repository": "https://github.com/theca11/whack-a-mole",
+  "download_url": "https://github.com/theca11/whack-a-mole/releases/download/v1.1.0/Whack-A-Mole-Plugin-v1.1.0.streamDeckPlugin",
+  "sha256": "aead5985a4ddc36ecaba7c431b786f0493293e17079d75079c599cc4197a7d0d"
+}

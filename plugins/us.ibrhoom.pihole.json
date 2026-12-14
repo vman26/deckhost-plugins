@@ -1,0 +1,11 @@
+{
+  "id": "us.ibrhoom.pihole",
+  "name": "Pi-hole",
+  "author": "Ibrahim",
+  "description": "Monitor & Control Pi-hole from your Stream Deck",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/iBRHooM/streamdeck-pihole-v6",
+  "download_url": "https://github.com/iBRHooM/streamdeck-pihole-v6/releases/download/v1.0.0/us.ibrhoom.pihole.streamDeckPlugin",
+  "sha256": "e5633190df89334964eda7b5dc4b1874f683b082a93af0492e573151758dcbb2",
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "io.github.mspiechowicz.bodyhydration",
+  "name": "Body Hydration",
+  "author": "frogius",
+  "description": "Animated glass of your drink (water, juice in any colour, cola, beer, tea, coffee, milk, lemonade) that slowly drains over your reminder interval. When it is empty the key pulses DRINK! — press it after drinking to refill. Daily glass counter, optional sound. Linux, native binary, nothing else to install.",
+  "version": "3.1.0",
+  "repository": "https://github.com/MSpiechowicz/opendeck-body-hydration",
+  "download_url": "https://github.com/MSpiechowicz/opendeck-body-hydration/releases/download/v3.1.0/BodyHydration.zip",
+  "sha256": "171d702f30c4a8fbb30b9836d6928c8fec863de83c9567311637966c5cb7af2d",
+  "license": "GPL-3.0"
+}

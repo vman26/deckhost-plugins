@@ -1,0 +1,11 @@
+{
+  "id": "com.lysgarrt.decktoolkit",
+  "name": "Deck Toolkit",
+  "author": "Lysgarrt",
+  "description": "Two-key volume slider with mute, Twitch live status, monitor input switching (DDC/CI), battery level of Bluetooth devices, SwitchBot Bot via Bluetooth and a safe shutdown key.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/LYSGARRT/streamdeck-deck-toolkit",
+  "download_url": "https://github.com/LYSGARRT/streamdeck-deck-toolkit/releases/download/v1.0.0/com.lysgarrt.decktoolkit.streamDeckPlugin",
+  "sha256": "9be1090abc07fb414940b4dd6e3cbd33353df7a3b115fd5985433a24aa2e230e",
+  "license": "MIT"
+}

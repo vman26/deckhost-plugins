@@ -1,0 +1,10 @@
+{
+  "id": "pt.cli-proxy.monitor",
+  "name": "DeckProxy",
+  "author": "Alexandre1116",
+  "description": "Monitor CLIProxyAPI requests and remaining quota.",
+  "version": "3.6.3.0",
+  "repository": "https://github.com/Alexandre1116/DeckProxy",
+  "download_url": "https://github.com/Alexandre1116/DeckProxy/releases/download/v3.6.3/DeckProxy-v3.6.3.streamDeckPlugin",
+  "sha256": "bd21cb2297192bf57982d8587ccf8a28cdafbedb8347619f7affdb1c91282c20"
+}

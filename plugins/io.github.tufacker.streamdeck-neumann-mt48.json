@@ -1,0 +1,11 @@
+{
+  "id": "io.github.tufacker.streamdeck-neumann-mt48",
+  "name": "Neumann MT 48",
+  "author": "tufacker",
+  "description": "Neumann MT 48 monitoring controls for Stream Deck +.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/tufacker/streamdeck-neumann-mt48",
+  "download_url": "https://github.com/tufacker/streamdeck-neumann-mt48/releases/download/v1.0.0/StreamDeck-Neumann-MT48.streamDeckPlugin",
+  "sha256": "80aa9bf2639b2e83f9f5d600d769c7b19fce84b25a64f85f81350e90920d615c",
+  "license": "MIT"
+}

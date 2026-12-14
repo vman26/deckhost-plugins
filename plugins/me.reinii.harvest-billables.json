@@ -1,0 +1,11 @@
+{
+  "id": "me.reinii.harvest-billables",
+  "name": "Harvest Time Tracking & Billables",
+  "author": "Emma Litwa-Vulcu",
+  "description": "Track time in Harvest and display time tracked compared with billable hours assigned in Forecast.",
+  "version": "0.5.3",
+  "repository": "https://github.com/reiniiriarios/stream-deck-billables-harvest",
+  "download_url": "https://github.com/reiniiriarios/stream-deck-billables-harvest/releases/download/v0.5.3/build-v0.5.3.zip",
+  "sha256": "d870fa9474e1e8ba62bf07d1e6dc7251e605549f3791716258f45572714f0f62",
+  "license": "GPL-3.0"
+}

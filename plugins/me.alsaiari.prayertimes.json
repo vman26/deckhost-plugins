@@ -1,0 +1,11 @@
+{
+  "id": "me.alsaiari.prayertimes",
+  "name": "Prayer Times",
+  "author": "Hamed AlSaiari",
+  "description": "Shows the next prayer time on your Stream Deck. Turns red when the adhan arrives and blinks red as the prayer time runs out, until you press it to mark it as prayed.",
+  "version": "1.0.2.0",
+  "repository": "https://github.com/OLYMPUS-SA/streamdeck-prayer-times",
+  "download_url": "https://github.com/OLYMPUS-SA/streamdeck-prayer-times/releases/download/v1.0.2/me.alsaiari.prayertimes.streamDeckPlugin",
+  "sha256": "dbe8a2e0e5c65a7ab21c06fa429d7b5103e3eb79007028428369aac2208c5f62",
+  "license": "MIT"
+}

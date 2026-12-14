@@ -1,0 +1,11 @@
+{
+  "id": "com.maxrodrigo.dark-mode",
+  "name": "Dark Mode",
+  "author": "Max Rodrigo",
+  "description": "Switch between light and dark mode on macOS and Windows with one key. The key always shows the current mode, even when it changes from system settings or an automatic schedule. Free and open source.",
+  "version": "1.1.0.0",
+  "repository": "https://github.com/maxrodrigo/streamdeck-dark-mode",
+  "download_url": "https://github.com/maxrodrigo/streamdeck-dark-mode/releases/download/v1.1.0/com.maxrodrigo.dark-mode.streamDeckPlugin",
+  "sha256": "0274c920da41779665f8b058509dcb05d95b1e05b4a7863271f0cf4a31d8c7e6",
+  "license": "MIT"
+}

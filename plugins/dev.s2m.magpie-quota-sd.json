@@ -1,0 +1,11 @@
+{
+  "id": "dev.s2m.magpie-quota-sd",
+  "name": "Quota for magpie",
+  "author": "Zois Li",
+  "description": "Shows what is left of your AI subscriptions, coding plans and key balances, as read by magpie (usemagpie.ai).",
+  "version": "0.1.1.0",
+  "repository": "https://github.com/gcnwm/magpie-quota-sd",
+  "download_url": "https://github.com/gcnwm/magpie-quota-sd/releases/download/v0.1.1/dev.s2m.magpie-quota-sd.streamDeckPlugin",
+  "sha256": "32a7ffd46a608f2e32cafeef7d94e2658eebce9c3990db2973786a29639dedcc",
+  "license": "MIT"
+}
