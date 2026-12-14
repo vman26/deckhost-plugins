@@ -1,0 +1,10 @@
+{
+  "id": "com.nisemonox.scstreamdeck",
+  "name": "Star Citizen Stream Deck",
+  "author": "NiseMonox",
+  "description": "Plugin that provides bindable actions for Star Citizen via Stream Deck.\nThis Plugin is not endorsed by or affiliated with the Cloud Imperium or Roberts Space Industries group of companies. All game content and materials are copyright Cloud Imperium Rights LLC and Cloud Imperium Rights Ltd.. Star Citizen®,Squadron 42®, Roberts Space Industries®, and Cloud Imperium® are registered trademarks of Cloud Imperium Rights LLC. All rights reserved.",
+  "version": "1.3.1.0",
+  "repository": "https://github.com/NiseMonox/SCStreamDeck",
+  "download_url": "https://github.com/NiseMonox/SCStreamDeck/releases/download/v1.3.1.0/com.nisemonox.scstreamdeck.runtime-included.streamDeckPlugin",
+  "sha256": "ad15bd4ee5aa41f27d240840cfc0f24d4c4f9b55be45c4378ec157adc7f47ab9"
+}

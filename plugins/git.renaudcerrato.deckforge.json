@@ -1,0 +1,11 @@
+{
+  "id": "git.renaudcerrato.deckforge",
+  "name": "DeckForge Commander",
+  "author": "Renaud Cerrato",
+  "description": "Script to canvas",
+  "version": "0.1.1.0",
+  "repository": "https://github.com/renaudcerrato/deckforge-commander",
+  "download_url": "https://github.com/renaudcerrato/deckforge-commander/releases/download/v0.1.1.0/git.renaudcerrato.deckforge.streamDeckPlugin",
+  "sha256": "96a5a51e9853ec3d870b8d81846a1deee49940044d9dec83c209ad7bb5c42434",
+  "license": "Apache-2.0"
+}

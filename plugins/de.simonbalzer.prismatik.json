@@ -1,0 +1,11 @@
+{
+  "id": "de.simonbalzer.prismatik",
+  "name": "Prismatik Ambilight",
+  "author": "Simon Balzer",
+  "description": "Allows you to interact with the Prismatik Ambilight via the API with your Stream Deck",
+  "version": "1.0",
+  "repository": "https://github.com/sibalzer/streamdeck-prismatik",
+  "download_url": "https://github.com/sibalzer/streamdeck-prismatik/releases/download/latest/de.simonbalzer.prismatik.streamDeckPlugin",
+  "sha256": "c9191d61315eaf0e3b97f555e8fa8d9d0b8668406f939451bf619e1600b42f14",
+  "license": "GPL-3.0"
+}

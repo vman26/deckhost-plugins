@@ -1,0 +1,11 @@
+{
+  "id": "com.bact.obs-audio-meter",
+  "name": "OBS Audio Meter",
+  "author": "bacter1a",
+  "description": "OBSの音声ソースを通常ボタンとStream Deck＋のタッチストリップにリアルタイム表示します。",
+  "version": "0.1.9.0",
+  "repository": "https://github.com/bacter1a/obs-audio-meter",
+  "download_url": "https://github.com/bacter1a/obs-audio-meter/releases/download/v0.1.9/OBSAudioMeter-0.1.9.streamDeckPlugin",
+  "sha256": "ccf697c9a4e1749f91a397fdd01d1870479a2872a75c039f3a22501c047d70a0",
+  "license": "MIT"
+}

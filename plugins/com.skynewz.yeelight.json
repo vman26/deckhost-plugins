@@ -1,0 +1,11 @@
+{
+  "id": "com.skynewz.yeelight",
+  "name": "Yeelight",
+  "author": "SkYNewZ",
+  "description": "Control your Yeelight lights with your Stream Deck.",
+  "version": "0.0.3",
+  "repository": "https://github.com/SkYNewZ/streamdeck-yeelight",
+  "download_url": "https://github.com/SkYNewZ/streamdeck-yeelight/releases/download/v0.0.3/com.skynewz.yeelight.streamDeckPlugin",
+  "sha256": "b8373e06220ea3a629d80136c0a12e74d10227e8de91042b0671d130ee6e946a",
+  "license": "GPL-3.0"
+}

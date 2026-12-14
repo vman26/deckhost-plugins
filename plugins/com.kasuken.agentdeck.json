@@ -1,0 +1,11 @@
+{
+  "id": "com.kasuken.agentdeck",
+  "name": "AgentDeck",
+  "author": "kasuken",
+  "description": "AI engineer cockpit: launch Copilot, Claude, VS Code and terminals, open dashboards, and monitor your GitHub dailies.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/kasuken/AgentDeck",
+  "download_url": "https://github.com/kasuken/AgentDeck/releases/download/v1.0.0/com.kasuken.agentdeck.streamDeckPlugin",
+  "sha256": "fb0fe598afd384182aa040a5defe7750f857677f4bd6975d2ab5f064ee2ec5d9",
+  "license": "MIT"
+}

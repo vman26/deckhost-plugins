@@ -1,0 +1,11 @@
+{
+  "id": "com.vaguedustin.spindle",
+  "name": "Spindle",
+  "author": "VagueDustin Enterprises",
+  "description": "Now Playing for Home Assistant: cover art, scrolling track info and volume on your Stream Deck+ dials, and cover and transport keys for any Stream Deck.",
+  "version": "1.1.0.0",
+  "repository": "https://github.com/VagueDustin/spindle-streamdeck",
+  "download_url": "https://github.com/VagueDustin/spindle-streamdeck/releases/download/v1.1.0/Spindle-1.1.0.streamDeckPlugin",
+  "sha256": "19df7461b726aa5e0810f345177ff25e61f277d0a30754a8183cbf6c2d2e3ab1",
+  "license": "MIT"
+}

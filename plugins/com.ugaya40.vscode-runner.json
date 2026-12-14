@@ -1,0 +1,11 @@
+{
+  "id": "com.ugaya40.vscode-runner",
+  "name": "VSCode Runner",
+  "author": "Masanori Onoue (@ugaya40)",
+  "description": "Display and run VSCode commands dynamically from Stream Deck.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/ugaya40/vscode-deck",
+  "download_url": "https://github.com/ugaya40/vscode-deck/releases/download/v1.0.1/com.ugaya40.vscode-runner.streamDeckPlugin",
+  "sha256": "3d54d87797b1de491b82c7aefbfcaf7bc5b90b280bb024910ce4b1ce6e7a46e4",
+  "license": "MIT"
+}

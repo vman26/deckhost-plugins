@@ -1,0 +1,10 @@
+{
+  "id": "icu.veelume.counter",
+  "name": "V's Counter",
+  "author": "Veelume",
+  "description": "A simple counter/timer/stopwatch plugin for Stream Deck.",
+  "version": "0.1.11.10",
+  "repository": "https://github.com/VeeLume/streamdeck-counter",
+  "download_url": "https://github.com/VeeLume/streamdeck-counter/releases/download/v0.1.11/icu.veelume.counter.streamDeckPlugin",
+  "sha256": "8511882e703116589bb7264c3583573347e9429611098294473fea8a6632179b"
+}

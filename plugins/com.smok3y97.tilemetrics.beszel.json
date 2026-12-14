@@ -1,0 +1,11 @@
+{
+  "id": "com.smok3y97.tilemetrics.beszel",
+  "name": "TileMetrics (Beszel)",
+  "author": "Smok3y97",
+  "description": "Real-time host and container telemetry display for Beszel monitoring",
+  "version": "0.1.2.0",
+  "repository": "https://github.com/Smok3y97/TileMetrics",
+  "download_url": "https://github.com/Smok3y97/TileMetrics/releases/download/v0.1.2.0/com.smok3y97.tilemetrics.beszel.streamDeckPlugin",
+  "sha256": "d946ba56de18751854605f882aff46ec681044a6aa290233a1507a6bf72b08c4",
+  "license": "MIT"
+}

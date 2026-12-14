@@ -1,0 +1,11 @@
+{
+  "id": "com.petter.entur",
+  "name": "Entur",
+  "author": "Petter",
+  "description": "Minutes until the next bus, tram, metro or train from your stop, updated in realtime. Data made available by Entur under the Norwegian Licence for Open Government Data (NLOD).",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/PetterRuud/streamdeck-entur",
+  "download_url": "https://github.com/PetterRuud/streamdeck-entur/releases/download/v1.0.0/com.petter.entur.streamDeckPlugin",
+  "sha256": "46c1bf0d5210c19144290ca7fb0939ab7929ca064f04d9c22493ae9d420c2eaa",
+  "license": "MIT"
+}

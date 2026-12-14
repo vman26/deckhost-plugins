@@ -1,0 +1,11 @@
+{
+  "id": "tf.josh.fxcommands",
+  "name": "FXCommands",
+  "author": "josh-tf",
+  "description": "Send commands to a local FiveM or RedM client",
+  "version": "2.1.1.0",
+  "repository": "https://github.com/josh-tf/fxcommands",
+  "download_url": "https://github.com/josh-tf/fxcommands/releases/download/v2.1.1/tf.josh.fxcommands.streamDeckPlugin",
+  "sha256": "8ea6e63ac327a7b9d3c4bf0a7dd29d247210f1fd7e32ce82eda397d6cf164ee7",
+  "license": "MIT"
+}

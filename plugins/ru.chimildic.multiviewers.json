@@ -1,0 +1,10 @@
+{
+  "id": "ru.chimildic.multiviewers",
+  "name": "Multiviewers",
+  "author": "Chimildic",
+  "description": "Shows the number of viewers on any stream",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/Chimildic/sd-multiviewers-plugin",
+  "download_url": "https://github.com/Chimildic/sd-multiviewers-plugin/releases/download/1.0.0/ru.chimildic.multiviewers.streamDeckPlugin",
+  "sha256": "21a74160b042b548aa0206cb04e984f380fdf5e77d94d05c1eee27f09d5c0550"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "com.ggusev.proxymanager",
+  "name": "Proxy manager",
+  "author": "Grigoriy Gusev",
+  "description": "Control proxy on MacOS",
+  "version": "1.1.1",
+  "repository": "https://github.com/gri-gus/proxymanager-streamdeck-plugin",
+  "download_url": "https://github.com/gri-gus/proxymanager-streamdeck-plugin/releases/download/v1.1.1/com.ggusev.proxymanager.streamDeckPlugin",
+  "sha256": "b3ee70372f8bf0a37a370912d1319dc2e31abdacb3123f079368c0a31922432a",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "com.refractored.mystreamtimer",
+  "name": "My Stream Timer",
+  "author": "Refractored LLC",
+  "description": "Start and control My Stream Timer app timers or independent file timers.",
+  "version": "2.0.1.0",
+  "repository": "https://github.com/jamesmontemagno/MyStreamTimer",
+  "download_url": "https://github.com/jamesmontemagno/MyStreamTimer/releases/download/v2.0.1-streamdeck/com.refractored.mystreamtimer.streamDeckPlugin",
+  "sha256": "a64f44ecaa496b9304f2ca15646e86151ad068cd4b9f05cfaa205e07064bc13b"
+}

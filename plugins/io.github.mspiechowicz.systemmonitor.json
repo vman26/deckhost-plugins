@@ -1,0 +1,11 @@
+{
+  "id": "io.github.mspiechowicz.systemmonitor",
+  "name": "System Monitor",
+  "author": "frogius",
+  "description": "Live CPU, RAM and GPU usage + CPU and GPU temperature on Stream Deck keys, animated at ~10 fps: scrolling 60 s sparkline, liquid fill or liquid history, chosen per key. Linux, native binary, nothing else to install.",
+  "version": "3.0.1",
+  "repository": "https://github.com/MSpiechowicz/opendeck-system-monitor",
+  "download_url": "https://github.com/MSpiechowicz/opendeck-system-monitor/releases/download/v3.0.1/SystemMonitor.zip",
+  "sha256": "68666e1cae598f4809283e6e358308290599dc6fdbfc38f7fce0e35e1bd4b5ae",
+  "license": "GPL-3.0"
+}

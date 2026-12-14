@@ -1,0 +1,11 @@
+{
+  "id": "dev.jerez.sds.usb-link",
+  "name": "USB Link",
+  "author": "Jerez",
+  "description": "Stream Deck plugin for local USB Network Gate device control.",
+  "version": "0.1.0.0",
+  "repository": "https://github.com/jerez/sd-suite",
+  "download_url": "https://github.com/jerez/sd-suite/releases/download/usb-link%400.1.0-rc.ec0ddbe/dev.jerez.sds.usb-link.streamDeckPlugin",
+  "sha256": "14d0649c79e18a6aa2df213e8919725e9d16fb1b838fa1f0c906a14d07943bd1",
+  "license": "MIT"
+}

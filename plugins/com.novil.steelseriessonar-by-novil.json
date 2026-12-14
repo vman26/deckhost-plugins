@@ -1,0 +1,11 @@
+{
+  "id": "com.novil.steelseriessonar-by-novil",
+  "name": "Sonar Controller",
+  "author": "NOVIL, Normantas Stankevičius",
+  "description": "Allows to control SteelSeries Sonar via Streamdeck.",
+  "version": "3.0.0.0",
+  "repository": "https://github.com/NormantasST/Sonar-Controller-Plugin-for-Stream-Deck",
+  "download_url": "https://github.com/NormantasST/Sonar-Controller-Plugin-for-Stream-Deck/releases/download/v3.0.0/com.novil.steelseriessonar-by-novil.streamDeckPlugin",
+  "sha256": "4e5387f462f8b07bd581a945bde8b92d8a795ab499f429150f5409fbcd5b240d",
+  "license": "GPL-3.0"
+}
