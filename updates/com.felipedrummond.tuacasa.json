@@ -1,0 +1,9 @@
+{
+  "id": "com.felipedrummond.tuacasa",
+  "version": "1.1.0.0",
+  "download_url": "https://github.com/ffapd1989/tuacasa/releases/download/v1.1.0/com.felipedrummond.tuacasa.streamDeckPlugin",
+  "sha256": "44e62a05dcd063c1e7ae81c46e29945287941d7d9bfaef3a0388ea56eea1de4f",
+  "name": "Tua Casa",
+  "author": "Felipe Drummond",
+  "description": "Control your smart home from the Stream Deck. Works with Tuya®-compatible devices — the ones already in your Smart Life® or Tuya Smart® app — directly over your network. Keys show live state."
+}
