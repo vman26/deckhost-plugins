@@ -1,8 +1,8 @@
 {
   "id": "com.len.limits",
-  "version": "0.1.33.0",
-  "download_url": "https://github.com/lenadweb/stream-deck-ai-limits/releases/download/v0.1.33.0/com.len.limits.streamDeckPlugin",
-  "sha256": "7b738a52ebfbbbe923071b05a36397bff423d658955846b44fa21309c71080e5",
+  "version": "0.1.34.0",
+  "download_url": "https://github.com/lenadweb/stream-deck-ai-limits/releases/download/v0.1.34.0/com.len.limits.streamDeckPlugin",
+  "sha256": "f7aefe50360e314cfe4ddbd79843503044c88357c17314e7c11c39a34399066d",
   "name": "AI Usage Limits",
   "author": "len",
   "description": "Track AI usage limits and reset times for native providers or any provider configured in CodexBar."
