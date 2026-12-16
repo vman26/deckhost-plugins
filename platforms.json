@@ -155,7 +155,7 @@
   },
   "com.ags.info_clock": {
    "source": "openaction",
-   "version": "https://github.com/AlexGdevGT/infobar_clock/releases/download/v1.0.10/com.ags.info_clock.streamDeckPlugin",
+   "version": "https://github.com/AlexGdevGT/infobar_clock/releases/download/v1.1.0/com.ags.info_clock.streamDeckPlugin",
    "platforms": [
     "windows",
     "macos",
@@ -954,7 +954,7 @@
   },
   "com.emaspa.openxlr": {
    "source": "openaction",
-   "version": "https://github.com/emaspa/openxlr/releases/download/v0.9.9/com.emaspa.openxlr.sdPlugin.zip",
+   "version": "https://github.com/emaspa/openxlr/releases/download/v0.9.10/com.emaspa.openxlr.sdPlugin.zip",
    "platforms": [
     "linux"
    ]
@@ -1850,7 +1850,7 @@
   },
   "com.morphclue.wakatime": {
    "source": "openaction",
-   "version": "https://github.com/Morphclue/streamdeck-wakatime/releases/download/v1.1.1/com.morphclue.wakatime.streamDeckPlugin",
+   "version": "https://github.com/Morphclue/streamdeck-wakatime/releases/download/v2.0.1/com.morphclue.wakatime.streamDeckPlugin",
    "platforms": [
     "windows",
     "macos"
@@ -2686,6 +2686,10 @@
     "windows"
    ]
   },
+  "com.vivremotion.windowscockpit": {
+   "source": "elgato",
+   "version": "1.5"
+  },
   "com.vivremotion.wol": {
    "source": "elgato",
    "version": "1.3",
@@ -3288,7 +3292,7 @@
   },
   "me.amankhanna.oadiscord": {
    "source": "openaction",
-   "version": "https://github.com/OpenActionPlugins/discord/releases/download/v0.5.1/me.amankhanna.oadiscord.zip",
+   "version": "https://github.com/OpenActionPlugins/discord/releases/download/v0.5.2/me.amankhanna.oadiscord.zip",
    "platforms": [
     "windows",
     "macos",
