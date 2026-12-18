@@ -1,0 +1,9 @@
+{
+  "id": "com.moeilijk.lhm",
+  "version": "3.0.0.0",
+  "download_url": "https://github.com/moeilijk/lhm-streamdeck/releases/download/v3.0.0/com.moeilijk.lhm-3.0.0.streamDeckPlugin",
+  "sha256": "be1b416711eee96757d675dc4fb04dd0b0d99d7f331f65869da9b07355cb3d38",
+  "name": "Libre Hardware Monitor",
+  "author": "moeilijk",
+  "description": "Display sensor readings from Libre Hardware Monitor. Enable its remote web server on port 8085 for the plugin to connect."
+}

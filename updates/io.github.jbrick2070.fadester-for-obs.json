@@ -1,8 +1,8 @@
 {
   "id": "io.github.jbrick2070.fadester-for-obs",
-  "version": "1.8.4.0",
-  "download_url": "https://github.com/jbrick2070/streamdeck-fadester/releases/download/v1.8.4/io.github.jbrick2070.fadester-for-obs.streamDeckPlugin",
-  "sha256": "53f84cac1dd3d98a3295b2c25181bc57f4d1e94b9d8be128f78235d5294568fd",
+  "version": "1.8.5.0",
+  "download_url": "https://github.com/jbrick2070/streamdeck-fadester/releases/download/v1.8.5/io.github.jbrick2070.fadester-for-obs.streamDeckPlugin",
+  "sha256": "d71b15502c6b254444d51b33dd955dd6cb241fb614939e3a7c406cfa4adaa84b",
   "name": "Fadester for OBS",
   "author": "Jeffrey A. Brick",
   "description": "Make video art, VJ sets and live visuals with OBS Studio: switch scenes, mix with a T-bar, blend layers, adjust filters, fade audio, and change video speed in Chrome. Midi Fadester, Visual Sidechain, Playlister and the VJster Chrome extension are optional extras."
