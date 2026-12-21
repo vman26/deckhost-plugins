@@ -1,0 +1,10 @@
+{
+  "id": "com.daih.media-info",
+  "name": "Media Info",
+  "author": "Daih",
+  "description": "Shows the current playing media info",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/daih27/streamdeck-mediainfo",
+  "download_url": "https://github.com/daih27/streamdeck-mediainfo/releases/download/1.0.0/com.daih.media-info.streamDeckPlugin",
+  "sha256": "f93819208a0b7e09e1c0f60092a604331df3ffe6c0016baf1ffd8fd6c59f97ac"
+}

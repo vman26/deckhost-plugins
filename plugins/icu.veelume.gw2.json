@@ -1,0 +1,10 @@
+{
+  "id": "icu.veelume.gw2",
+  "name": "Guild Wars 2",
+  "author": "Veelume",
+  "description": "Stream Deck plugin for Guild Wars 2",
+  "version": "0.2.1.5",
+  "repository": "https://github.com/VeeLume/streamdeck-gw2",
+  "download_url": "https://github.com/VeeLume/streamdeck-gw2/releases/download/v0.2.1/icu.veelume.gw2.streamDeckPlugin",
+  "sha256": "75ca49f62a58681abc4ee167fe8b58328e10e7d8d601c14c2a56ebe7180edc4d"
+}

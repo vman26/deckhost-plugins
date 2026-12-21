@@ -1,0 +1,11 @@
+{
+  "id": "com.ggusev.otp",
+  "name": "OTP",
+  "author": "Grigoriy Gusev",
+  "description": "Plugin for generating OTPs",
+  "version": "1.0.3",
+  "repository": "https://github.com/gri-gus/otp-streamdeck-plugin",
+  "download_url": "https://github.com/gri-gus/otp-streamdeck-plugin/releases/download/v1.0.3/com.ggusev.otp.streamDeckPlugin",
+  "sha256": "7ee2f19526c6b669c6f3f649eec3776ebdef931d4cd75e19ad9d348184a7e6f3",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "org.open-gma3-deck",
+  "name": "Open grandMA3 Deck",
+  "author": "Fredrik Fedoriw",
+  "description": "Turn your Stream Deck into a grandMA3 command wing and executor extension. Attribute encoders with layers and MAtricks on the Stream Deck + and + XL dials, a full command keypad, executors with live feedback, names and encoder banks read from your show, pools, pages, colour picker and window keys. Talks to grandMA3 onPC and consoles over plain OSC: no extra software, no licences. Free and open source (MIT). Not affiliated with MA Lighting.",
+  "version": "0.1.6.0",
+  "repository": "https://github.com/Hano009/open-gma3-deck",
+  "download_url": "https://github.com/Hano009/open-gma3-deck/releases/download/v0.1.6/org.open-gma3-deck.streamDeckPlugin",
+  "sha256": "49b0ccc3727f75a5b3db5987fc13404523b7a37c6d0c5a45b6ef5345fb125254",
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "io.github.yowatanabe.github-streak",
+  "name": "GitHub Contribution Streak",
+  "author": "yowatanabe",
+  "description": "Displays today's GitHub contribution status and current streak.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/yowatanabe/streamdeck-github-streak",
+  "download_url": "https://github.com/yowatanabe/streamdeck-github-streak/releases/download/v1.0.0/io.github.yowatanabe.github-streak.streamDeckPlugin",
+  "sha256": "a4646fcc2c2d5cf11adf48521bf3dd47788d3964ab78d8e98d7b0b1f13ed9879",
+  "license": "MIT"
+}

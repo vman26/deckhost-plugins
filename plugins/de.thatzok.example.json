@@ -1,0 +1,11 @@
+{
+  "id": "de.thatzok.example",
+  "name": "Rust Example Plugin",
+  "author": "ThatZOK",
+  "description": "Rust Example Plugin",
+  "version": "1.0",
+  "repository": "https://github.com/thatzok/Streamdeck-Plugin-Example",
+  "download_url": "https://github.com/thatzok/Streamdeck-Plugin-Example/releases/download/v1.0.0/de.thatzok.example.sdPlugin.zip",
+  "sha256": "b601e7fdad0e998d9482c148900c217b275d015555285bc7a30f6d6c4a92d589",
+  "license": "GPL-3.0"
+}

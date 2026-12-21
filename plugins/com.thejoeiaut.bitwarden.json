@@ -1,0 +1,11 @@
+{
+  "id": "com.thejoeiaut.bitwarden",
+  "name": "Bitwarden Tools",
+  "author": "TheJoeIaut",
+  "description": "This unofficial Plugin allows interaction with the Bitwarden CLI. Actions allow the Lock/Unlock of the vault and the extraction of Username, Password or TOTP. The data is pasted at the current cursor position. This plugin requires the Bitwarden CLI to be already installed on your machine. All products that are compatible with the CLI (Bitwarden, Vaultwarden,...) are supported. Find the complete Bitwarden CLI documentation here: https://bitwarden.com/help/cli/",
+  "version": "2.0.1.0",
+  "repository": "https://github.com/TheJoeIaut/Bitwarden-Streamdeck-Plugin",
+  "download_url": "https://github.com/TheJoeIaut/Bitwarden-Streamdeck-Plugin/releases/download/v2.0.1/com.thejoeiaut.bitwarden.streamDeckPlugin",
+  "sha256": "8e7c7fd3659803b4eb471e01e9510bd3e9f572eb625b1519a7391350ef54bd1d",
+  "license": "MIT"
+}

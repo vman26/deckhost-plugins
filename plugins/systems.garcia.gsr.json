@@ -1,0 +1,11 @@
+{
+  "id": "systems.garcia.gsr",
+  "name": "GPU Screen Recorder",
+  "author": "NyleGarcia",
+  "description": "Watch the replay buffer, recording and stream from a Stream Deck, and save the buffer with one key.",
+  "version": "2.1.0",
+  "repository": "https://github.com/NyleGarcia/gpu-screen-recorder-opendeck",
+  "download_url": "https://github.com/NyleGarcia/gpu-screen-recorder-opendeck/releases/download/v2.1.0/gpu-screen-recorder-opendeck-2.1.0.zip",
+  "sha256": "6d8c9d1b1f1b71ff49db27c06b7d4f89ffb6e50621fbd2d58233bc5d0c9f01d1",
+  "license": "MIT"
+}

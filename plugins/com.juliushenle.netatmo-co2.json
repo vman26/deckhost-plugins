@@ -1,0 +1,10 @@
+{
+  "id": "com.juliushenle.netatmo-co2",
+  "name": "Netatmo CO2 Display",
+  "author": "JuliusH4",
+  "description": "Example description",
+  "version": "0.0.1",
+  "repository": "https://github.com/lexington4/StreamDeck-NetatmoCO2",
+  "download_url": "https://github.com/lexington4/StreamDeck-NetatmoCO2/releases/download/v0.0.2-alpha/com.juliushenle.netatmo-co2.streamDeckPlugin",
+  "sha256": "b014801189b00cb8c7b2b7b9cee6659ab7d67cf868710569af83322c2602ca8a"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "com.valentderah.just-monitor-control",
+  "name": "Just Monitor Control",
+  "author": "Valiantsin Dzerakh",
+  "description": "Just set brightness, switch video input, change refresh rate, toggle HDR, or put monitors to sleep directly from Stream Deck",
+  "version": "1.1.5.0",
+  "repository": "https://github.com/valentderah/stream-deck-just-monitor-control",
+  "download_url": "https://github.com/valentderah/stream-deck-just-monitor-control/releases/download/v1.1.5/com.valentderah.just-monitor-control-1.1.5.streamDeckPlugin",
+  "sha256": "7e0f2aab41a84e3c9d006eea04897f97bb4d6af8666bd4c88e489e2c801a31b9"
+}

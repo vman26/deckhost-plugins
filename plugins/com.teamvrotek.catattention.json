@@ -1,0 +1,11 @@
+{
+  "id": "com.teamvrotek.catattention",
+  "name": "Cat Companion",
+  "author": "VROTEK OÜ",
+  "description": "Your Stream Deck has a cat now. It naps, makes biscuits and slowly pushes your belongings towards an edge while maintaining eye contact. A little like a Tamagotchi, with whiskers, personal opinions and no intention of becoming more useful.\n\nPress for attention or hold and release to give a treat. Choose from six coats and four temperaments, name your cat and set its sleep schedule. Each cat develops its own little habits and reactions. Add optional Food bowl and Litter box keys to take on the catering and cleaning, or allow outdoor trips with a cat flap or a door you open yourself. Get more cats to keep each other company, feel less bored and demand a little less attention from you. They can play, groom each other, squabble and keep a suspiciously accurate count of who got a treat. Everything stays on your device.",
+  "version": "2.1",
+  "repository": "https://github.com/teamvrotek/cat-companion",
+  "download_url": "https://github.com/teamvrotek/cat-companion/releases/download/2.1/com.teamvrotek.catattention.streamDeckPlugin",
+  "sha256": "08981ab1483ed75b94f1861d4c19037ef2c48df713bd1ba74b8f6dc3af40ca97",
+  "license": "MIT"
+}

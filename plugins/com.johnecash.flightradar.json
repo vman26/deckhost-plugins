@@ -1,0 +1,10 @@
+{
+  "id": "com.johnecash.flightradar",
+  "name": "Flight Radar",
+  "author": "Jeroen",
+  "description": "Air traffic above your location. Data: OpenSky Network, military list: adsb.lol (ODbL)",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/johnEcash/StreamdeckRadar",
+  "download_url": "https://github.com/johnEcash/StreamdeckRadar/releases/download/Release/com.johnecash.flightradar.streamDeckPlugin",
+  "sha256": "5286920391a4c82c98deb87ecd240d763445e66686ad846e1185862ff97df86c"
+}

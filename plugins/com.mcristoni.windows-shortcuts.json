@@ -1,0 +1,11 @@
+{
+  "id": "com.mcristoni.windows-shortcuts",
+  "name": "Deck Controls",
+  "author": "Matheus Cristoni",
+  "description": "Windows and Micup controls for your deck: Do Not Disturb, mute, deafen, status, voice channel, camera, app volume and performance mode. Each key shows the real state, read live from the app.",
+  "version": "1.1.0.0",
+  "repository": "https://github.com/MCristoni/windows-shortcuts-streamdeck",
+  "download_url": "https://github.com/MCristoni/windows-shortcuts-streamdeck/releases/download/v1.1.0.0/com.mcristoni.windows-shortcuts.streamDeckPlugin",
+  "sha256": "4f213511c2787b3e32b8a347dcf54c72ecd4f7cf48470087bfa800347ee63422",
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ru.valentderah.current-media",
+  "name": "Current Media (Now Playing)",
+  "author": "Valiantsin Dzerakh",
+  "description": "This plugin displays cover for the active media player (Chrome, YouTube, Spotify, Yandex Music, etc.) and allows you to control playback directly from Stream Deck.",
+  "version": "2.4.2.0",
+  "repository": "https://github.com/valentderah/stream-deck-current-media",
+  "download_url": "https://github.com/valentderah/stream-deck-current-media/releases/download/v2.4.2/ru.valentderah.current-media-2.4.2.streamDeckPlugin",
+  "sha256": "0cd4fcb024a0aebd4522cafb4abfb027cfa7e58af238dcfbddcaad777b8dcf30"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "net.jwowk.feishin",
+  "name": "Feishin",
+  "author": "jwowk",
+  "description": "Control Feishin playback (server-side or desktop) from your Stream Deck — play/pause, skip, and volume, with dials.",
+  "version": "2.1.0.0",
+  "repository": "https://github.com/joshuawowk/feishin_plugin_v2",
+  "download_url": "https://github.com/joshuawowk/feishin_plugin_v2/releases/download/v2.1.0/net.jwowk.feishin.streamDeckPlugin",
+  "sha256": "d83982c8148dfdc89d0d3f364b1af294da129b88e531050193ec5e895644bf99",
+  "license": "GPL-3.0"
+}

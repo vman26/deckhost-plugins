@@ -1,0 +1,11 @@
+{
+  "id": "com.slashpaf.audioforge",
+  "name": "Audio Forge",
+  "author": "Slashpaf",
+  "description": "Control Audio Forge ambiance and music playback from your Stream Deck",
+  "version": "1.0.5.0",
+  "repository": "https://github.com/Slashpaf/audioforge-streamdeck",
+  "download_url": "https://github.com/Slashpaf/audioforge-streamdeck/releases/download/v1.0.5/com.slashpaf.audioforge.streamDeckPlugin",
+  "sha256": "6b03ebeb1dd3cfcc848052fb0d52c3c6efb98de405d608e3a3d1b3bfbf90c546",
+  "license": "MIT"
+}

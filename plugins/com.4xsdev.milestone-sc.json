@@ -1,0 +1,11 @@
+{
+  "id": "com.4xsdev.milestone-sc",
+  "name": "Deck for Milestone XProtect",
+  "author": "Pavel Kotyza",
+  "description": "Milestone XProtect Smart Client keyboard shortcuts on Stream Deck keys: play / pause, previous / next image, first / last, fast forward / backward, snapshot, export, bookmarks, smart search, PTZ presets and zoom, view navigation and layouts - plus any camera or view by number and any shortcut you assign in Settings > Keyboard. Windows natively; on a Mac through Parallels, VMware or Remote Desktop. Ready-made profiles for Stream Deck, Mini and XL. Independent project, not affiliated with Milestone Systems or Elgato. https://www.4xs.dev",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/kotyzap/Stream-Deck-Milestone-Plugin",
+  "download_url": "https://github.com/kotyzap/Stream-Deck-Milestone-Plugin/releases/download/v1.0.0/com.4xsdev.milestone-sc-kofi.streamDeckPlugin",
+  "sha256": "01223882ccff2e675aff003ef03a67bca14ae7078aed37f995fc1902f792c994",
+  "license": "MIT"
+}
