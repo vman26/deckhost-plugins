@@ -1,0 +1,11 @@
+{
+  "id": "com.philipgerke.awake",
+  "name": "Awake",
+  "author": "Philip Gerke",
+  "description": "An Awake plugin for the Elgato Stream Deck",
+  "version": "2.1.1",
+  "repository": "https://github.com/pgerke/streamdeck-awake",
+  "download_url": "https://github.com/pgerke/streamdeck-awake/releases/download/v2.1.1/com.philipgerke.awake.streamDeckPlugin",
+  "sha256": "48b61d2baa5e041dd1b8748222b08c04f495584915fce79e19f88921b830a734",
+  "license": "MIT"
+}

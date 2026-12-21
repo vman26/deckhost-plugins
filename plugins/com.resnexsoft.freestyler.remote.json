@@ -1,0 +1,11 @@
+{
+  "id": "com.resnexsoft.freestyler.remote",
+  "name": "Freestyler Remote (Unofficial)",
+  "author": "Jeremy Wiley",
+  "description": "Remote Control for Freestyler",
+  "version": "1.3.0.0",
+  "repository": "https://github.com/jwileyfl/streamdeck-freestyler",
+  "download_url": "https://github.com/jwileyfl/streamdeck-freestyler/releases/download/v1.3.0/com.resnexsoft.freestyler.remote.streamDeckPlugin",
+  "sha256": "ff480bcd5c43bd189e9943317c21f174de82535519760f436902132ca0fee8d1",
+  "license": "GPL-3.0"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "com.teamvrotek.claudepeak",
+  "name": "Claude Peak Ticker",
+  "author": "VROTEK OÜ",
+  "description": "Track Claude’s peak and off-peak hours from promoclock.co with a live countdown. Choose from five colour themes, adjust the refresh interval and press the key to open your local claude-spend usage dashboard.",
+  "version": "1.5",
+  "repository": "https://github.com/teamvrotek/claude-peak-streamdeck-ticker",
+  "download_url": "https://github.com/teamvrotek/claude-peak-streamdeck-ticker/releases/download/1.5/com.teamvrotek.claudepeak.streamDeckPlugin",
+  "sha256": "242356c1a1688ebd4783040970e4de8f670827575cf269604a290e3168b3f272",
+  "license": "MIT"
+}

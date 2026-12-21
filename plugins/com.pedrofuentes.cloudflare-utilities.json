@@ -1,0 +1,11 @@
+{
+  "id": "com.pedrofuentes.cloudflare-utilities",
+  "name": "Cloudflare Utilities",
+  "author": "Pedro Fuentes",
+  "description": "A set of utilities to display information from Cloudflare on your Stream Deck",
+  "version": "1.2.1.0",
+  "repository": "https://github.com/pedrofuentes/stream-deck-cloudflare-utilities",
+  "download_url": "https://github.com/pedrofuentes/stream-deck-cloudflare-utilities/releases/download/v1.2.1/com.pedrofuentes.cloudflare-utilities.streamDeckPlugin",
+  "sha256": "a590a1f5bd89167430f725a7c7365c33001f51429f197ef8ecb3c5e2bbbdf627",
+  "license": "MIT"
+}

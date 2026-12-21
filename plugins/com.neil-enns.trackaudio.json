@@ -1,0 +1,11 @@
+{
+  "id": "com.neil-enns.trackaudio",
+  "name": "TrackAudio",
+  "author": "Neil Enns",
+  "description": "Provides buttons for controlling TrackAudio",
+  "version": "4.4.0.0",
+  "repository": "https://github.com/neilenns/streamdeck-trackaudio",
+  "download_url": "https://github.com/neilenns/streamdeck-trackaudio/releases/download/v4.4.0/com.neil-enns.trackaudio.streamDeckPlugin",
+  "sha256": "58149cfed8282268d12796a7cf442035410b9b49062f984864d9b3c13b3c3756",
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "io.github.mspiechowicz.applauncher",
+  "name": "App Launcher",
+  "author": "frogius",
+  "description": "Launch any installed app or Steam game from an OpenDeck key, with sharp icons: the SVG or largest PNG of your icon theme, Steam library art for games, a border in the app's own colour and a launch animation. Searchable app picker. Linux, zero dependencies.",
+  "version": "2.0.0",
+  "repository": "https://github.com/MSpiechowicz/opendeck-app-launcher",
+  "download_url": "https://github.com/MSpiechowicz/opendeck-app-launcher/releases/download/v2.0.0/AppLauncher.zip",
+  "sha256": "5576c8801daedbf51a2fc45fb86030f86089486ec605353a6095163d7e9eb7e2",
+  "license": "GPL-3.0"
+}

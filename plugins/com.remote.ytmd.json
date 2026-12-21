@@ -1,0 +1,10 @@
+{
+  "id": "com.remote.ytmd",
+  "name": "YTMD Encoder Remote",
+  "author": "Levin Ng",
+  "description": "A Plugin to control YTMD from your StreamDeck Plus",
+  "version": "2.0.0",
+  "repository": "https://github.com/levindecaro/streamdeck-ytmd-remote",
+  "download_url": "https://github.com/levindecaro/streamdeck-ytmd-remote/releases/download/v2.0.0/com.remote.ytmd.streamDeckPlugin",
+  "sha256": "03f7677a5734e559262c6f644804ef4f99bfaf62e546f9c3806fcbef342aa6a8"
+}

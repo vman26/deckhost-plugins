@@ -1,0 +1,11 @@
+{
+  "id": "io.github.matesss123.rnote",
+  "name": "Rnote",
+  "author": "matesss123",
+  "description": "Use the Rnote laser pointer, drawing tools, colors and widths. Edit, zoom and save the active document on Windows.",
+  "version": "1.1.0.0",
+  "repository": "https://github.com/matesss123/rnote-stream-deck",
+  "download_url": "https://github.com/matesss123/rnote-stream-deck/releases/download/v1.1.0/Rnote.streamDeckPlugin",
+  "sha256": "6706a8b30bcc28e908cb147cf9cf0d081ef3b62b6d7d0379fcd8f670b9b2702e",
+  "license": "MIT"
+}

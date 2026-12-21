@@ -1,0 +1,11 @@
+{
+  "id": "com.myika.code-deck",
+  "name": "Code Deck",
+  "author": "Myika AI",
+  "description": "Claude Code control pad — live session status, one-press accept/reject, model and effort control, hold-to-talk voice.",
+  "version": "1.0.1.0",
+  "repository": "https://github.com/Myikaai/code-deck",
+  "download_url": "https://github.com/Myikaai/code-deck/releases/download/v1.0.1/com.myika.code-deck.streamDeckPlugin",
+  "sha256": "d54bb7a03d055cf6249c297d45d7c93573d2b6821ee735f16b66fbc507bf305c",
+  "license": "MIT"
+}

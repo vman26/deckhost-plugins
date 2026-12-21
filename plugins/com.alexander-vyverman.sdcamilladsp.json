@@ -1,0 +1,10 @@
+{
+  "id": "com.alexander-vyverman.sdcamilladsp",
+  "name": "sdcamilladsp",
+  "author": "Alexander Vyverman",
+  "description": "Control camillaDSP with StreamDeck",
+  "version": "0.2.0.0",
+  "repository": "https://github.com/alex-vyverman/camilladsp_streamdeck",
+  "download_url": "https://github.com/alex-vyverman/camilladsp_streamdeck/releases/download/v0.2.0/com.alexander-vyverman.sdcamilladsp.streamDeckPlugin",
+  "sha256": "e2c15751d31b646a513ca1196addc33758a560b7522a7acce67ac949880e200e"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "com.antvenom.glorymouseunlock",
+  "name": "GloryMouseUnlock",
+  "author": "AntVenom",
+  "description": "Lighting, live effects, DPI and profiles for Glorious mice, without Glorious Core. Needs the GloryMouseUnlock app.",
+  "version": "1.0.0.7",
+  "repository": "https://github.com/TheAntVenom/GloryMouseUnlock",
+  "download_url": "https://github.com/TheAntVenom/GloryMouseUnlock/releases/download/v1.3.2/GloryMouseUnlock.streamDeckPlugin",
+  "sha256": "43650119ed672e7abab6bd2c8dc3abd362b07cb49fee0e98b210655718c4d1cd",
+  "license": "GPL-3.0"
+}

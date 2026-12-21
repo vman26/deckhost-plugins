@@ -1,0 +1,10 @@
+{
+  "id": "com.diy.obs",
+  "name": "OBS Deck",
+  "author": "cherry-terry",
+  "description": "OBS Studio on your Stream Dock: knobs for every audio track with live meters, stream and record with on-air frames, scenes, virtual camera, replay and more. Uses the WebSocket server built into OBS 28+",
+  "version": "1.0.0",
+  "repository": "https://github.com/cherry-terry/obs-deck-v1.0.0",
+  "download_url": "https://github.com/cherry-terry/obs-deck-v1.0.0/releases/download/v1.0.0/ObsDeck-v1.0.0-plugin.zip",
+  "sha256": "529f46b123d25a152fb0a6e46709fe5a5f60ca5a9a88bcc57bd35e4b0cbab946"
+}

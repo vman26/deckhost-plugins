@@ -1,0 +1,11 @@
+{
+  "id": "com.visualdeck.vs",
+  "name": "VisualDeck",
+  "author": "VisualDeck",
+  "description": "Controls Visual Studio (debugging, build, editor) through a Visual Studio extension, without keyboard emulation. Includes an instance switcher and a debug overview.",
+  "version": "0.3.0.0",
+  "repository": "https://github.com/remostirnimann/VisualDeck",
+  "download_url": "https://github.com/remostirnimann/VisualDeck/releases/download/v0.3.0/VisualDeck-0.3.0.streamDeckPlugin",
+  "sha256": "8c56e0ebc4c671a1ea77251d5a0ad99b3c4c2e45994629b170c10e174bbd9bcf",
+  "license": "MIT"
+}

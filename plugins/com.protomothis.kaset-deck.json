@@ -1,0 +1,11 @@
+{
+  "id": "com.protomothis.kaset-deck",
+  "name": "Kaset Deck",
+  "author": "Protomothis",
+  "description": "Control Kaset, the native YouTube Music app for macOS: playback keys, ratings, a volume dial and a queue browser.",
+  "version": "0.3.0.0",
+  "repository": "https://github.com/Protomothis/kaset-deck",
+  "download_url": "https://github.com/Protomothis/kaset-deck/releases/download/v0.3.0/com.protomothis.kaset-deck.streamDeckPlugin",
+  "sha256": "f5374778af0ef0514ff2a7c77a0100cab065f44b5c48d727768c02e84f526d9c",
+  "license": "MIT"
+}

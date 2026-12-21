@@ -1,0 +1,11 @@
+{
+  "id": "com.jbrick2070.vjster",
+  "name": "VJster",
+  "author": "Jeffrey A. Brick",
+  "description": "Ride the speed and quality of the video playing in Chrome from your Stream Deck: dials for speed, fine nudge and FX speed, keys for presets, play/pause and tab pinning. Works with the VJster Chrome extension; nothing leaves this computer.",
+  "version": "0.2.0.0",
+  "repository": "https://github.com/jbrick2070/vjster",
+  "download_url": "https://github.com/jbrick2070/vjster/releases/download/0.2.0/com.jbrick2070.vjster.streamDeckPlugin",
+  "sha256": "dc2e4bd938ab9b79be2c06e83946a85de994763bc5e11d916acd12b43a2d09f9",
+  "license": "GPL-2.0"
+}

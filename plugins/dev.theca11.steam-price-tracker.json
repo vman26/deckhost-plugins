@@ -1,0 +1,11 @@
+{
+  "id": "dev.theca11.steam-price-tracker",
+  "name": "Steam Price Tracker",
+  "author": "the_ca11",
+  "description": "Display the current price of any Steam app. Keep track of discounts and don't miss out on a bargain!",
+  "version": "1.2.0.0",
+  "repository": "https://github.com/theca11/steam-price-tracker",
+  "download_url": "https://github.com/theca11/steam-price-tracker/releases/download/v1.2.0/Steam-Price-Tracker-Plugin-v1.2.0.streamDeckPlugin",
+  "sha256": "5fed3edef1c6c96258bb992638659c557b8184695fb2f7d8e17553d9155601e9",
+  "license": "MIT"
+}

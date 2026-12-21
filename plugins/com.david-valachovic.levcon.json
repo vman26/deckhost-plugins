@@ -1,0 +1,10 @@
+{
+  "id": "com.david-valachovic.levcon",
+  "name": "LevCon",
+  "author": "David Valachovic",
+  "description": "Windows Audio Levels Controller",
+  "version": "0.1.0.0",
+  "repository": "https://github.com/adenflorian/LevCon",
+  "download_url": "https://github.com/adenflorian/LevCon/releases/download/0.1.0.0/com.david-valachovic.levcon.sdPlugin.streamDeckPlugin",
+  "sha256": "30a1d6ecae05df70d82812d6d61ad144f31cbbbf2086f5aaabbfdf94ee5f0f9e"
+}

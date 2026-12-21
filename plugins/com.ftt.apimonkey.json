@@ -1,0 +1,11 @@
+{
+  "id": "com.ftt.apimonkey",
+  "name": "API Monkey",
+  "author": "ft-t",
+  "description": "Send HTTP(S) API commands and see the result on the Stream Deck.",
+  "version": "1.0.18.0",
+  "repository": "https://github.com/ft-t/apimonkey",
+  "download_url": "https://github.com/ft-t/apimonkey/releases/download/1.0.18/com.ftt.apimonkey.sdPlugin.zip",
+  "sha256": "d2b7b2126aac7bb6106338454cc77664c7640db8de8912e819e16f476f8d83aa",
+  "license": "MIT"
+}

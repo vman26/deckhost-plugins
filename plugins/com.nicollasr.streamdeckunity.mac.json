@@ -1,0 +1,11 @@
+{
+  "id": "com.nicollasr.streamdeckunity.mac",
+  "name": "Unity",
+  "author": "Nicollas R.",
+  "description": "Enables Stream Deck integration with Unity.",
+  "version": "2.0.1",
+  "repository": "https://github.com/nicollasricas/decks-unity",
+  "download_url": "https://github.com/nicollasricas/decks-unity/releases/download/v2.0.1/com.nicollasr.streamdeckunity.mac.streamDeckPlugin",
+  "sha256": "c0c0096f08fc45add5931aff0babdce3f8d89784aafbce6ee008a3486c565cd5",
+  "license": "MIT"
+}

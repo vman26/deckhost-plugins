@@ -1,0 +1,11 @@
+{
+  "id": "com.len.busy",
+  "name": "Busy Toggle",
+  "author": "lenadweb",
+  "description": "A one-press status light for your desk: green means you are free to talk, red means busy, do not disturb. Works on keys and Stream Deck+ dials.",
+  "version": "0.1.2.0",
+  "repository": "https://github.com/lenadweb/stream-deck-busy-plugin",
+  "download_url": "https://github.com/lenadweb/stream-deck-busy-plugin/releases/download/v0.1.2.0/com.len.busy.streamDeckPlugin",
+  "sha256": "de22538ce488536d4a6c58876fbc9193daa0522cf65fb19fc0d336f089c34848",
+  "license": "MIT"
+}

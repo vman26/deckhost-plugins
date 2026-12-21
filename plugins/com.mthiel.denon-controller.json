@@ -1,0 +1,10 @@
+{
+  "id": "com.mthiel.denon-controller",
+  "name": "Receiver Control",
+  "author": "Matthew Thiel",
+  "description": "Uses the network interface on many Denon/Marantz receivers to control basic functions. Requires a model with HEOS support for network control.",
+  "version": "0.7.6.0",
+  "repository": "https://github.com/mthiel/stream-deck-denon-receiver",
+  "download_url": "https://github.com/mthiel/stream-deck-denon-receiver/releases/download/v0.7.6/com.mthiel.denon-controller.streamDeckPlugin",
+  "sha256": "ad37fbeb31e6dff60238dda16fbf9c0b1bae2bfcc9dbbad353ccafbbb8cae445"
+}

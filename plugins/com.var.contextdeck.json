@@ -1,0 +1,11 @@
+{
+  "id": "com.var.contextdeck",
+  "name": "ContextDeck",
+  "author": "Var",
+  "description": "Context-aware keys and dials for every app and website, on macOS, Windows and Linux (OpenDeck). Three levels (system, app, site), pages, live info keys, any LLM, and ✨ one-press setup for new apps.",
+  "version": "0.6.0.0",
+  "repository": "https://github.com/varunlakshmaiah/contextdeck",
+  "download_url": "https://github.com/varunlakshmaiah/contextdeck/releases/download/v0.6.0/ContextDeck-0.6.0.streamDeckPlugin",
+  "sha256": "d0a07746ae40e2947fc06d5d8e4a167505bd82f6e40bf5004dcf6570706cd486",
+  "license": "MIT"
+}

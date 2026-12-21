@@ -1,0 +1,11 @@
+{
+  "id": "com.arkyasmal.windowactions",
+  "name": "Window Actions",
+  "author": "Arky Asmal",
+  "description": "Perform any window action with window ids. Window Ids can be a full or partial title, filename, class name, or hwnd. \n\nGeneral Window actions: \n- Minimize Windows\n- Maximize Windows\n- Focus Windows\n- Close Windows\n- Move Windows\n- Resize Windows\n- Toggle Fullscreen Mode on Windows\n- Force Windows to stay on top\n\nFor heavy users:\n- Navigate Virtual Desktops\n- Create Virtual Desktops \n- Move Windows across Virtual Desktops\n- Move Windows across Monitors",
+  "version": "4.2.2",
+  "repository": "https://github.com/aasmal97/Window-Actions",
+  "download_url": "https://github.com/aasmal97/Window-Actions/releases/download/v4.2.2/com.arkyasmal.windowactions.streamDeckPlugin",
+  "sha256": "1d8b949e36e8775efb0b5371445e021ddd63bdb78ee114dfa86bb0e6e66dde93",
+  "license": "MIT"
+}

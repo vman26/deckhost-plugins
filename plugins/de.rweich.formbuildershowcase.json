@@ -1,0 +1,11 @@
+{
+  "id": "de.rweich.formbuildershowcase",
+  "name": "Formbuilder showcase",
+  "author": "rweich",
+  "description": "a plugin to show / test the abilities of the formbuilder",
+  "version": "1.0.0",
+  "repository": "https://github.com/rweich/streamdeck-formbuilder-showcase",
+  "download_url": "https://github.com/rweich/streamdeck-formbuilder-showcase/releases/download/v1.0.0/de.rweich.formbuildershowcase.streamDeckPlugin",
+  "sha256": "40bf71311c84487ed007ec050d88fe719ccebf8814a0cbdf8e9c6083c524dcda",
+  "license": "MIT"
+}

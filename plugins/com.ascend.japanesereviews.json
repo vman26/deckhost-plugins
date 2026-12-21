@@ -1,0 +1,11 @@
+{
+  "id": "com.ascend.japanesereviews",
+  "name": "Japanese Reviews",
+  "author": "Ascend (Will Eddins)",
+  "description": "Displays the number of current reviews across Japanese learning sites.",
+  "version": "2.0.0.0",
+  "repository": "https://github.com/ascendedguard/streamdeck-japanesereviews",
+  "download_url": "https://github.com/ascendedguard/streamdeck-japanesereviews/releases/download/v2.0.0/com.ascend.japanesereviews.streamDeckPlugin",
+  "sha256": "e65c122df6dc54d7e9d024d15258085def48c3458c7a109fa271072ba44bed1e",
+  "license": "MIT"
+}

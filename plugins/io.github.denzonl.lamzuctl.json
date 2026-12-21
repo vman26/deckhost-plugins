@@ -1,0 +1,11 @@
+{
+  "id": "io.github.denzonl.lamzuctl",
+  "name": "Lamzu Mouse Control",
+  "author": "DenzoNL",
+  "description": "Unofficial Stream Deck plugin for Lamzu gaming mice: switch profiles and DPI, and show battery. Requires the lamzuctl agent (lamzud).",
+  "version": "2.1.0",
+  "repository": "https://github.com/DenzoNL/lamzuctl",
+  "download_url": "https://github.com/DenzoNL/lamzuctl/releases/download/v0.2.0/lamzuctl-streamdeck-0.2.0.streamDeckPlugin",
+  "sha256": "f31c3c53099aa7e4f8d78f472a5852d7c1210e0cfd87ff4b0df912c3b8790348",
+  "license": "MIT"
+}

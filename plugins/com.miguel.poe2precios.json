@@ -1,0 +1,11 @@
+{
+  "id": "com.miguel.poe2precios",
+  "name": "PoE2 Precios",
+  "author": "isTitanic8189",
+  "description": "Price check de Path of Exile 2 con poe.ninja: una tecla copia el objeto, otra muestra el precio",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/isTitanic8189/poe2-precios-streamdeck",
+  "download_url": "https://github.com/isTitanic8189/poe2-precios-streamdeck/releases/download/v1.0.0/com.miguel.poe2precios.streamDeckPlugin",
+  "sha256": "ee56679ad824dc71854307057aedb47b8fa476e52ec21cfa105ffb26b867762d",
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "com.github.eliankars.multiple-counters",
+  "name": "Multiple Counters",
+  "author": "Elian Kars",
+  "description": "[1.2.2.0] A Stream Deck plugin that lets you group multiple counters and reset them all with a single button press. Perfect for stream sessions, production tracking, quality control counts, or any situation where you need to monitor and reset multiple counts together.",
+  "version": "1.2.2.0",
+  "repository": "https://github.com/ElianKars/StreamDeck-Multiple-Counters",
+  "download_url": "https://github.com/ElianKars/StreamDeck-Multiple-Counters/releases/download/v1.2.2/com.github.eliankars.multiple-counters.streamDeckPlugin",
+  "sha256": "d73c74bb5598f5782de69742baeac0be9c4cb842b62fb04612331c34fb42dd50",
+  "license": "MIT"
+}

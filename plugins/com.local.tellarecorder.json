@@ -1,0 +1,11 @@
+{
+  "id": "com.local.tellarecorder",
+  "name": "Tella Recorder",
+  "author": "Local",
+  "description": "Start/Stop and Pause/Resume Tella recordings in the background, with keys that follow Tella's live recording state.",
+  "version": "1.0.3.0",
+  "repository": "https://github.com/everydaywithaiteam/tella_plugin_for_elgato_streamdeck",
+  "download_url": "https://github.com/everydaywithaiteam/tella_plugin_for_elgato_streamdeck/releases/download/v1.0.3/TellaRecorder.streamDeckPlugin",
+  "sha256": "d4d733479fa09c40ad6879ec400754292bef0b6fd688b7d6dac8f38865853005",
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "uk.ac.arts.obs",
+  "name": "OBS+",
+  "author": "Tom Lynch",
+  "description": "Improved OBS actions using OBS WebSockets.",
+  "version": "0.1.4",
+  "repository": "https://github.com/unknowndomain/streamdeck-obs-plus",
+  "download_url": "https://github.com/unknowndomain/streamdeck-obs-plus/releases/download/0.1.4/uk.ac.arts.obs.streamDeckPlugin",
+  "sha256": "ab4d7620cde1b9db951e8169c2a8a36241dfae099f47554619ce76b6e5c4b2b7",
+  "license": "GPL-3.0"
+}

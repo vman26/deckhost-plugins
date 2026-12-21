@@ -1,0 +1,11 @@
+{
+  "id": "me.alexcarvalho.rexdeck",
+  "name": "Rex Deck",
+  "author": "Alexandre Carvalho",
+  "description": "Triage and drive the agents running in Rex from a Stream Deck +.",
+  "version": "0.2.0.0",
+  "repository": "https://github.com/AlexMC/rex-deck",
+  "download_url": "https://github.com/AlexMC/rex-deck/releases/download/v0.2.0/me.alexcarvalho.rexdeck.streamDeckPlugin",
+  "sha256": "59d01f0e4eac902da1f0f50d218bddf7d56c82b03b4e02290b2611e719bf0351",
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "com.nicollasr.streamdeckvs",
+  "name": "Visual Studio",
+  "author": "Nicollas R.",
+  "description": "Enables Stream Deck integration with Visual Studio (2017, 2019 & 2022).",
+  "version": "3.3.3",
+  "repository": "https://github.com/nicollasricas/streamdeckvs",
+  "download_url": "https://github.com/nicollasricas/streamdeckvs/releases/download/3.3.3/com.nicollasr.streamdeckvs.streamDeckPlugin",
+  "sha256": "f8e7e3126ca38189492df6749b431c680f5ebfdadb40e7acb9084238c94304a6",
+  "license": "MIT"
+}

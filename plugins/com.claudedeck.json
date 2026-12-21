@@ -1,0 +1,10 @@
+{
+  "id": "com.claudedeck",
+  "name": "Claude Deck",
+  "author": "Claude Deck",
+  "description": "Shows Claude Code usage stats on your Stream Deck / OpenDeck.",
+  "version": "0.3.2",
+  "repository": "https://github.com/alejandrosnz/claude-deck",
+  "download_url": "https://github.com/alejandrosnz/claude-deck/releases/download/v0.3.2/claude-deck-v0.3.2.streamDeckPlugin",
+  "sha256": "8e6d616e8a209d97a49b98774ff8be5c744b06d05f6dabe399c70d876bfa5a11"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "io.paymos.monitor",
+  "name": "Paymos Merchant Monitor",
+  "author": "Paymos Labs",
+  "description": "Monitor Paymos Merchant API health and clock skew, track unified double-entry asset balances, and launch Sandbox test invoices from Stream Deck.",
+  "version": "1.0.1.0",
+  "repository": "https://github.com/Paymos-labs/elgato-streamdeck-paymos",
+  "download_url": "https://github.com/Paymos-labs/elgato-streamdeck-paymos/releases/download/v1.0.1/io.paymos.monitor-1.0.1.streamDeckPlugin",
+  "sha256": "486f1463dd29b01c2c26e80a2fcfc37865b9ec2efaaeae9f4b2fed580432ea21",
+  "license": "MIT"
+}

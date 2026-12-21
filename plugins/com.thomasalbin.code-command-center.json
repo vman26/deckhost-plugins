@@ -1,0 +1,10 @@
+{
+  "id": "com.thomasalbin.code-command-center",
+  "name": "Code Command Center",
+  "author": "Thomas Albin",
+  "description": "Status lights for Claude Code sessions in the Claude desktop app and VS Code, and plan usage.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/ThomasAlbin/code-command-center",
+  "download_url": "https://github.com/ThomasAlbin/code-command-center/releases/download/v1.0.0/com.thomasalbin.code-command-center.streamDeckPlugin",
+  "sha256": "bef109c094bbe5d41e56ff611289ff47ad0e41e365a9d0713cb909d87ee3e5cd"
+}

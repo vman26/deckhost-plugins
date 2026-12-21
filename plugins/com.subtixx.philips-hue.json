@@ -1,0 +1,11 @@
+{
+  "id": "com.subtixx.philips-hue",
+  "name": "Philips Hue Advanced",
+  "author": "subtixx",
+  "description": "Control your Philips Hue lights.",
+  "version": "1.5",
+  "repository": "https://github.com/Subtixx/elgato-ph",
+  "download_url": "https://github.com/Subtixx/elgato-ph/releases/download/1.5/com.subtixx.philips-hue.streamDeckPlugin",
+  "sha256": "2d3b4aa2d0b3fe76eccae726f1215cb7b6f55ee08c1b11420ec929ee93336cd0",
+  "license": "GPL-3.0"
+}

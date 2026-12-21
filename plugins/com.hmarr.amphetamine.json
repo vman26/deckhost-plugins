@@ -1,0 +1,11 @@
+{
+  "id": "com.hmarr.amphetamine",
+  "name": "Amphetamine",
+  "author": "Harry Marr",
+  "description": "Control Amphetamine with your Stream Deck",
+  "version": "0.1.0",
+  "repository": "https://github.com/hmarr/streamdeck-amphetamine",
+  "download_url": "https://github.com/hmarr/streamdeck-amphetamine/releases/download/v0.1.0/com.hmarr.amphetamine.streamDeckPlugin",
+  "sha256": "3b5108d53361634bb679dccb8049201466f114570346c922325ba42bedb66b00",
+  "license": "MIT"
+}

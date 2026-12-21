@@ -1,0 +1,10 @@
+{
+  "id": "ru.yandex.music",
+  "name": "Yandex Music",
+  "author": "qwertyonek",
+  "description": "Управление Яндекс Музыкой через OpenDeck / Stream Deck.",
+  "version": "2.1.1",
+  "repository": "https://github.com/qwertyonek/yamusic-streamdeck-plugin",
+  "download_url": "https://github.com/qwertyonek/yamusic-streamdeck-plugin/releases/download/v2.1.1/ru.yandex.music.sdPlugin.zip",
+  "sha256": "7b3baacd56b6354fdda9bfcfb6b89f88e5c7f1b36ad19c5c167953706fed4940"
+}

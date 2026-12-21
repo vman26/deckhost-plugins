@@ -1,0 +1,11 @@
+{
+  "id": "com.verringer.lastfm",
+  "name": "Last.fm",
+  "author": "Verringer",
+  "description": "Access Last.fm from within Stream Deck",
+  "version": "1.0.2",
+  "repository": "https://github.com/Verringer/streamdeck-lastfm",
+  "download_url": "https://github.com/Verringer/streamdeck-lastfm/releases/download/v1.0.2/com.verringer.lastfm.streamDeckPlugin",
+  "sha256": "a6ad8f00d57dcf7f72dfb6009965194f7bbdee6e24a0b871614f43450a8ed97e",
+  "license": "MIT"
+}

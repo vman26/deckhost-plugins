@@ -1,0 +1,10 @@
+{
+  "id": "com.benedictschlegel.pccontrol",
+  "name": "PC Control",
+  "author": "Benedict Schlegel",
+  "description": "Fenster oben, Deckkraft, Desktops, wach halten und gespeicherte Anordnungen.",
+  "version": "0.2.0.0",
+  "repository": "https://github.com/OnkelHomie/pc-control",
+  "download_url": "https://github.com/OnkelHomie/pc-control/releases/download/v0.2.0/com.benedictschlegel.pccontrol.streamDeckPlugin",
+  "sha256": "353ffcf1149b9b2b019d04654dc0dba6ca4046efd1d907d4499fab571cddfb15"
+}

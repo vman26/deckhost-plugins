@@ -1,0 +1,11 @@
+{
+  "id": "dev.flowingspdg.newtek",
+  "name": "NewTek Unofficial",
+  "author": "Shugo Kawamura",
+  "description": "Un-official NewTek Video Integration App",
+  "version": "0.1.3",
+  "repository": "https://github.com/FlowingSPDG/streamdeck-newtek",
+  "download_url": "https://github.com/FlowingSPDG/streamdeck-newtek/releases/download/v0.1.3/dev.flowingspdg.newtek.streamDeckPlugin",
+  "sha256": "d41d4a46ff22a3bf9b385bba04ddfab5fb8767c78418d8c83edbbd18c9a1d81d",
+  "license": "MIT"
+}

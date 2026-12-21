@@ -1,0 +1,11 @@
+{
+  "id": "dev.74nu5.ytmdstrip",
+  "name": "Full Strip for YTMD",
+  "author": "74nu5",
+  "description": "Shows the current YouTube Music Desktop track across the full width of the Stream Deck + touch strip: album art, title, artist and progress. Requires YouTube Music Desktop with its companion server enabled.",
+  "version": "1.0.2.0",
+  "repository": "https://github.com/74nu5/ytmd-full-strip",
+  "download_url": "https://github.com/74nu5/ytmd-full-strip/releases/download/v1.0.2/dev.74nu5.ytmdstrip.streamDeckPlugin",
+  "sha256": "6e36439e778d6bfbf58079b160b26c5368d298ac610e8057d5c0195b6edcc766",
+  "license": "MIT"
+}

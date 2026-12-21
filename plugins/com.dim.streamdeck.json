@@ -1,0 +1,11 @@
+{
+  "id": "com.dim.streamdeck",
+  "name": "DIM Stream Deck",
+  "author": "fcannizzaro",
+  "description": "Use Destiny Item Manager from your Stream Deck! Equip Loadouts, Pull Items, Search and much more",
+  "version": "3.4.0.0",
+  "repository": "https://github.com/dim-stream-deck/com.dim.streamdeck",
+  "download_url": "https://github.com/dim-stream-deck/com.dim.streamdeck/releases/download/3.4.0/com.dim.streamdeck.streamDeckPlugin",
+  "sha256": "8e4b1863f12cc5f76e20a7eec20454dd3f21d84e2469193b08fa59823cd7b134",
+  "license": "GPL-3.0"
+}

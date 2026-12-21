@@ -1,0 +1,11 @@
+{
+  "id": "com.feydelight.serialirblaster",
+  "name": "Serial IR Blaster",
+  "author": "FeyDelight",
+  "description": "Allow a serial controlled IR blaster to be configured. This allows sending multiple actions after eachother.",
+  "version": "1.2",
+  "repository": "https://github.com/feydelight/StreamDeck-SerialIRBlaster",
+  "download_url": "https://github.com/feydelight/StreamDeck-SerialIRBlaster/releases/download/release/1.2/com.feydelight.serialirblaster.streamDeckPlugin",
+  "sha256": "6accaf1db61a3964f04e7d9765097a00fbdbf75351662799cc60570f33e8b821",
+  "license": "MIT"
+}

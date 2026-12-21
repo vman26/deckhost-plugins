@@ -1,0 +1,10 @@
+{
+  "id": "com.jifish.null",
+  "name": "Null Button",
+  "author": "JiFish",
+  "description": "A button that does absolutely nothing.",
+  "version": "1.1.0",
+  "repository": "https://github.com/JiFish/stream-deck-plugins",
+  "download_url": "https://github.com/JiFish/stream-deck-plugins/releases/download/v1.1.0/Null-Button-1.1.0.streamDeckPlugin",
+  "sha256": "25646a754148d158d843d441b633eea07fbb98009f7fbc2d05a98fcec42e66ca"
+}

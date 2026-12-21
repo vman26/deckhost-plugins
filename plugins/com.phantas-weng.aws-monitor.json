@@ -1,0 +1,10 @@
+{
+  "id": "com.phantas-weng.aws-monitor",
+  "name": "AWS Monitor",
+  "author": "Phantas Weng",
+  "description": "Implemented using the AWS SDK to monitor various statuses on AWS.",
+  "version": "1.5.0.0",
+  "repository": "https://github.com/PhantasWeng/streamdeck-aws-monitor",
+  "download_url": "https://github.com/PhantasWeng/streamdeck-aws-monitor/releases/download/v1.5.0.0/com.phantas-weng.aws-monitor.streamDeckPlugin",
+  "sha256": "0b884bfd5a01bdc319a4fa4564bd0c0d3de28218b638f71ab4b098f04a8d9dd7"
+}

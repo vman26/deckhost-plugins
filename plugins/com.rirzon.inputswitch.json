@@ -1,0 +1,11 @@
+{
+  "id": "com.rirzon.inputswitch",
+  "name": "InputSwitch",
+  "author": "Rirzon",
+  "description": "Switch monitor inputs using DDC/CI.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/Rirzon/InputSwitch",
+  "download_url": "https://github.com/Rirzon/InputSwitch/releases/download/v1.0.0/InputSwitch.streamDeckPlugin",
+  "sha256": "0d3e545f17e3f6c3ec7bbb4039fb8ecf876db31d4881c84eae9c883f674d202f",
+  "license": "MIT"
+}

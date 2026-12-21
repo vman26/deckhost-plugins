@@ -1,0 +1,11 @@
+{
+  "id": "com.ggusev.loremflickr",
+  "name": "LoremFlickr",
+  "author": "Grigoriy Gusev",
+  "description": "Get images from LoremFlickr",
+  "version": "1.3.2",
+  "repository": "https://github.com/gri-gus/loremflickr-streamdeck-plugin",
+  "download_url": "https://github.com/gri-gus/loremflickr-streamdeck-plugin/releases/download/v1.3.2/com.ggusev.loremflickr.streamDeckPlugin",
+  "sha256": "6d10cf1399a7c7fd8d6e86764f542263dc1f89dc108bee662b3548db90d4c10e",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "com.canaryknight.macos-binings",
+  "name": "macos-binings",
+  "author": "CanaryKnight",
+  "description": "Macos system binings",
+  "version": "0.1.0.4",
+  "repository": "https://github.com/CanaryKnight/streamdeck-macos-bindings",
+  "download_url": "https://github.com/CanaryKnight/streamdeck-macos-bindings/releases/download/v0.1.0.4/com.canaryknight.macos-binings.streamDeckPlugin",
+  "sha256": "1cd36f2458d077d4854611a7e26cd3059af99b09c544d6e1eff278ba23bf9828"
+}

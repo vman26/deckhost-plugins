@@ -1,0 +1,10 @@
+{
+  "id": "io.github.alexdeveop.edgecockpit",
+  "name": "EdgeCockpit",
+  "author": "AlexDeveOp",
+  "description": "Unofficial, independent fork of StarDeck for the Corsair Xeneon Edge. Ship telemetry and action triggers for Star Citizen. Requires the in-game telemetry service to be enabled.",
+  "version": "0.1.0.30481190",
+  "repository": "https://github.com/AlexDeveOp/EdgeCockpit",
+  "download_url": "https://github.com/AlexDeveOp/EdgeCockpit/releases/download/v0.1.0/EdgeCockpit.streamDeckPlugin",
+  "sha256": "a728aad756a244b38099d19f75be175341488921a3d3d37da0f2ffce1cbb6f48"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "com.nisemonox.audioswitch",
+  "name": "音频切换",
+  "author": "NiseMonox",
+  "description": "切换 Windows 默认播放设备（耳机键、音箱键，或单键来回切换），也可以打开“声音”设置。",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/NiseMonox/streamdeck-audio-switch",
+  "download_url": "https://github.com/NiseMonox/streamdeck-audio-switch/releases/download/v1.0.0/com.nisemonox.audioswitch.streamDeckPlugin",
+  "sha256": "518fad9162238adb0222fca58e1857b47920d01247d8c9e8be609eff557ceb3d",
+  "license": "MIT"
+}

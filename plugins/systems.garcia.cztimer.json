@@ -1,0 +1,11 @@
+{
+  "id": "systems.garcia.cztimer",
+  "name": "CZ Timer",
+  "author": "NyleGarcia",
+  "description": "Star Citizen Pyro contested-zone timers: executive hangar (PYAM) cycle with the five door lights and kill-zone warning, keycard printers, mine hole and the Ruin vault door.",
+  "version": "0.2.0",
+  "repository": "https://github.com/NyleGarcia/cztimer-opendeck",
+  "download_url": "https://github.com/NyleGarcia/cztimer-opendeck/releases/download/v0.2.0/cztimer-opendeck-0.2.0.zip",
+  "sha256": "3b7ed4f658bbeab9a3e2a8a289e0b00c868386d2482201bb376fef9f3101b04b",
+  "license": "MIT"
+}

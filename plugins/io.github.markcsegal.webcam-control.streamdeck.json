@@ -1,0 +1,11 @@
+{
+  "id": "io.github.markcsegal.webcam-control.streamdeck",
+  "name": "Webcam Control",
+  "author": "Mark Segal",
+  "description": "Control your OBSBOT webcam from Stream Deck: AI tracking and framing, manual aim and zoom, white balance and brightness, with live state on every key. Talks to the camera directly over USB, with no extra app required. Unofficial; not affiliated with OBSBOT or Remo Tech.",
+  "version": "0.1.6.0",
+  "repository": "https://github.com/markcsegal/webcam-control",
+  "download_url": "https://github.com/markcsegal/webcam-control/releases/download/v0.1.6/io.github.markcsegal.webcam-control.streamdeck.streamDeckPlugin",
+  "sha256": "0e83edf4f02de066a7060ed2bec41eed7258eb310341a398251f76061ae0519c",
+  "license": "MIT"
+}

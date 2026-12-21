@@ -1,0 +1,10 @@
+{
+  "id": "tf.stilk.steam-server-stats",
+  "name": "Steam Server Stats",
+  "author": "Stilk",
+  "description": "Get stats for your favourite game server that uses Steam's network, right on your Stream Deck.",
+  "version": "0.1.0.0",
+  "repository": "https://github.com/stilktf/steam-server-stats",
+  "download_url": "https://github.com/stilktf/steam-server-stats/releases/download/v0.1.0/tf.stilk.steam-server-stats.streamDeckPlugin",
+  "sha256": "9888a99f758a4ce1eb0c1fd4f313c78cbea96fc08ffa847924eeb9fbc9cb27f7"
+}

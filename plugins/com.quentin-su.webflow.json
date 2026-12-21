@@ -1,0 +1,11 @@
+{
+  "id": "com.quentin-su.webflow",
+  "name": "WebFlow",
+  "author": "Quentin-Su",
+  "description": "Allows users to open websites either in a standard browser or in a private browsing window with a single click.",
+  "version": "1.0.0",
+  "repository": "https://github.com/Quentin-Su/Streamdeck_WebFlow",
+  "download_url": "https://github.com/Quentin-Su/Streamdeck_WebFlow/releases/download/v1.0.0/com.quentin-su.webflow.streamDeckPlugin",
+  "sha256": "6aaf29252af6abe123571ffabde4857e0c74d5669f00bf4b9e4bbbc1ee3af72a",
+  "license": "MIT"
+}

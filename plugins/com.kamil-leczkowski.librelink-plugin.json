@@ -1,0 +1,11 @@
+{
+  "id": "com.kamil-leczkowski.librelink-plugin",
+  "name": "librelink-plugin",
+  "author": "Kamil Leczkowski",
+  "description": "This Stream Deck plugin enables real-time display of glucose data from LibreLink sensors for diabetics. It offers easy-to-read glucose levels directly on your Stream Deck, helping users track their health without needing to open other apps. Ideal for quick monitoring, the plugin syncs with your LibreLink sensor, providing seamless integration for convenient glucose management.",
+  "version": "0.0.0.3",
+  "repository": "https://github.com/Leczok12/streamdeck-librelink-plugin",
+  "download_url": "https://github.com/Leczok12/streamdeck-librelink-plugin/releases/download/0.0.4/com.kamil-leczkowski.librelink-plugin.streamDeckPlugin",
+  "sha256": "fa0c73e2361aa3b699165d31fc2dd375d6ed71014511d0ca3f129c3f35479da4",
+  "license": "MIT"
+}

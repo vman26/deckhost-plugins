@@ -1,0 +1,11 @@
+{
+  "id": "com.chrisregado.googlemeet",
+  "name": "Google Meet",
+  "author": "Chris Regado",
+  "description": "A Stream Deck plugin to manage your Google Meet calls.",
+  "version": "1.6.3.0",
+  "repository": "https://github.com/ChrisRegado/streamdeck-googlemeet",
+  "download_url": "https://github.com/ChrisRegado/streamdeck-googlemeet/releases/download/v1.6.3/com.chrisregado.googlemeet.streamDeckPlugin",
+  "sha256": "f8ade9879d030b4f9d8060fbf2712ca619e121e4a10423798111fd28231522ea",
+  "license": "MIT"
+}

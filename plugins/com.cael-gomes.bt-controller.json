@@ -1,0 +1,10 @@
+{
+  "id": "com.cael-gomes.bt-controller",
+  "name": "Bluetooth LE Controller",
+  "author": "Cael Gomes",
+  "description": "A Stream Deck plugin for controlling any Bluetooth LE device with customizable commands.",
+  "version": "1.0.0.1",
+  "repository": "https://github.com/cael-gomes/streamdeck-ble-plugin",
+  "download_url": "https://github.com/cael-gomes/streamdeck-ble-plugin/releases/download/v1.0.0.1/com.cael-gomes.bt-controller.streamDeckPlugin",
+  "sha256": "a31c78f047091be0a672ec21c03b9249c3f526a14e77ab3c70b42a4c9e0e51ab"
+}

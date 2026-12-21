@@ -1,0 +1,11 @@
+{
+  "id": "com.keygrid.canvas",
+  "name": "KeyGrid Canvas",
+  "author": "nook6e6f6f6b0d0a",
+  "description": "Turns every Stream Deck key into one programmable tiled canvas.",
+  "version": "0.1.1.0",
+  "repository": "https://github.com/nook6e6f6f6b0d0a/keygrid-canvas",
+  "download_url": "https://github.com/nook6e6f6f6b0d0a/keygrid-canvas/releases/download/v0.1.1/com.keygrid.canvas.streamDeckPlugin",
+  "sha256": "826649de7ab4ef6420bb91ba1e4737c1601a85affd90df6c85cf221fb4569468",
+  "license": "MIT"
+}

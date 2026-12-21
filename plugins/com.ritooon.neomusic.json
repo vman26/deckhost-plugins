@@ -1,0 +1,11 @@
+{
+  "id": "com.ritooon.neomusic",
+  "name": "NeoMusic",
+  "author": "Ritooon",
+  "description": "Control Apple Music from your Stream Deck Neo: playback, favorites, volume, shuffle, repeat, playlists and a Now Playing Infobar.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/Ritooon/AppleMusicStreamDeckNeo",
+  "download_url": "https://github.com/Ritooon/AppleMusicStreamDeckNeo/releases/download/v1.0.0/com.ritooon.neomusic.streamDeckPlugin",
+  "sha256": "91a406e9b87b127294b91282eaf554aa2c697bc46d44f5de543932de87d8bc89",
+  "license": "MIT"
+}

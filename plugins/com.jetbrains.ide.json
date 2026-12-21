@@ -1,0 +1,11 @@
+{
+  "id": "com.jetbrains.ide",
+  "name": "JetBrains IDE",
+  "author": "Jacky Liu",
+  "description": "Enables Stream Deck integration with JetBrains IDEs such as IDEA, Rider, WebStorm, Android Studio etc. This plugin requires JetBrains IDE plugin Stream Deck installed.",
+  "version": "1.0.6.1",
+  "repository": "https://github.com/JetBrains/intellij-streamdeck-plugin",
+  "download_url": "https://github.com/JetBrains/intellij-streamdeck-plugin/releases/download/1.0.6.1/com.jetbrains.ide.streamDeckPlugin",
+  "sha256": "d3661d45067836af9cefb295680a4b661a40d6ca8d80998c1b7741e021268325",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "io.github.markcsegal.light-control.streamdeck",
+  "name": "Light Control",
+  "author": "Mark Segal",
+  "description": "Control your Elgato Key Light from Stream Deck: power, brightness and colour temperature, with live state on every key. Talks to the light directly over your local network, with no extra app required. Unofficial; not affiliated with Elgato or Corsair.",
+  "version": "0.2.2.0",
+  "repository": "https://github.com/markcsegal/light-control",
+  "download_url": "https://github.com/markcsegal/light-control/releases/download/v0.2.2/io.github.markcsegal.light-control.streamdeck.streamDeckPlugin",
+  "sha256": "86e02b68fc7ebb5555025c772f5fcd439dd554832e416dfb425c741c80f85bb1",
+  "license": "MIT"
+}

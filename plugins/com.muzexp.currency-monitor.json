@@ -1,0 +1,11 @@
+{
+  "id": "com.muzexp.currency-monitor",
+  "name": "Currency Monitor",
+  "author": "muzexp",
+  "description": "Live currency rates from PrivatBank, Monobank and the NBU, plus crypto prices, on your Stream Deck.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/OliverD25/streamdeck-currency-monitor",
+  "download_url": "https://github.com/OliverD25/streamdeck-currency-monitor/releases/download/v1.0.0/com.muzexp.currency-monitor.streamDeckPlugin",
+  "sha256": "b34c496989803f7efdfc72672e59ccac6f0f1eb4450c4861aa12ad4358e3001f",
+  "license": "MIT"
+}

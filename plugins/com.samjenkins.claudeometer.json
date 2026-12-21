@@ -1,0 +1,11 @@
+{
+  "id": "com.samjenkins.claudeometer",
+  "name": "claude-o-meter",
+  "author": "Sam Jenkins",
+  "description": "A live key showing your current Claude usage: session, weekly, and model-scoped limits as concentric rings. Press to open the usage page.",
+  "version": "2.1.1.0",
+  "repository": "https://github.com/Satal/claude-o-meter",
+  "download_url": "https://github.com/Satal/claude-o-meter/releases/download/v2.1.1/com.samjenkins.claudeometer.streamDeckPlugin",
+  "sha256": "db6692e74f7996318edcebc858f64a9ecb92138af0a3a281c683a7a0e51cdb5d",
+  "license": "MIT"
+}

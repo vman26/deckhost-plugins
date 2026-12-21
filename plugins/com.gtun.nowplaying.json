@@ -1,0 +1,11 @@
+{
+  "id": "com.gtun.nowplaying",
+  "name": "Now Playing Radio",
+  "author": "gtun",
+  "description": "One Stream Deck + dial for Spotify and YouTube Music. Shows whichever app played most recently: art, title, artist, time, shuffle, play/pause, repeat and progress. Press or tap to play/pause, turn for volume, hold for Spotify's song radio or YouTube Music's Start mix. Needs the Spicetify bridge in Spotify and the browser extension for YouTube Music.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/gtun/youTubeMusicStreamDeckControl",
+  "download_url": "https://github.com/gtun/youTubeMusicStreamDeckControl/releases/download/v1.0.0/com.gtun.nowplaying.streamDeckPlugin",
+  "sha256": "8bc338aad39f8efb0bcc3d307bf9dc4f227c98db71d768361f7adb61d6ccaf16",
+  "license": "MIT"
+}

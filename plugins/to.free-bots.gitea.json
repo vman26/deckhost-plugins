@@ -1,0 +1,11 @@
+{
+  "id": "to.free-bots.gitea",
+  "name": "gitea",
+  "author": "free-bots",
+  "description": "Control Gitea via the HTTP API",
+  "version": "0.1.1",
+  "repository": "https://github.com/free-bots/gitea-streamdeck",
+  "download_url": "https://github.com/free-bots/gitea-streamdeck/releases/download/0.1.1/to.free-bots.gitea.streamDeckPlugin",
+  "sha256": "e71c237f3363c78ab1a7af213185bd204424c122cbf6e14e7dd06f6de1a72cdc",
+  "license": "MIT"
+}

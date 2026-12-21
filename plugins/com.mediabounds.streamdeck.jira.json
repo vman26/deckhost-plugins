@@ -1,0 +1,11 @@
+{
+  "id": "com.mediabounds.streamdeck.jira",
+  "name": "Jira",
+  "author": "Daniel Pfeiffer",
+  "description": "A Stream Deck plugin for finding issues in Jira or content in Confluence.",
+  "version": "1.8.0",
+  "repository": "https://github.com/mediabounds/streamdeck-jira",
+  "download_url": "https://github.com/mediabounds/streamdeck-jira/releases/download/1.8.0/com.mediabounds.streamdeck.jira.streamDeckPlugin",
+  "sha256": "b949ec9a9a0e529ec593dd0a26fc6ff52dd090298fc8267c9648a58d7751fd2f",
+  "license": "MIT"
+}

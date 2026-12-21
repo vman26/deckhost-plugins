@@ -1,0 +1,11 @@
+{
+  "id": "com.nthompson.gpu",
+  "name": "GPU Metrics",
+  "author": "Noah Thompson",
+  "description": "Displays information about your GPU.",
+  "version": "2.1.0.0",
+  "repository": "https://github.com/thompsonnoahe/StreamDeckGpu",
+  "download_url": "https://github.com/thompsonnoahe/StreamDeckGpu/releases/download/v2.1.0.0/GPU.Metrics-2.1-windows.streamDeckPlugin",
+  "sha256": "7c0c7a34c0e0f1d9912788523de9cee527a5f0aa06657859b5871a73d742ad17",
+  "license": "MIT"
+}

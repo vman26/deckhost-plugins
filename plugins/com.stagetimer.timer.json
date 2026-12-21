@@ -1,0 +1,10 @@
+{
+  "id": "com.stagetimer.timer",
+  "name": "Stage Timer",
+  "author": "Stage Timer",
+  "description": "Control the Stage Timer countdown: start, pause, set time, run sheet, messages, live remaining time on a key.",
+  "version": "1.5.0.0",
+  "repository": "https://github.com/Rafifditya/StageTimer",
+  "download_url": "https://github.com/Rafifditya/StageTimer/releases/download/v1.5.0/Stage-Timer.streamDeckPlugin",
+  "sha256": "801a6c0a1763888477305631d151124e97d673542815592861f1261d65f302fa"
+}

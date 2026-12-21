@@ -1,0 +1,10 @@
+{
+  "id": "us.johnholbrook.pihole",
+  "name": "Pihole",
+  "author": "John Holbrook",
+  "description": "Monitor & Control Pi-hole from your Stream Deck",
+  "version": "2.0.0.0",
+  "repository": "https://github.com/johnholbrook/streamdeck-pihole",
+  "download_url": "https://github.com/johnholbrook/streamdeck-pihole/releases/download/v2.0.0/us.johnholbrook.pihole.streamDeckPlugin",
+  "sha256": "1032718e2935be3278a54e88a507b0a5384252133658524c075e4cc122f9017d"
+}

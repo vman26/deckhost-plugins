@@ -1,0 +1,11 @@
+{
+  "id": "com.phantomdeck.deck",
+  "name": "PhantomDeck",
+  "author": "Mehmet Akif Acar",
+  "description": "A Halloween-themed control panel for Kiro IDE, Kiro CLI and Kiro Crew on the classic 15-key Stream Deck. A ghost runs across the keys while Kiro works, and a key pulses when an approval is waiting.",
+  "version": "0.1.5.0",
+  "repository": "https://github.com/memetcircus/PhantomDeck",
+  "download_url": "https://github.com/memetcircus/PhantomDeck/releases/download/v0.1.5/com.phantomdeck.deck.streamDeckPlugin",
+  "sha256": "d4bf2f7695f6285542a831fb93d339c4d943b5b3cc46a85ea889a6493ab85fb8",
+  "license": "Apache-2.0"
+}

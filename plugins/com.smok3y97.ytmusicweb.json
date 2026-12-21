@@ -1,0 +1,11 @@
+{
+  "id": "com.smok3y97.ytmusicweb",
+  "name": "Controller for YouTube Music Web",
+  "author": "Smok3y97",
+  "description": "Control YouTube Music Web from your Elgato Stream Deck with real-time feedback, Dial support, and Discord Rich Presence. YouTube Music is a trademark of Google LLC. This project is an independent open-source tool and is not affiliated with, sponsored, or endorsed by Google LLC.",
+  "version": "2.2.0.0",
+  "repository": "https://github.com/Smok3y97/ytm-web-controller",
+  "download_url": "https://github.com/Smok3y97/ytm-web-controller/releases/download/v2.2.0.0/com.smok3y97.ytmusicweb.streamDeckPlugin",
+  "sha256": "502ffb3c349b5f8c751baf0a690463f9db8917fda64165f2109ee752cdd52408",
+  "license": "MIT"
+}

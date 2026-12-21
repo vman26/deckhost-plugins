@@ -1,0 +1,10 @@
+{
+  "id": "ec.florian.musicapp",
+  "name": "Music.app",
+  "author": "Florian Eckerstorfer",
+  "description": "Control Music.app on your Mac.",
+  "version": "1.0",
+  "repository": "https://github.com/florianeckerstorfer/streamdeck-musicapp",
+  "download_url": "https://github.com/florianeckerstorfer/streamdeck-musicapp/releases/download/v1.0.0/ec.florian.musicapp.streamDeckPlugin",
+  "sha256": "a690cf90038772559ca78eb2a2478d5d319e54b6be6ffd12536bcc0080f083a2"
+}

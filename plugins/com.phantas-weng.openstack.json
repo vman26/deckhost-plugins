@@ -1,0 +1,11 @@
+{
+  "id": "com.phantas-weng.openstack",
+  "name": "OpenStack Monitor",
+  "author": "Phantas Weng",
+  "description": "Monitor and control OpenStack instances (status / resource usage / power).",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/PhantasWeng/streamdeck-openstack",
+  "download_url": "https://github.com/PhantasWeng/streamdeck-openstack/releases/download/v1.0.0.0/com.phantas-weng.openstack.streamDeckPlugin",
+  "sha256": "67fe7b3ba4c78cdf103ab6e37a8543785e078360acc82e10ff390006362b9fcc",
+  "license": "MIT"
+}

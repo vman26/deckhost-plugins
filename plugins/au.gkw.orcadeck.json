@@ -1,0 +1,11 @@
+{
+  "id": "au.gkw.orcadeck",
+  "name": "Orca ADE",
+  "author": "GKW",
+  "description": "See which of your Orca agents need you at a glance, jump straight to them, approve or deny their requests, and watch your Claude and Codex limits. Unofficial; not affiliated with Stably.",
+  "version": "0.7.0.0",
+  "repository": "https://github.com/Glenno-H/Orca-ADE-streamdeck",
+  "download_url": "https://github.com/Glenno-H/Orca-ADE-streamdeck/releases/download/v0.7.0/au.gkw.orcadeck.streamDeckPlugin",
+  "sha256": "6b36f9a04ff8276d26b69c24087936faa9820e79786c057e48970edf78b80ad1",
+  "license": "MIT"
+}

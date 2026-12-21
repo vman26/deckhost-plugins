@@ -1,0 +1,10 @@
+{
+  "id": "com.foxden.infaux",
+  "name": "inFaux Telemetry",
+  "author": "FoxDen Software",
+  "description": "Hardware Monitor for inFaux",
+  "version": "1.2.2",
+  "repository": "https://github.com/TalviFox/inFaux",
+  "download_url": "https://github.com/TalviFox/inFaux/releases/download/v1.2.2/com.foxden.infaux.streamDeckPlugin",
+  "sha256": "b1aaeba1947cd347f93b05b970f477f4c02ecfc3bacb3af55fff1fd6604b83f7"
+}

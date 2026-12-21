@@ -1,0 +1,11 @@
+{
+  "id": "com.zaepho.ercot",
+  "name": "ERCOT Grid Conditions",
+  "author": "Zaepho",
+  "description": "ERCOT Grid Conditions Plugin. This plugin brings the ERCOT Grid Conditions Dashboard to your StreamDeck.",
+  "version": "1.0.3",
+  "repository": "https://github.com/zaepho/streamdeck-plugin-ercot",
+  "download_url": "https://github.com/zaepho/streamdeck-plugin-ercot/releases/download/v1.0.3/com.zaepho.ercot.streamDeckPlugin",
+  "sha256": "e4bd5897779adc2f0be349f7cbea628f59e065ae7a7448f580d8aa8b77784a17",
+  "license": "MIT"
+}

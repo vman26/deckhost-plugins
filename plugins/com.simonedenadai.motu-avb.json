@@ -1,0 +1,11 @@
+{
+  "id": "com.simonedenadai.motu-avb",
+  "name": "MOTU AVB",
+  "author": "Simone De Nadai",
+  "description": "Control your MOTU Audio interface over MOTU AVB Datastore API",
+  "version": "2.2.0.0",
+  "repository": "https://github.com/Hecsall/streamdeck-motu-avb",
+  "download_url": "https://github.com/Hecsall/streamdeck-motu-avb/releases/download/2.2.0/com.simonedenadai.motu-avb.streamDeckPlugin",
+  "sha256": "c16920cd369fdb73ed34df6d3f487ed7c9deac6276d00e84322833bd3422422c",
+  "license": "MIT"
+}

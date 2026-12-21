@@ -1,0 +1,10 @@
+{
+  "id": "sh.cider.streamdeck",
+  "name": "CiderDeck",
+  "author": "Cider Collective",
+  "description": "CiderDeck is the official plugin from the Cider Collective team, built to integrate your Cider app (v4.0.0+) perfectly with your Stream Deck. Stop switching apps and stay focused on your stream, game, or work!",
+  "version": "4.0.0.0",
+  "repository": "https://github.com/ciderapp/CiderDeck",
+  "download_url": "https://github.com/ciderapp/CiderDeck/releases/download/v4.0.0/sh.cider.streamdeck.streamDeckPlugin",
+  "sha256": "f7f92ef22ae7ba171067c9c288e948d09935ac023e5a2e522f4e5bb4abdda5f6"
+}

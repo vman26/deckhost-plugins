@@ -1,0 +1,11 @@
+{
+  "id": "com.switchbot.controller",
+  "name": "SwitchBot Controller",
+  "author": "Doya",
+  "description": "SwitchBotのデバイス操作・シーン実行・テープライトの明るさ調整・センサー値表示をStream Deckから行えます。(非公式・SwitchBot社とは無関係の個人開発プラグインです)",
+  "version": "1.0.2.0",
+  "repository": "https://github.com/DOYA09/switchbot-controller",
+  "download_url": "https://github.com/DOYA09/switchbot-controller/releases/download/v1.0.2/com.switchbot.controller.streamDeckPlugin",
+  "sha256": "186a6a01e0a58a3b33342c106d0b73a7360ab701ca8953bbe0f86b01d4a40f59",
+  "license": "MIT"
+}

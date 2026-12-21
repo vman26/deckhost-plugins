@@ -1,0 +1,11 @@
+{
+  "id": "de.rweich.livescores",
+  "name": "Live Scores",
+  "author": "rweich",
+  "description": "displays live scores of a match",
+  "version": "4.0.2",
+  "repository": "https://github.com/rweich/streamdeck-livescores",
+  "download_url": "https://github.com/rweich/streamdeck-livescores/releases/download/v4.0.2/de.rweich.livescores.streamDeckPlugin",
+  "sha256": "ad649e3d424c17f1cf00b146b9098bb51234bb062b481f41cc3ec87ab5bd071a",
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "com.dawidniedzwiedz.ai-monitor",
+  "name": "AI Monitor",
+  "author": "Dawid Niedzwiedz",
+  "description": "Switch local profiles for Codex, Claude Code and Gemini in Antigravity CLI. Track active tasks, usage limits, tokens and estimated API costs.",
+  "version": "1.10.0.0",
+  "repository": "https://github.com/DawidNiedzwiedzAI/streamdeck-ai-monitor",
+  "download_url": "https://github.com/DawidNiedzwiedzAI/streamdeck-ai-monitor/releases/download/v1.10.0/streamdeck-ai-monitor-1.10.0.streamDeckPlugin",
+  "sha256": "2a5333c510ec906c2146c0f62505fa21984a83c3318862b6cd429d32aa683366",
+  "license": "MIT"
+}

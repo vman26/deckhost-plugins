@@ -1,0 +1,11 @@
+{
+  "id": "io.github.alexander566.commanddeck",
+  "name": "CommandDeck",
+  "author": "alexander566",
+  "description": "Run Minecraft chat commands from a key, straight into the game. No chat window, works on any server. Needs the CommandDeck mod (Fabric).",
+  "version": "1.0.1.0",
+  "repository": "https://github.com/alexander566/CommandDeck",
+  "download_url": "https://github.com/alexander566/CommandDeck/releases/download/v1.0.1/CommandDeck.streamDeckPlugin",
+  "sha256": "e49c87b002532a56ae5f8e330c231c5bf6c158b44b1e4aa6429a45376ed3bc97",
+  "license": "MIT"
+}

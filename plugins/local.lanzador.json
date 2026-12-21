@@ -1,0 +1,11 @@
+{
+  "id": "local.lanzador",
+  "name": "Lanzador",
+  "author": "Lanzador",
+  "description": "Abre apps de la Store y programas de Windows o los trae al frente, al instante y aunque se actualicen.",
+  "version": "0.4.2.0",
+  "repository": "https://github.com/hispafox/streamdeck-lanzador",
+  "download_url": "https://github.com/hispafox/streamdeck-lanzador/releases/download/v0.4.2/local.lanzador.streamDeckPlugin",
+  "sha256": "12059923f5cd920838acdf3a69796f3ff486ed15a00d39c674d26ee14b8a9029",
+  "license": "MIT"
+}

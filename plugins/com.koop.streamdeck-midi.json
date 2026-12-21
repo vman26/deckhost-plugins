@@ -1,0 +1,11 @@
+{
+  "id": "com.koop.streamdeck-midi",
+  "name": "MIDIFire",
+  "author": "Koop",
+  "description": "Send MIDI notes, control changes, program changes, raw MIDI, and SysEx directly from Stream Deck keys on Windows.",
+  "version": "1.1.5.0",
+  "repository": "https://github.com/ibanman555/MIDIFire",
+  "download_url": "https://github.com/ibanman555/MIDIFire/releases/download/v1.1.5/com.koop.streamdeck-midi.streamDeckPlugin",
+  "sha256": "6803b49da1f1ff1d2592916a6d01d0b6785da8104c4ee10795165480d44dfe83",
+  "license": "MIT"
+}

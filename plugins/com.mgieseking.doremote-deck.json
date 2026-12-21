@@ -1,0 +1,11 @@
+{
+  "id": "com.mgieseking.doremote-deck",
+  "name": "Doremote Deck",
+  "author": "Martin Gieseking",
+  "description": "Send commands to Dorico",
+  "version": "0.1.0.0",
+  "repository": "https://github.com/mgieseki/doremote-deck",
+  "download_url": "https://github.com/mgieseki/doremote-deck/releases/download/v0.1/com.mgieseking.doremote-deck.streamDeckPlugin",
+  "sha256": "9a852c78ee2016d6664bd80cebd22f54f44656117384cd743018686e8a4c0c1f",
+  "license": "GPL-3.0"
+}
