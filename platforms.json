@@ -737,7 +737,7 @@
   },
   "com.eladavron.litra-glow-commander": {
    "source": "openaction",
-   "version": "https://github.com/eladavron/litra-glow-commander/releases/download/v1.0.0.3/com.eladavron.litra-glow-commander.streamDeckPlugin",
+   "version": "https://github.com/eladavron/litra-glow-commander/releases/download/v1.0.0.4/com.eladavron.litra-glow-commander.streamDeckPlugin",
    "platforms": [
     "windows",
     "macos"
@@ -1145,7 +1145,7 @@
   },
   "com.ftt.apimonkey": {
    "source": "openaction",
-   "version": "https://github.com/ft-t/apimonkey/releases/download/1.0.15/com.ftt.apimonkey.sdPlugin.zip",
+   "version": "https://github.com/ft-t/apimonkey/releases/download/1.0.18/com.ftt.apimonkey.sdPlugin.zip",
    "platforms": [
     "windows",
     "macos"
@@ -1423,7 +1423,7 @@
   },
   "com.infamous-pattern.openhomeb": {
    "source": "openaction",
-   "version": "https://github.com/infamous-pattern/OpenHome/releases/download/v2.0.4/openhomeb-2.0.4-linux-universal.streamDeckPlugin",
+   "version": "https://github.com/infamous-pattern/OpenHome/releases/download/v2.0.6/openhomeb-2.0.6-linux-universal.streamDeckPlugin",
    "platforms": [
     "linux"
    ]
@@ -2757,7 +2757,7 @@
   },
   "com.zstefanovic.steamscroll": {
    "source": "openaction",
-   "version": "https://github.com/zoran-stefanovic/Game-Scroller/releases/download/v2.4.1.0/com.zstefanovic.steamscroll.streamDeckPlugin",
+   "version": "https://github.com/zoran-stefanovic/Game-Scroller/releases/download/v3.1.1.0/com.zstefanovic.steamscroll.streamDeckPlugin",
    "platforms": [
     "windows"
    ]
@@ -2794,7 +2794,7 @@
   },
   "de.felitendo.voicenux": {
    "source": "openaction",
-   "version": "https://github.com/voicenux/voicenux-plugin/releases/download/v0.4.0/Voicenux-v0.4.0.streamDeckPlugin",
+   "version": "https://github.com/Voicenux/Voicenux-plugin/releases/download/v0.4.0/Voicenux-v0.4.0.streamDeckPlugin",
    "platforms": [
     "linux"
    ]
@@ -3043,7 +3043,7 @@
   },
   "fr.jourdois.pipewire": {
    "source": "openaction",
-   "version": "https://github.com/sjourdois/opendeck-pipewire/releases/download/v0.6.0/fr.jourdois.pipewire.sdPlugin.zip",
+   "version": "https://github.com/sjourdois/opendeck-pipewire/releases/download/v0.7.0/fr.jourdois.pipewire.sdPlugin.zip",
    "platforms": [
     "linux"
    ]
@@ -3127,7 +3127,7 @@
   },
   "info.degois.damien.opendeck.plugins.rotary-command": {
    "source": "openaction",
-   "version": "https://github.com/babs/opendeck-plugins-rotary-command/releases/download/v1.1.0/info.degois.damien.opendeck.plugins.rotary-command.zip",
+   "version": "https://github.com/babs/opendeck-plugins-rotary-command/releases/download/v1.1.1/info.degois.damien.opendeck.plugins.rotary-command.zip",
    "platforms": [
     "windows",
     "macos",
@@ -3584,7 +3584,7 @@
   },
   "st.lynx.plugins.opendeck-akp03": {
    "source": "openaction",
-   "version": "https://github.com/4ndv/opendeck-akp03/releases/download/v0.11.0/opendeck-akp03.plugin.zip",
+   "version": "https://github.com/4ndv/opendeck-akp03/releases/download/v0.12.0/opendeck-akp03.plugin.zip",
    "platforms": [
     "windows",
     "macos",
@@ -3593,7 +3593,7 @@
   },
   "st.lynx.plugins.opendeck-akp153": {
    "source": "openaction",
-   "version": "https://github.com/4ndv/opendeck-akp153/releases/download/v0.11.1/opendeck-akp153.plugin.zip",
+   "version": "https://github.com/4ndv/opendeck-akp153/releases/download/v0.12.0/opendeck-akp153.plugin.zip",
    "platforms": [
     "windows",
     "macos",
