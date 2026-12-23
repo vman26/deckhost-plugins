@@ -6,8 +6,8 @@
   "version": "1.0.0",
   "category": "Streaming",
   "repository": "https://github.com/vman26/DeckHost/tree/main/plugins/DeckHost.Plugin.Obs",
-  "download_url": "https://github.com/vman26/DeckHost/releases/download/v0.1.0-rc.1/deckhost.plugin.obs.zip",
-  "sha256": "630d1e61ca94c6d03def8323051d9a2b7b5d42449c35fe04a3858dfafe8b7426",
+  "download_url": "https://github.com/vman26/DeckHost/releases/download/v0.1.0/deckhost.plugin.obs.zip",
+  "sha256": "da342dd35de7b00699e0465d43f7b9ba611956bd3579802aa004ac1d802923a7",
   "permissions": [
     "network"
   ],
