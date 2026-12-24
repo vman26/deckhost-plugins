@@ -23,7 +23,7 @@ that, the repository it was reviewed with is trusted: the **update** workflow ch
 plugin's newest release every six hours and lists it by itself when the release is the same plugin
 with a higher version, asks for no new permissions and passes the same checks as a pull request
 (checksum, id, version, DeckHost loads it). Anything else becomes an issue labelled
-`review-update` for a maintainer.
+`review-update` for a maintainer, one per plugin, which closes by itself when it's no longer needed.
 
 `main` only takes reviewed pull requests, so these new versions are kept on the `catalog-updates`
 branch (`updates/<id>.json`: version, download, checksum, name, author, description), and the
@@ -76,13 +76,15 @@ The check downloads your package, compares the checksum and the id and version w
 
 Once a week the **discover** workflow looks for repositories with the topics `deckhost-plugin`,
 `streamdeck-plugin`, `stream-deck-plugin` or `openaction-plugin` that have a plugin file in a release
-and aren't listed yet, and opens one pull request with their entries. Give your repository one of
-these topics to be found. Nothing is listed until a maintainer merges it.
+and aren't listed yet, and puts their entries in one pull request; while that is open, new finds are
+added to it. Give your repository one of these topics to be found. Nothing is listed until a maintainer
+merges it. Maintainers: remove an entry from that branch to keep it out of the pull request.
 
 ### Updating
 
 Publish a release; nothing else. The catalog follows your newest release (stable before
 pre-release; a file named after your plugin id is picked first when a release has several).
+Raise the version in your manifest: a release that keeps the listed version isn't picked up.
 Releases that need a look (a new permission, a lower version, a different plugin id, a package
 that fails the checks) wait for a maintainer, who approves them with **Actions → update → Run
 workflow** and the plugin id under *approve*.

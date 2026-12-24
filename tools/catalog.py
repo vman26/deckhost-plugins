@@ -8,8 +8,10 @@
                                                   # update workflow) into the catalog DeckHost reads
     python3 tools/catalog.py from-release <github repository URL>
                                                   # write plugins/<id>.json from its newest release
-    python3 tools/catalog.py discover [topics…]    # entries for GitHub repositories with these topics
-                                                  # that aren't listed yet (default: see TOPICS)
+    python3 tools/catalog.py discover [topics…] [--skip id,id]
+                                                  # entries for GitHub repositories with these topics
+                                                  # that aren't listed yet (default: see TOPICS),
+                                                  # without the plugin ids after --skip
     python3 tools/catalog.py update [ids…] [--approve id,id] [--overrides DIR]
                                                   # new releases of listed plugins, written to DIR
                                                   # (the catalog-updates branch) when nothing needs
@@ -25,6 +27,7 @@ import os
 import pathlib
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 import zipfile
@@ -235,8 +238,10 @@ def search_repositories(query: str):
             return
 
 
-def discover(topics: list[str]) -> int:
-    """Entries for repositories with plugin topics and a plugin file in a release, not listed yet."""
+def discover(topics: list[str], skipped: set[str] | None = None) -> int:
+    """Entries for repositories with plugin topics and a plugin file in a release, not listed yet.
+    Ids in `skipped` (a maintainer took them out of the open pull request) are left out."""
+    skipped = skipped or set()
     listed = {load(path).get("repository", "").lower() for path in PLUGINS.glob("*.json")}
     written = 0
     for topic in topics:
@@ -249,6 +254,9 @@ def discover(topics: list[str]) -> int:
                 entry = entry_from_release(url)
             except (ValueError, OSError, json.JSONDecodeError, KeyError) as error:
                 print(f"skip {url}: {error}")
+                continue
+            if entry["id"] in skipped:
+                print(f"skip {url}: {entry['id']} was taken out of the pull request")
                 continue
             path = PLUGINS / f"{entry['id']}.json"
             if path.exists():
@@ -299,18 +307,38 @@ UPDATE_FIELDS = ("version", "download_url", "sha256", "name", "author", "descrip
 DEFAULT_OVERRIDES = ROOT / "overrides" / "updates"
 
 
+def applies(override: dict, reviewed: dict) -> bool:
+    """Whether an update file still counts: its version is higher than main's, or a maintainer approved
+    it over exactly the package main lists (`replaces` is that package's sha256)."""
+    if compare_versions(override.get("version", ""), reviewed.get("version", "")) > 0:
+        return True
+    return "replaces" in override and override["replaces"].lower() == str(reviewed.get("sha256", "")).lower()
+
+
 def with_override(entry: dict, overrides: pathlib.Path | None) -> dict:
     """The entry as listed: the reviewed file from main, with a newer version from the update
-    workflow (overrides/<id>.json) when there is one. A version on main that is as new or newer wins."""
+    workflow (overrides/<id>.json) when there is one that still applies (see applies())."""
     if overrides is None:
         return entry
     path = overrides / f"{entry['id']}.json"
     if not path.exists():
         return entry
     override = load(path)
-    if compare_versions(override.get("version", ""), entry.get("version", "")) <= 0:
+    if not applies(override, entry):
         return entry
     return entry | {key: override[key] for key in UPDATE_FIELDS if key in override}
+
+
+def is_downloadable(url: str) -> bool:
+    """False only when the server says the file is gone; a network problem doesn't count."""
+    request = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "deckhost-plugins"})
+    try:
+        with urllib.request.urlopen(request, timeout=60):
+            return True
+    except urllib.error.HTTPError as error:
+        return error.code not in (404, 410)
+    except OSError:
+        return True
 
 
 def update(ids: list[str], approved: set[str] | None = None, overrides: pathlib.Path = DEFAULT_OVERRIDES) -> int:
@@ -320,18 +348,21 @@ def update(ids: list[str], approved: set[str] | None = None, overrides: pathlib.
     there: it is written to `overrides/<id>.json` (the catalog-updates branch), which `build`
     applies on top. That happens when the newest release has the same plugin id, a higher version
     and no permission the entry doesn't already list; the version, download_url and sha256 come
-    with it, and name, author and description from the package's own manifest. Anything else is
+    with it, and name, author and description from the package's own manifest. A newer release with the
+    same version in its manifest (the author didn't raise it) is left alone while the listed package can
+    still be downloaded: DeckHost compares versions, so nobody would be offered it. Anything else is
     reported as needing a review. Entries with "auto_update": false, paid plugins and plugins not on
     GitHub are skipped. Ids in `approved` skip the version and permission rules (a maintainer looked
     at them); a different plugin id is never taken. Overrides that main has caught up with are
-    removed. Writes update-report.json (updated / review) for the workflow."""
+    removed. Writes update-report.json (updated / review / unread) for the workflow; unread are the
+    plugins whose newest release couldn't be read this time."""
     approved = approved or set()
     overrides.mkdir(parents=True, exist_ok=True)
-    report = {"updated": [], "review": []}
+    report = {"updated": [], "review": [], "unread": []}
     for path in sorted(PLUGINS.glob("*.json")):
         reviewed = load(path)
         stale = overrides / f"{reviewed['id']}.json"
-        if stale.exists() and compare_versions(load(stale).get("version", ""), reviewed.get("version", "")) <= 0:
+        if stale.exists() and not applies(load(stale), reviewed):
             stale.unlink()
             print(f"main has {reviewed['id']} {reviewed['version']}: dropped the older override")
         entry = with_override(reviewed, overrides)
@@ -344,8 +375,13 @@ def update(ids: list[str], approved: set[str] | None = None, overrides: pathlib.
             fresh = entry_from_release(repository, entry["id"])
         except (ValueError, OSError, json.JSONDecodeError, KeyError) as error:
             print(f"skip {entry['id']}: {error}")
+            report["unread"].append(entry["id"])
             continue
         if fresh["download_url"] == entry["download_url"] and fresh["sha256"].lower() == entry["sha256"].lower():
+            continue
+        if (entry["id"] not in approved and fresh["id"] == entry["id"] and fresh["download_url"] != entry["download_url"]
+                and compare_versions(fresh["version"], entry["version"]) == 0 and is_downloadable(entry["download_url"])):
+            print(f"same version {entry['id']}: {fresh['download_url']} is still {entry['version']}, keeping the listed package")
             continue
         reasons = []
         if fresh["id"] != entry["id"]:
@@ -368,6 +404,8 @@ def update(ids: list[str], approved: set[str] | None = None, overrides: pathlib.
                 override[key] = fresh[key]
         if entry["id"] in approved and fresh.get("permissions"):
             override["permissions"] = fresh["permissions"]
+        if compare_versions(fresh["version"], reviewed["version"]) <= 0:
+            override["replaces"] = reviewed["sha256"]  # approved without a higher version
         target = overrides / f"{entry['id']}.json"
         target.write_text(json.dumps(override, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"update {entry['id']} -> {override['version']}")
@@ -416,7 +454,12 @@ def main(arguments: list[str]) -> int:
             print(f"FAIL {error}")
             return 1
     if command == "discover":
-        return discover(rest or TOPICS)
+        skipped = set()
+        if "--skip" in rest:
+            index = rest.index("--skip")
+            skipped = {item.strip() for item in (rest[index + 1] if index + 1 < len(rest) else "").split(",") if item.strip()}
+            rest = rest[:index] + rest[index + 2:]
+        return discover(rest or TOPICS, skipped)
     if command == "update":
         approved = set()
         overrides = DEFAULT_OVERRIDES

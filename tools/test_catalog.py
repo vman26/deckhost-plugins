@@ -1,4 +1,4 @@
-"""Tests for the discovery search in tools/catalog.py.
+"""Tests for tools/catalog.py: the discovery search, reading packages and the updates.
 
 In the style of tools/test_mirror.py: names are test_<function>_<scenario>_<expected>, Arrange / Act /
 Assert with one Act, no loops or conditions in a test body, named constants.
@@ -8,6 +8,7 @@ import io
 import json
 import pathlib
 import sys
+import tempfile
 import unittest
 import zipfile
 from unittest import mock
@@ -89,6 +90,108 @@ class ReadManifestTests(unittest.TestCase):
 
         # Assert
         self.assertEqual((manifest["id"], manifest["version"]), (PLUGIN_ID, "1.0.4"))
+
+
+class UpdateTests(unittest.TestCase):
+    """update() with one listed plugin (version 1.0) in a temporary catalog."""
+
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.root = pathlib.Path(folder.name)
+        self.overrides = self.root / "overrides"
+        self.overrides.mkdir()
+        (self.root / "plugins").mkdir()
+        self.listed = self.entry("1.0", "v1", "a" * 64)
+        (self.root / "plugins" / f"{PLUGIN_ID}.json").write_text(json.dumps(self.listed), encoding="utf-8")
+
+    @staticmethod
+    def entry(version, tag, sha256):
+        return {
+            "id": PLUGIN_ID, "name": "Dice", "author": "o", "description": "Dice.", "version": version,
+            "repository": "https://github.com/o/r", "download_url": f"https://github.com/o/r/releases/download/{tag}/dice.zip",
+            "sha256": sha256,
+        }
+
+    def update(self, release, approved=(), downloadable=True):
+        with (mock.patch.object(catalog, "ROOT", self.root), mock.patch.object(catalog, "PLUGINS", self.root / "plugins"),
+              mock.patch.object(catalog, "entry_from_release", side_effect=[release]),
+              mock.patch.object(catalog, "is_downloadable", return_value=downloadable)):
+            catalog.update([], set(approved), self.overrides)
+        return json.loads((self.root / "update-report.json").read_text(encoding="utf-8"))
+
+    def test_update_higher_version_is_taken(self):
+        # Act
+        report = self.update(self.entry("1.1", "v2", "b" * 64))
+
+        # Assert
+        self.assertEqual([item["version"] for item in report["updated"]], ["1.1"])
+
+    def test_update_new_release_with_the_same_version_needs_no_review(self):
+        # Act
+        report = self.update(self.entry("1.0", "v2", "b" * 64))
+
+        # Assert
+        self.assertEqual(report, {"updated": [], "review": [], "unread": []})
+
+    def test_update_same_version_and_the_listed_package_is_gone_needs_a_review(self):
+        # Act
+        report = self.update(self.entry("1.0", "v2", "b" * 64), downloadable=False)
+
+        # Assert
+        self.assertEqual([item["id"] for item in report["review"]], [PLUGIN_ID])
+
+    def test_update_listed_file_replaced_in_its_release_needs_a_review(self):
+        # Act
+        report = self.update(self.entry("1.0", "v1", "b" * 64))
+
+        # Assert
+        self.assertEqual([item["id"] for item in report["review"]], [PLUGIN_ID])
+
+    def test_update_release_that_cannot_be_read_is_reported_as_unread(self):
+        # Act
+        report = self.update(ValueError("no release"))
+
+        # Assert
+        self.assertEqual(report["unread"], [PLUGIN_ID])
+
+    def test_update_approved_same_version_is_listed(self):
+        # Arrange
+        release = self.entry("1.0", "v2", "b" * 64)
+
+        # Act
+        self.update(release, approved=[PLUGIN_ID])
+
+        # Assert
+        self.assertEqual(catalog.with_override(self.listed, self.overrides)["sha256"], release["sha256"])
+
+    def test_with_override_approved_over_another_package_is_ignored(self):
+        # Arrange
+        self.update(self.entry("1.0", "v2", "b" * 64), approved=[PLUGIN_ID])
+        changed = self.listed | {"sha256": "c" * 64}
+
+        # Act
+        entry = catalog.with_override(changed, self.overrides)
+
+        # Assert
+        self.assertEqual(entry, changed)
+
+
+class DiscoverTests(unittest.TestCase):
+    def test_discover_skipped_id_is_not_written(self):
+        # Arrange
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        plugins = pathlib.Path(folder.name)
+        found = UpdateTests.entry("1.0", "v1", "a" * 64)
+
+        # Act
+        with (mock.patch.object(catalog, "PLUGINS", plugins), mock.patch.object(catalog, "entry_from_release", return_value=found),
+              mock.patch.object(catalog, "search_repositories", return_value=repositories(1))):
+            catalog.discover(["topic"], {PLUGIN_ID})
+
+        # Assert
+        self.assertEqual(list(plugins.iterdir()), [])
 
 
 if __name__ == "__main__":

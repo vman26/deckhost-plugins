@@ -9,9 +9,11 @@ name: update
 #   - the release is the same plugin id with a higher version,
 #   - it asks for no permission the entry doesn't already list, and
 #   - the package passes the same checks as a pull request (checksum, id, version, DeckHost loads it).
-# Anything else opens an issue labelled "review-update"; approve it by running this workflow by hand
-# with the plugin id under "approve". Entries with "auto_update": false are skipped. When main gets a
-# version as new as an override (a pull request), the override is dropped.
+# A release that kept the listed version number is left alone while the listed package still downloads.
+# Anything else gets an issue labelled "review-update", one per plugin: a newer release rewrites it, and
+# it closes by itself once the plugin needs no review (tools/review_issues.py). Approve an update by
+# running this workflow by hand with the plugin id under "approve". Entries with "auto_update": false
+# are skipped. When main gets a version as new as an override (a pull request), the override is dropped.
 on:
   schedule:
     - cron: "41 */6 * * *"
@@ -81,28 +83,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh label create review-update --color FBCA04 --description "A plugin update waiting for a maintainer" 2>/dev/null || true
-          python3 - <<'PY'
-          import json, pathlib, subprocess
-          report = json.loads(pathlib.Path("update-report.json").read_text())
-          failed = [line.strip() for line in pathlib.Path("failed.txt").read_text().splitlines() if line.strip()]
-          items = list(report["review"])
-          for file in failed:
-              item = next((u for u in report["updated"] if u["file"].endswith(file.removeprefix("overrides/"))), {})
-              plugin_id = item.get("id", pathlib.Path(file).stem)
-              entry = json.loads(pathlib.Path(f"plugins/{plugin_id}.json").read_text())
-              items.append({"id": plugin_id, "version": item.get("version", "?"), "repository": entry.get("repository", ""),
-                            "reasons": ["the package failed the checks (see the workflow run)"]})
-          for item in items:
-              title = f"Review update: {item['id']} {item['version']}"
-              existing = subprocess.run(["gh", "issue", "list", "--label", "review-update", "--state", "open", "--search", f'"{title}" in:title', "--json", "number", "--jq", "length"], capture_output=True, text=True).stdout.strip()
-              if existing not in ("", "0"):
-                  continue
-              body = (f"The newest release of {item['repository']} wasn't listed automatically:\n\n"
-                      + "".join(f"- {reason}\n" for reason in item["reasons"])
-                      + f"\nIf it's fine, run **Actions → update → Run workflow** with `{item['id']}` under *approve*. "
-                      + "If it isn't, set `\"auto_update\": false` in its entry (a pull request) or remove it.")
-              subprocess.run(["gh", "issue", "create", "--title", title, "--label", "review-update", "--body", body], check=True)
-          PY
+          python3 tools/review_issues.py update-report.json failed.txt
 
       - name: Commit to catalog-updates
         id: commit
