@@ -2,8 +2,9 @@ name: discover
 
 # Once a week, looks on GitHub for plugin repositories (topics in tools/catalog.py: deckhost-plugin,
 # streamdeck-plugin, stream-deck-plugin, openaction-plugin) with a plugin file in a release that
-# aren't listed yet, and opens one pull request with their entries. Nothing is listed until a
-# maintainer reviews and merges it.
+# aren't listed yet, and puts their entries in one pull request: the open one when there is one, else a
+# new one. An entry a maintainer removes from the open pull request stays out of it, and packages that
+# fail the check are left out. Nothing is listed until a maintainer reviews and merges it.
 on:
   schedule:
     - cron: "17 4 * * 1"
@@ -18,36 +19,78 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - name: New plugins
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: python3 tools/catalog.py discover
-      - name: The pull request
+        with:
+          fetch-depth: 0
+
+      - name: The open pull request, if there is one
+        id: open
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [[ -z "$(git status --porcelain plugins)" ]]; then
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          branch="$(gh pr list --state open --limit 100 --json headRefName,isCrossRepository \
+            --jq '[.[] | select((.isCrossRepository | not) and (.headRefName | startswith("discover/"))) | .headRefName] | sort | last // ""')"
+          removed=""
+          if [[ -n "$branch" ]]; then
+            echo "Adding to $branch"
+            git fetch origin "$branch"
+            git worktree add -B "$branch" pull-request FETCH_HEAD
+            removed="$(git log --diff-filter=D --name-only --format= "origin/main..$branch" -- 'plugins/*.json' \
+              | sort -u | xargs -r -n1 basename | sed 's/\.json$//' | paste -sd, -)"
+            # Its entries count as listed, so only new ones are looked up. Tools and workflows stay main's.
+            cp --update=none pull-request/plugins/*.json plugins/
+          else
+            branch="discover/$(date -u +%Y-%m-%d)"
+            git worktree add -B "$branch" pull-request origin/main
+          fi
+          git add plugins
+          echo "branch=$branch" >> "$GITHUB_OUTPUT"
+          echo "removed=$removed" >> "$GITHUB_OUTPUT"
+
+      - name: New plugins
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REMOVED: ${{ steps.open.outputs.removed }}
+        run: python3 tools/catalog.py discover --skip "$REMOVED"
+
+      - name: Leave out packages that fail the check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mapfile -t files < <(git ls-files --others --exclude-standard -- 'plugins/*.json')
+          if [[ ${#files[@]} -gt 0 ]] && ! tools/check-packages.sh "${files[@]}"; then
+            while read -r file; do
+              [[ -z "$file" ]] || rm -f -- "$file"
+            done < failed.txt
+          fi
+
+      - name: The pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ steps.open.outputs.branch }}
+        run: |
+          mapfile -t files < <(git ls-files --others --exclude-standard -- 'plugins/*.json')
+          if [[ ${#files[@]} -eq 0 ]]; then
             echo "Nothing new."
             exit 0
           fi
-          branch="discover/$(date -u +%Y-%m-%d)"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -c "$branch"
+          cp -- "${files[@]}" pull-request/plugins/
+          cd pull-request
           git add plugins
           git commit -m "Plugins found on GitHub"
-          git push --force origin "$branch"
-          list="$(git show --name-only --format= HEAD | sed 's/^/- /')"
+          git push origin "$BRANCH"
+          list="$(git diff --name-only --diff-filter=AM origin/main...HEAD -- plugins | sed 's/^/- /')"
           title="Plugins found on GitHub ($(date -u +%Y-%m-%d))"
-          body="$(printf 'Found by the discover workflow (repository topics and releases). Review each before merging: the code, the license, the description.\n\n%s' "$list")"
-          if pr="$(gh pr create --head "$branch" --title "$title" --body "$body")" \
-             || pr="$(gh pr view "$branch" --json url --jq .url 2>/dev/null)"; then
-            echo "$pr"
-          else
+          body="$(printf 'Found by the discover workflow (repository topics and releases). Review each before merging: the code, the license, the description. Remove the entries you do not want from this branch; new finds are added here every week until it is merged.\n\n%s' "$list")"
+          number="$(gh pr list --state open --head "$BRANCH" --json number --jq '.[0].number // ""')"
+          if [[ -n "$number" ]]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/pulls/$number" -f title="$title" -f body="$body" --jq .html_url
+          elif ! gh pr create --head "$BRANCH" --title "$title" --body "$body"; then
             # Without "Allow GitHub Actions to create and approve pull requests" (Settings > Actions >
             # General) the token can push but not open the pull request: leave a link to open it by hand.
-            compare="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/$GITHUB_REF_NAME...$branch?expand=1"
+            compare="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/$GITHUB_REF_NAME...$BRANCH?expand=1"
             echo "::warning::Could not open the pull request. Open it from $compare"
             printf '### Plugins found on GitHub\n\nThe branch `%s` is pushed; [open the pull request](%s).\n\n%s\n' \
-              "$branch" "$compare" "$list" >> "$GITHUB_STEP_SUMMARY"
+              "$BRANCH" "$compare" "$list" >> "$GITHUB_STEP_SUMMARY"
           fi
