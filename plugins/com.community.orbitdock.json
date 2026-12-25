@@ -1,0 +1,10 @@
+{
+  "id": "com.community.orbitdock",
+  "name": "OrbitDock",
+  "author": "Community port; original engine by Cloud Imperium Games",
+  "description": "Unofficial, independent Star Citizen telemetry and controls for MiraBox Stream Dock. Neither endorsed nor supported by RSI or CIG.",
+  "version": "0.1.0.0",
+  "repository": "https://github.com/halsoy/OrbitDock",
+  "download_url": "https://github.com/halsoy/OrbitDock/releases/download/v0.1.0-preview.1/OrbitDock-StreamDock.zip",
+  "sha256": "8f30548dab9d8bc6ac5ebc3f2ade7ae2a25c2131617f7fcbb9b3fcd884469545"
+}

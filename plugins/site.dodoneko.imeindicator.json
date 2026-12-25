@@ -1,0 +1,10 @@
+{
+  "id": "site.dodoneko.imeindicator",
+  "name": "IME Indicator (A/あ)",
+  "author": "dodo",
+  "description": "Displays current input mode: A (IME off / alnum) or あ (IME native)",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/dododoshirouto/IME-Indicator",
+  "download_url": "https://github.com/dododoshirouto/IME-Indicator/releases/download/v.1.0.0/site.dodoneko.imeindicator.streamDeckPlugin",
+  "sha256": "696a50f0c9a83aa6466c94f861fc35c5c54ef2f86676ee0428ae4da1a21a6a1d"
+}

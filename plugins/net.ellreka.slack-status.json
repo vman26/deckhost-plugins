@@ -1,0 +1,10 @@
+{
+  "id": "net.ellreka.slack-status",
+  "name": "Slack Status",
+  "author": "ellreka",
+  "description": "Update the slack status.",
+  "version": "1.0.2",
+  "repository": "https://github.com/ellreka/streamdeck-slack-status",
+  "download_url": "https://github.com/ellreka/streamdeck-slack-status/releases/download/v1.0.2/net.ellreka.slack-status.streamDeckPlugin",
+  "sha256": "eb89cac7f8341d638557cecd2510b3219aae83a23ec1b69a033b3b72cde7b2d3"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "com.justpush",
+  "name": "JustPush!",
+  "author": "JustPush! SimRacing",
+  "description": "Revolutionize your sim racing experience with JustPush!, a custom Stream Deck plugin designed by sim racers for sim racers. Powered by Go, this software integrates directly with ACC to create intelligent, dynamic buttons, transforming your Stream Deck into a feature-rich, customizable digital button box. Experience the integrated flagbox, streamlined pitstop management, and automated race engineer!",
+  "version": "1.2.1.530",
+  "repository": "https://github.com/justpush-simracing/JustPush-Plugin",
+  "download_url": "https://github.com/justpush-simracing/JustPush-Plugin/releases/download/v1.2.1/com.justpush.streamDeckPlugin",
+  "sha256": "84562436a5636dd061b98b3bf14405fe513627bdb857aee6cc533f8408682e61"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "com.pedrofuentes.github-utilities",
+  "name": "GitHub Utilities",
+  "author": "Pedro Fuentes",
+  "description": "A set of Stream Deck utilities to display information from GitHub repositories, pull requests, issues, and more.",
+  "version": "2.3.0.0",
+  "repository": "https://github.com/pedrofuentes/stream-deck-github-utilities",
+  "download_url": "https://github.com/pedrofuentes/stream-deck-github-utilities/releases/download/v2.3.0/com.pedrofuentes.github-utilities.streamDeckPlugin",
+  "sha256": "111e408dec0f32d056e78d8f074484a81be21c6db92cb6e67a1c25cba1edf067",
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "com.lumendeck.bulb",
+  "name": "LumenDeck",
+  "author": "Lelio Buton",
+  "description": "Local control of Tuya smart bulbs (Calex Smart and compatible): power, brightness, colour and white balance, without the cloud, in about twenty milliseconds.",
+  "version": "0.14.0.0",
+  "repository": "https://github.com/Lelio88/LumenDeck",
+  "download_url": "https://github.com/Lelio88/LumenDeck/releases/download/v0.14.0/com.lumendeck.bulb.streamDeckPlugin",
+  "sha256": "6d045a8e5d89aead590d9feaed67267d1f2aaa739fde21e9e3f94f438cb611d4",
+  "license": "MIT"
+}

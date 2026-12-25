@@ -1,0 +1,11 @@
+{
+  "id": "net.planetrenner.simhub",
+  "name": "Stream Deck SimHub",
+  "author": "Martin Renner",
+  "description": "Keep you StreamDeck buttons in sync with SimHub (and your simulation)<p>NOTE: SimHub Property Server has to be installed! See https://github.com/pre-martin/SimHubPropertyServer",
+  "version": "2.5.28.40081",
+  "repository": "https://github.com/pre-martin/StreamDeckSimHubPlugin",
+  "download_url": "https://github.com/pre-martin/StreamDeckSimHubPlugin/releases/download/v2.5.28/net.planetrenner.simhub.streamDeckPlugin",
+  "sha256": "6d1bb936cf17c29ff84fa667e788ee3c665d15166953f500490bfd04a0e4121e",
+  "license": "LGPL-3.0"
+}

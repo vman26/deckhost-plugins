@@ -1,0 +1,11 @@
+{
+  "id": "com.dinsley.ampdeck",
+  "name": "Amp Deck",
+  "author": "dinsley",
+  "description": "Monitor active Amp Code threads and run common thread actions from Stream Deck+.",
+  "version": "0.2.0.0",
+  "repository": "https://github.com/dinsley/ampdeck",
+  "download_url": "https://github.com/dinsley/ampdeck/releases/download/v0.2.0/com.dinsley.ampdeck.streamDeckPlugin",
+  "sha256": "68542f66c64489b3f4526144f6b21d78460b61ef7cf6a959882c43e8507bf24f",
+  "license": "MIT"
+}

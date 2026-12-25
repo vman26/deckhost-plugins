@@ -1,0 +1,11 @@
+{
+  "id": "io.github.web-monster.stream-deck-control",
+  "name": "Stream Deck Control for Orca",
+  "author": "web-monster",
+  "description": "AI limits, agents and bots on your Stream Deck: how much of every AI subscription is left, which Orca agents work or wait for you, bot tasks that need an answer, Mac memory under an agent swarm, and one-press messages and agent launches.",
+  "version": "1.1.1.0",
+  "repository": "https://github.com/web-monster/stream-deck-control-for-orca",
+  "download_url": "https://github.com/web-monster/stream-deck-control-for-orca/releases/download/v1.1.1/stream-deck-control-for-orca-1.1.1.streamDeckPlugin",
+  "sha256": "cb71a11cc0c13e88c08b204d045e6b29a7795fee0df4413d34ba90f65945a907",
+  "license": "MIT"
+}

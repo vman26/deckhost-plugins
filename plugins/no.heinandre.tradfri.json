@@ -1,0 +1,10 @@
+{
+  "id": "no.heinandre.tradfri",
+  "name": "Trådfri",
+  "author": "@hagronnestad",
+  "description": "This plugin lets you control your IKEA Trådfri devices.",
+  "version": "1.0",
+  "repository": "https://github.com/hagronnestad/streamdeck-tradfri",
+  "download_url": "https://github.com/hagronnestad/streamdeck-tradfri/releases/download/v0.0.1/no.heinandre.tradfri.sdPlugin.zip",
+  "sha256": "3a97f2b2733ddcc6abff13b44efd5757ff2d91b9b6b9a791f2b14cf553ddf915"
+}

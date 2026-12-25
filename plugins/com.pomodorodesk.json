@@ -1,0 +1,11 @@
+{
+  "id": "com.pomodorodesk",
+  "name": "Pomodoro Timer",
+  "author": "CyrilMatrosov",
+  "description": "Simple one-button Pomodoro Timer with configurable session durations, reset on click while running, and built-in alarm sound.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/CyrilMatrosov/PomodoroDeck",
+  "download_url": "https://github.com/CyrilMatrosov/PomodoroDeck/releases/download/v1.0.0/com.pomodorodesk.streamDeckPlugin",
+  "sha256": "7e46c0d85bf006cb271ac9ced1c98fa7f31c74304cc013d63f14d4d52f77a7df",
+  "license": "MIT"
+}

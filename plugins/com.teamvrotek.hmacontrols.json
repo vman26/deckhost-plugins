@@ -1,0 +1,11 @@
+{
+  "id": "com.teamvrotek.hmacontrols",
+  "name": "HMA VPN Controls",
+  "author": "VROTEK OÜ",
+  "description": "Control HMA (HideMyAss) VPN on your Mac from one Stream Deck key. Press to connect or disconnect the VPN. Configure a long press to request a new IP in the current country or connect to the next country in your list. The key follows HMA’s connection status and can display the connected country’s flag, even when HMA’s main window is closed.",
+  "version": "1.0",
+  "repository": "https://github.com/teamvrotek/hma-vpn-controls",
+  "download_url": "https://github.com/teamvrotek/hma-vpn-controls/releases/download/1.0/com.teamvrotek.hmacontrols.streamDeckPlugin",
+  "sha256": "3f9a0fdfb221957c1546ca2db5cfc0c2de9fcc8b50b2de061979e8ecbb5899dc",
+  "license": "MIT"
+}

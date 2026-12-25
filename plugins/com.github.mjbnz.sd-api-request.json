@@ -1,0 +1,10 @@
+{
+  "id": "com.github.mjbnz.sd-api-request",
+  "name": "API Request",
+  "author": "mjbnz",
+  "description": "REST Easily",
+  "version": "0.2",
+  "repository": "https://github.com/mjbnz/streamdeck-api-request",
+  "download_url": "https://github.com/mjbnz/streamdeck-api-request/releases/download/v0.2-alpha/com.github.mjbnz.sd-api-request.streamDeckPlugin",
+  "sha256": "9c77da254bc6a6ff6f92e8a787caa8884e3416e5cc0a256d00b3f234b46a5dd4"
+}

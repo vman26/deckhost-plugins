@@ -1,0 +1,11 @@
+{
+  "id": "com.gallowaylabs.tomato",
+  "name": "Tomato Timer",
+  "author": "Galloway Labs",
+  "description": "Timers to help balance your work and break time",
+  "version": "0.6.0",
+  "repository": "https://github.com/gallowaylabs/streamdeck-tomato-timer",
+  "download_url": "https://github.com/gallowaylabs/streamdeck-tomato-timer/releases/download/v0.6.0/com.gallowaylabs.tomato.streamDeckPlugin",
+  "sha256": "f919263d54082252975ddb895f2ff03819355c65079c34eceed4e1cead28e465",
+  "license": "MIT"
+}

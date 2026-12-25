@@ -1,0 +1,11 @@
+{
+  "id": "com.darkmatterdavson.spotify-free-smtc",
+  "name": "Spotify Free SMTC",
+  "author": "DarkMatterDavson",
+  "description": "Spotify controller via Windows SMTC. Play, pause, skip tracks and control volume.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/darkmatterdavson/spotify-free-smtc",
+  "download_url": "https://github.com/darkmatterdavson/spotify-free-smtc/releases/download/stremdeckPlugin/com.darkmatterdavson.spotify-free-smtc_linuxbuild.streamDeckPlugin",
+  "sha256": "dddb774fbee00be6952335e76d60a1d87bdfb855f6ffc25992dace11bfdff482",
+  "license": "MIT"
+}

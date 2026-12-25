@@ -1,0 +1,11 @@
+{
+  "id": "com.awot.element-iv",
+  "name": "Element IV",
+  "author": "Awot",
+  "description": "Control a JDS Labs Element IV from Stream Deck: volume dial with mute, headphones/speakers switch, input, loudness, crossfeed, DAC filter, LED, EQ profiles, one-press modes, plus raw JSON commands.",
+  "version": "1.11.0.0",
+  "repository": "https://github.com/awot91/element-iv-streamdeck",
+  "download_url": "https://github.com/awot91/element-iv-streamdeck/releases/download/v1.11.0/com.awot.element-iv.streamDeckPlugin",
+  "sha256": "a91d5b6374db3ec8e2155b37c2923e46ccb83ffb09893f3c41ee79d27b58257d",
+  "license": "MIT"
+}

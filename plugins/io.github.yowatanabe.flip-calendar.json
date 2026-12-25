@@ -1,0 +1,11 @@
+{
+  "id": "io.github.yowatanabe.flip-calendar",
+  "name": "Flip Calendar",
+  "author": "yowatanabe",
+  "description": "A manual daily calendar with Japanese holidays.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/yowatanabe/streamdeck-flip-calendar",
+  "download_url": "https://github.com/yowatanabe/streamdeck-flip-calendar/releases/download/v1.0.0/io.github.yowatanabe.flip-calendar.streamDeckPlugin",
+  "sha256": "e2fa261a82b71b71c4d46593e204e0f64d8a71fbfe958ae22227f4e5fbad0f81",
+  "license": "MIT"
+}

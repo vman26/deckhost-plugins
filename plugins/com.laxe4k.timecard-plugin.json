@@ -1,0 +1,11 @@
+{
+  "id": "com.laxe4k.timecard-plugin",
+  "name": "Timecard Plugin",
+  "author": "Laxe4k",
+  "description": "Affiche l'heure locale de différents pays sur le Stream Deck",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/laxe4k/timecard-plugin",
+  "download_url": "https://github.com/laxe4k/timecard-plugin/releases/download/1.1.1/com.laxe4k.timecard-plugin.streamDeckPlugin",
+  "sha256": "814d2b70846e2e12d5490e7e07c2de1479ed5dffce09ee210d43e8b564dcd7cb",
+  "license": "MIT"
+}

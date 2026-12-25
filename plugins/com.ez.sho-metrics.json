@@ -1,0 +1,11 @@
+{
+  "id": "com.ez.sho-metrics",
+  "name": "Sho Metrics - System Monitoring",
+  "author": "ez",
+  "description": "Display live System metrics such as CPU, GPU, memory, disk, network, battery, sensor metrics, and HTTP metrics.",
+  "version": "0.4.0.0",
+  "repository": "https://github.com/ShoMetrics/sho_metrics",
+  "download_url": "https://github.com/ShoMetrics/sho_metrics/releases/download/v0.4.0/ShoMetrics.streamDeckPlugin",
+  "sha256": "2bd526cfb8e261c6d69cea6707c80d64f58045c5d84904655eec3c71c63b81d6",
+  "license": "GPL-3.0"
+}
