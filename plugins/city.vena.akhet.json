@@ -1,0 +1,11 @@
+{
+  "id": "city.vena.akhet",
+  "name": "Akhet",
+  "author": "Venacity",
+  "description": "Consommation des abonnements Claude et Codex : part utilisée, temps avant la remise à zéro et alertes de couleur.",
+  "version": "0.2.2.0",
+  "repository": "https://github.com/venaciteam/akhet",
+  "download_url": "https://github.com/venaciteam/akhet/releases/download/v0.2.2/Akhet.streamDeckPlugin",
+  "sha256": "f9d77c66ece1dfa7a0f19455a77ffe9c24094be8cfac816ebce6219ff54e08ca",
+  "license": "GPL-3.0"
+}

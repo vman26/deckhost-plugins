@@ -1,0 +1,11 @@
+{
+  "id": "com.darkdragon.rog-battery",
+  "name": "ROG Battery Monitor",
+  "author": "Darkdragon",
+  "description": "Monitor the ASUS ROG Spatha X battery via direct HID on Windows x64.",
+  "version": "0.1.1.0",
+  "repository": "https://github.com/Darkdragon14/rog-battery-monitor",
+  "download_url": "https://github.com/Darkdragon14/rog-battery-monitor/releases/download/v0.1.1/com.darkdragon.rog-battery.streamDeckPlugin",
+  "sha256": "91875044c042955fe659ecb3a0f54094e8f2f08a4d6adb319f7a6fb0cb08a4af",
+  "license": "MIT"
+}

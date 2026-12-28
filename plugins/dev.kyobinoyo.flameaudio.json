@@ -1,0 +1,11 @@
+{
+  "id": "dev.kyobinoyo.flameaudio",
+  "name": "VoiceMeeter Deck",
+  "author": "Kyobinoyo",
+  "description": "Controls VoiceMeeter: MacroButtons, mute and volume with their real state, and restarting the audio engine.",
+  "version": "1.7.1.0",
+  "repository": "https://github.com/Kyobinoyo/streamdeck-voicemeeter-plugin",
+  "download_url": "https://github.com/Kyobinoyo/streamdeck-voicemeeter-plugin/releases/download/v1.7.1/voicemeeter-deck.streamDeckPlugin",
+  "sha256": "2135f8d1acda69df1295ec20dfbe15829b292da4c9ee0fb1390412c36b3bfbb8",
+  "license": "MIT"
+}

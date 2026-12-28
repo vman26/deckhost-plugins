@@ -1,0 +1,11 @@
+{
+  "id": "com.shotgames.foreverdeck",
+  "name": "ForeverDeck",
+  "author": "ForeverDeck",
+  "description": "Your Stream Deck for World of Warcraft: Forever. Choose what every key does from inside the game with the ForeverDeck addon.",
+  "version": "0.3.0.0",
+  "repository": "https://github.com/Barkintosh/ForeverDeck",
+  "download_url": "https://github.com/Barkintosh/ForeverDeck/releases/download/v0.3.0/ForeverDeck.streamDeckPlugin",
+  "sha256": "1a8d37d82a009a48fd92ea68076eaac39a4859db497e8cd8aba19fd7ef1dcec0",
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "io.github.prgrow.calldeck",
+  "name": "CallDeck",
+  "author": "SlateDesk",
+  "description": "Free, open-source universal meeting controller for Stream Deck. Multi-mic OS hardware mute sync (All Mics or specific mic picker), Push-to-Talk, Camera, Raise Hand, Safe Leave Call, and Live ON AIR timer across Teams, Zoom, Meet, Discord, Slack & Webex.",
+  "version": "1.2.1.0",
+  "repository": "https://github.com/PRGROW/calldeck",
+  "download_url": "https://github.com/PRGROW/calldeck/releases/download/v1.2.1/CallDeck.streamDeckPlugin",
+  "sha256": "a54213511b974051f7a7593e726aaa748b59fbd557d430f33b8aa04c10b818e5",
+  "license": "MIT"
+}

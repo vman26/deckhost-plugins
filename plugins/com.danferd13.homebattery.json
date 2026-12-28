@@ -1,0 +1,11 @@
+{
+  "id": "com.danferd13.homebattery",
+  "name": "Home Battery Charge",
+  "author": "danferd13",
+  "description": "Shows how full your Powerwall is, and the power going in or out. Unofficial: not affiliated with Tesla.",
+  "version": "0.4.0.0",
+  "repository": "https://github.com/danferd13/home-battery-charge-plugin",
+  "download_url": "https://github.com/danferd13/home-battery-charge-plugin/releases/download/v0.4.0/HomeBatteryCharge.streamDeckPlugin",
+  "sha256": "bb902792554fc266c62614e2d7e4631ba3b491d882f9e10592effede2170cbf2",
+  "license": "MIT"
+}

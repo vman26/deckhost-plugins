@@ -1,0 +1,11 @@
+{
+  "id": "im.snapapp.screenshots",
+  "name": "SnapApp Screenshots",
+  "author": "SnapApp",
+  "description": "Snip an area, take a scrolling screenshot, mark up your latest screenshot or start a step-by-step guide with SnapApp, the free snipping tool for Mac.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/founden-bot/snapapp-streamdeck",
+  "download_url": "https://github.com/founden-bot/snapapp-streamdeck/releases/download/v1.0.0/im.snapapp.screenshots.streamDeckPlugin",
+  "sha256": "caf8bded5f107d8e8f3d54d77854cb118da599871746e85d1fde434017853dff",
+  "license": "MIT"
+}

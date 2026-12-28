@@ -1,0 +1,11 @@
+{
+  "id": "de.boriskemper.ha-controller",
+  "name": "Home Assistant Controller",
+  "author": "Boris Kemper",
+  "description": "Switch and show your smart home: lights, plugs, sensors, scenes, thermostats and blinds. Works with Home Assistant and, as a second source, with any MQTT broker (zigbee2mqtt, Tasmota, Shelly, ESPHome, ioBroker, Node-RED).\nUnofficial community plugin, not affiliated with Elgato.\n\nIcons by https://pictogrammers.com",
+  "version": "0.1.2.6",
+  "repository": "https://github.com/rocklobster42195/streamdeck-home-assistant-controller",
+  "download_url": "https://github.com/rocklobster42195/streamdeck-home-assistant-controller/releases/download/v0.1.2/de.boriskemper.ha-controller-v0.1.2.streamDeckPlugin",
+  "sha256": "46ceed641c0bcfc4609c959275f1596bcfa09e56be721ae9f2663ee07a7b9107",
+  "license": "MIT"
+}
