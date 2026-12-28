@@ -1,0 +1,10 @@
+{
+  "id": "de.hendrik4k.gpuprofile",
+  "name": "GPU Profile Switch",
+  "author": "Hendrik4K",
+  "description": "Step through your saved profiles of MSI Afterburner from one key and see the active profile, clock and voltage. Independent project, not made or endorsed by MSI or Elgato.",
+  "version": "26.12.27.3",
+  "repository": "https://github.com/Hendrik4K/GPU-Profile-Switch",
+  "download_url": "https://github.com/Hendrik4K/GPU-Profile-Switch/releases/download/v26.12.27.3/GPU-Profile-Switch.streamDeckPlugin",
+  "sha256": "b8d3e83b4237fac0a19b40cb866f67d7313647862443a5568490f11e750371f3"
+}

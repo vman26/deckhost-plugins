@@ -1,0 +1,11 @@
+{
+  "id": "com.nonsonoaxel.gameaudiolink",
+  "name": "Game Audio Link",
+  "author": "nonsonoAxel",
+  "description": "Puts every new game on your Wave Link game channel by itself, and shows on a key where its audio is going.",
+  "version": "1.2.0.0",
+  "repository": "https://github.com/nonsonoAxel/game-audio-link",
+  "download_url": "https://github.com/nonsonoAxel/game-audio-link/releases/download/v1.2.0/GameAudioLink-1.2.0.streamDeckPlugin",
+  "sha256": "68e89e3c1619ec36a4bb1d1e15b75314f8e3a4f6992669f2316984c653791d81",
+  "license": "MIT"
+}

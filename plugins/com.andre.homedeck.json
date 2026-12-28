@@ -1,0 +1,11 @@
+{
+  "id": "com.andre.homedeck",
+  "name": "Home Deck",
+  "author": "Andre",
+  "description": "Control Tuya devices and scenes, read sensors and trigger Voice Monkey routines.",
+  "version": "0.3.2.0",
+  "repository": "https://github.com/andrecosta02/home-deck",
+  "download_url": "https://github.com/andrecosta02/home-deck/releases/download/v0.3.2/com.andre.homedeck.streamDeckPlugin",
+  "sha256": "101724a7e5d78f8b79de4c819b5ec21b457fa1add2110f88d4130bb68f1d83c9",
+  "license": "MIT"
+}

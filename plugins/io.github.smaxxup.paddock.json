@@ -1,0 +1,11 @@
+{
+  "id": "io.github.smaxxup.paddock",
+  "name": "Paddock",
+  "author": "Paddock",
+  "description": "Paddocks ein- und ausblenden, Profile wechseln, Suche öffnen und Widget-Werte live auf den Tasten anzeigen.",
+  "version": "0.2.0.0",
+  "repository": "https://github.com/smaxxup/Paddock",
+  "download_url": "https://github.com/smaxxup/Paddock/releases/download/v0.8.0/Paddock-StreamDeck-0.2.0.streamDeckPlugin",
+  "sha256": "64058933ad23ea324f425402acff049a5961ac86a08e915a31c2ec0aab5ea408",
+  "license": "MIT"
+}

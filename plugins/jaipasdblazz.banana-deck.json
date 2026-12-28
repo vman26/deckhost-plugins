@@ -1,0 +1,11 @@
+{
+  "id": "jaipasdblazz.banana-deck",
+  "name": "BananaDeck",
+  "author": "JaiPasDBlaZz",
+  "description": "Drives Blender from the Stream Deck, with the BananaDeck Blender add-on.",
+  "version": "0.1.3.0",
+  "repository": "https://github.com/JaiPasDBlaZz/BananaDeck",
+  "download_url": "https://github.com/JaiPasDBlaZz/BananaDeck/releases/download/v0.1.3/jaipasdblazz.banana-deck.streamDeckPlugin",
+  "sha256": "2c131da387353e509a50d7abcfb26f4bb1e978e250fee2452ba82b5ada926ecc",
+  "license": "GPL-3.0"
+}

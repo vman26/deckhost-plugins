@@ -1,0 +1,10 @@
+{
+  "id": "com.hwax.monitor",
+  "name": "HWAX",
+  "author": "nonsonoAxel",
+  "description": "Live PC sensors on your keys and dials: temperatures, load, power, fans, network. Needs the free HWAX app for Windows.",
+  "version": "0.9.0.0",
+  "repository": "https://github.com/nonsonoAxel/hwax",
+  "download_url": "https://github.com/nonsonoAxel/hwax/releases/download/v0.9.0/HWAX-StreamDeck-0.9.0.streamDeckPlugin",
+  "sha256": "7dac34837bfe050e77b47c890285cde292757f604e67ac2fe8440cc1ba2313d1"
+}

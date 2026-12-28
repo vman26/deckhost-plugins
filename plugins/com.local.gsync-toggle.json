@@ -1,0 +1,11 @@
+{
+  "id": "com.local.gsync-toggle",
+  "name": "G-SYNC Toggle",
+  "author": "MiLeX84",
+  "description": "Turns NVIDIA G-SYNC on or off and shows the real driver setting.",
+  "version": "1.0.1.0",
+  "repository": "https://github.com/MiLeX84/streamdeck-gsync-toggle",
+  "download_url": "https://github.com/MiLeX84/streamdeck-gsync-toggle/releases/download/v1.0.1/com.local.gsync-toggle.streamDeckPlugin",
+  "sha256": "6914a65469dacf663421c9b7f042ed87da39a91770a89d37c618125ab7385a01",
+  "license": "MIT"
+}
