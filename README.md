@@ -78,7 +78,8 @@ Once a week the **discover** workflow looks for repositories with the topics `de
 `streamdeck-plugin`, `stream-deck-plugin` or `openaction-plugin` that have a plugin file in a release
 and aren't listed yet, and puts their entries in one pull request; while that is open, new finds are
 added to it. Give your repository one of these topics to be found. Nothing is listed until a maintainer
-merges it. Maintainers: remove an entry from that branch to keep it out of the pull request.
+merges it. Maintainers: remove an entry from that branch to keep it out of the pull request. An entry whose release was deleted while it waited gets
+the newest release.
 
 ### Updating
 

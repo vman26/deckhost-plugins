@@ -194,5 +194,50 @@ class DiscoverTests(unittest.TestCase):
         self.assertEqual(list(plugins.iterdir()), [])
 
 
+class RenewTests(unittest.TestCase):
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.path = pathlib.Path(folder.name) / f"{PLUGIN_ID}.json"
+        self.waiting = UpdateTests.entry("1.0", "v1", "a" * 64)
+        self.path.write_text(json.dumps(self.waiting), encoding="utf-8")
+
+    def renew(self, release, downloadable=False):
+        with (mock.patch.object(catalog, "is_downloadable", return_value=downloadable),
+              mock.patch.object(catalog, "entry_from_release", side_effect=[release])):
+            catalog.renew([self.path])
+
+    def test_renew_download_still_there_changes_nothing(self):
+        # Act
+        self.renew(UpdateTests.entry("2.0", "v2", "b" * 64), downloadable=True)
+
+        # Assert
+        self.assertEqual(catalog.load(self.path), self.waiting)
+
+    def test_renew_download_gone_takes_the_newest_release(self):
+        # Arrange
+        newest = UpdateTests.entry("2.0", "v2", "b" * 64)
+
+        # Act
+        self.renew(newest)
+
+        # Assert
+        self.assertEqual(catalog.load(self.path), newest)
+
+    def test_renew_no_release_left_removes_the_entry(self):
+        # Act
+        self.renew(ValueError("no release"))
+
+        # Assert
+        self.assertFalse(self.path.exists())
+
+    def test_renew_network_problem_keeps_the_entry(self):
+        # Act
+        self.renew(OSError("timed out"))
+
+        # Assert
+        self.assertEqual(catalog.load(self.path), self.waiting)
+
+
 if __name__ == "__main__":
     unittest.main()

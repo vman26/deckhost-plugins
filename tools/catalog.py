@@ -12,6 +12,8 @@
                                                   # entries for GitHub repositories with these topics
                                                   # that aren't listed yet (default: see TOPICS),
                                                   # without the plugin ids after --skip
+    python3 tools/catalog.py renew <files…>        # entries whose download is gone get the newest
+                                                  # release; without one the file is removed
     python3 tools/catalog.py update [ids…] [--approve id,id] [--overrides DIR]
                                                   # new releases of listed plugins, written to DIR
                                                   # (the catalog-updates branch) when nothing needs
@@ -329,6 +331,36 @@ def with_override(entry: dict, overrides: pathlib.Path | None) -> dict:
     return entry | {key: override[key] for key in UPDATE_FIELDS if key in override}
 
 
+def renew(paths: list[pathlib.Path]) -> int:
+    """Entries waiting in the discover pull request whose release was deleted: written again from the
+    repository's newest release, or removed when it has no usable one any more. One that can't be looked
+    up right now stays as it is."""
+    for path in paths:
+        entry = load(path)
+        if "download_url" not in entry or is_downloadable(entry["download_url"]):
+            continue
+        try:
+            fresh = entry_from_release(entry.get("repository", ""), entry["id"])
+        except (ValueError, KeyError) as error:
+            print(f"removed {entry['id']}: {error}")
+            path.unlink()
+            continue
+        except OSError as error:
+            if getattr(error, "code", None) == 404:
+                print(f"removed {entry['id']}: its repository or file is gone")
+                path.unlink()
+            else:
+                print(f"skip {entry['id']}: {error}")
+            continue
+        if fresh["id"] != entry["id"]:
+            print(f"removed {entry['id']}: the newest release is plugin '{fresh['id']}'")
+            path.unlink()
+            continue
+        path.write_text(json.dumps(entry | fresh, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(f"renewed {entry['id']} {entry['version']} -> {fresh['version']}")
+    return 0
+
+
 def is_downloadable(url: str) -> bool:
     """False only when the server says the file is gone; a network problem doesn't count."""
     request = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "deckhost-plugins"})
@@ -460,6 +492,8 @@ def main(arguments: list[str]) -> int:
             skipped = {item.strip() for item in (rest[index + 1] if index + 1 < len(rest) else "").split(",") if item.strip()}
             rest = rest[:index] + rest[index + 2:]
         return discover(rest or TOPICS, skipped)
+    if command == "renew":
+        return renew([pathlib.Path(item).resolve() for item in rest])
     if command == "update":
         approved = set()
         overrides = DEFAULT_OVERRIDES
