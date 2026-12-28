@@ -1,0 +1,11 @@
+{
+  "id": "com.niqzen.pomodoro",
+  "name": "Pomodoro Focus Timer",
+  "author": "NiQzen",
+  "description": "A Pomodoro timer for keys and dials: focus sessions, short and long breaks, a smooth live countdown ring, session dots, a chime at the end of each phase and a daily goal.",
+  "version": "1.0.0.0",
+  "repository": "https://github.com/NiQzen/pomodoro-focus-timer",
+  "download_url": "https://github.com/NiQzen/pomodoro-focus-timer/releases/download/v1.0.0/PomodoroFocusTimer.streamDeckPlugin",
+  "sha256": "8ad805c5fbd583c10af1bbf1bb32e5c61bdbcfdb4835902118388cfccf7f4e89",
+  "license": "MIT"
+}

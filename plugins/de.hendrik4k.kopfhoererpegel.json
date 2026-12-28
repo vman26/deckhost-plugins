@@ -3,8 +3,8 @@
   "name": "Headphone Level",
   "author": "Hendrik4K",
   "description": "Live dB of your AirPods on a key, like the headphone level on iPhone: status, dB value and a segment bar that pulses with the beat. Flashes red when it gets very loud. Press to see the last 60 seconds.",
-  "version": "26.12.7.0",
+  "version": "26.12.24.4",
   "repository": "https://github.com/Hendrik4K/Kopfhoererpegel",
-  "download_url": "https://github.com/Hendrik4K/Kopfhoererpegel/releases/download/v26.12.09/Headphone-Level.streamDeckPlugin",
-  "sha256": "dbbf64b1528eec34d8688f77424e0ccf79fde3a96d5b6ba513a4b57543cae1d7"
+  "download_url": "https://github.com/Hendrik4K/Kopfhoererpegel/releases/download/v26.12.24.4/Headphone-Level.streamDeckPlugin",
+  "sha256": "3c65ca7e33a4db5dd033767d32b115ccf028efc87d8b66292e2d7c3e3eb27979"
 }

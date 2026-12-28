@@ -1,0 +1,11 @@
+{
+  "id": "com.len.free-space",
+  "name": "Free Space",
+  "author": "len",
+  "description": "Free disk space on a key or dial, with next to no load on the system.",
+  "version": "0.1.3.0",
+  "repository": "https://github.com/lenadweb/stream-deck-free-space",
+  "download_url": "https://github.com/lenadweb/stream-deck-free-space/releases/download/v0.1.3.0/com.len.free-space.streamDeckPlugin",
+  "sha256": "a8926e357fb0f8cb3a963d6f25f76da95a307fed7c4cfdbc325c28a880ba8af4",
+  "license": "MIT"
+}

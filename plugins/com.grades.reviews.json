@@ -1,0 +1,11 @@
+{
+  "id": "com.grades.reviews",
+  "name": "Grades.com Reviews",
+  "author": "Grades.com",
+  "description": "Shows a business's Grades.com star rating and how many reviews need a reply. Press to open them in the Grades.com dashboard.",
+  "version": "0.1.0",
+  "repository": "https://github.com/smart-sites/opendeck-grades-reviews",
+  "download_url": "https://github.com/smart-sites/opendeck-grades-reviews/releases/download/v0.1.0/com.grades.reviews.sdPlugin.zip",
+  "sha256": "dcc6e65cd96b4eb9bd44f948202e513421af15b7ec08be391adb7bfa8be80a00",
+  "license": "MIT"
+}
