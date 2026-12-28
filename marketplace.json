@@ -168,6 +168,22 @@
     "last_published": "2026-10-09T21:52:09.548498Z"
   },
   {
+    "marketplace_id": "01c93a57-07ea-4bd9-85b6-337426ac3e86",
+    "name": "RBS",
+    "author": "RBS",
+    "description": "Control RBS, the free and open source live production app, from your Stream Deck. Switch scenes, start and stop recording or streaming, mute sources and more, and see what RBS is doing right on your keys.\nLive state on the keys\n- The scene on air lights up\n- Recording and streaming keys turn red and show the recordi...",
+    "icon": "https://mp-cdn.elgato.com/media/01c93a57-07ea-4bd9-85b6-337426ac3e86/RBS-app-icon-optimized-3af79bdc-73f7-49ca-bb17-dcc3adc672de.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/rbs-01c93a57-07ea-4bd9-85b6-337426ac3e86",
+    "is_free": true,
+    "price": null,
+    "platforms": [
+      "Mac",
+      "Windows"
+    ],
+    "source_repository": "https://github.com/salihcantekin/rbs",
+    "last_published": "2026-12-23T12:50:51.321825Z"
+  },
+  {
     "marketplace_id": "02010624-cd8c-48ba-ab2a-b2a8cd1d1bc7",
     "name": "Gif Sender",
     "author": "tnjensen",
@@ -1034,7 +1050,7 @@
       "Windows"
     ],
     "source_repository": "https://github.com/rocklobster42195/streamdeck-sonos-controller",
-    "last_published": "2026-09-04T15:10:13.182093Z"
+    "last_published": "2026-12-21T13:50:42.570216Z"
   },
   {
     "marketplace_id": "086153c4-4a2d-4c49-aa60-4ca70a9dafdd",
@@ -1116,6 +1132,21 @@
     "last_published": "2022-09-05T07:52:24.039164Z"
   },
   {
+    "marketplace_id": "08e1e71e-a361-4401-80c3-5b4043ba76f7",
+    "name": "Adaptive Deck LITE for Excel",
+    "author": "Angel Adaptive",
+    "description": "Excel LITE – Less menu hunting. Faster totals. Select a cell for AutoSum or a table for the totals row. Adaptive Deck LITE for Excel is always free. Confirmed Stream Deck actions move your favourite keys forward. From version 1.2, supported clicks and shortcuts in Excel also count with your permission. \n32 commands ...",
+    "icon": "https://mp-cdn.elgato.com/media/08e1e71e-a361-4401-80c3-5b4043ba76f7/AdaptiveDeckLITEforExcel-app-icon-optimized-89cc72e5-41c9-4658-82fe-5187350c643b.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/adaptive-deck-lite-for-excel-08e1e71e-a361-4401-80c3-5b4043ba76f7",
+    "is_free": true,
+    "price": null,
+    "platforms": [
+      "Mac"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T12:40:20.564012Z"
+  },
+  {
     "marketplace_id": "08f414b5-4310-49b2-9286-e25225730146",
     "name": "Nixie Monitor",
     "author": "donburi-labs",
@@ -1160,7 +1191,7 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-12-17T15:38:01.580605Z"
+    "last_published": "2026-12-21T13:49:36.411647Z"
   },
   {
     "marketplace_id": "091ef3bf-386a-4413-9814-e708774b98fc",
@@ -1669,7 +1700,7 @@
     "icon": "https://mp-cdn.elgato.com/media/0c91d647-c6cf-4e68-bf07-46076762e21b/PrintPulse-UV-app-icon-optimized-2a88d589-8c87-41e8-9afd-15d218c4e233.png",
     "marketplace_url": "https://marketplace.elgato.com/product/print-pulse-uv-0c91d647-c6cf-4e68-bf07-46076762e21b",
     "is_free": false,
-    "price": "$1.99",
+    "price": "$0.99",
     "platforms": [
       "Windows"
     ],
@@ -1699,7 +1730,7 @@
     "icon": "https://mp-cdn.elgato.com/media/0d52e15d-119e-4547-8d0f-552f8fb4630a/GameLauncher-app-icon-optimized-13338420-4d45-478c-9a39-c19687dbf15d.png",
     "marketplace_url": "https://marketplace.elgato.com/product/game-launcher-0d52e15d-119e-4547-8d0f-552f8fb4630a",
     "is_free": false,
-    "price": "€3.99",
+    "price": "€4.99",
     "platforms": [
       "Windows"
     ],
@@ -2053,7 +2084,7 @@
     "marketplace_id": "104d191e-d2e6-4a55-bf41-5076c0a00288",
     "name": "CutDeck – for DaVinci Resolve",
     "author": "Florian Rückinger WebPCMedia",
-    "description": "CutDeck is a Stream Deck plugin for DaVinci Resolve on Windows. Split at the playhead, ripple trim, place B-roll and add video-only transitions with dedicated keys. Get 52 editing commands and five starter profiles for compatible 15-key Stream Decks.\n🎬 What’s new in CutDeck 4.0\nJump straight to Timeline End, nudge e...",
+    "description": "CutDeck is a Stream Deck plugin for DaVinci Resolve on Windows that puts 52 video editing commands and keyboard shortcuts at your fingertips. Control timeline navigation, playback, clip cutting, ripple trimming, B-roll placement, markers and transitions with dedicated Elgato Stream Deck keys.\nCustomize your DaVinci ...",
     "icon": "https://mp-cdn.elgato.com/media/104d191e-d2e6-4a55-bf41-5076c0a00288/CutDeckforDaVinciResolve-app-icon-optimized-2039a022-1f50-43dd-9e83-b9a1a4b4af7b.png",
     "marketplace_url": "https://marketplace.elgato.com/product/cutdeck-for-davinci-resolve-104d191e-d2e6-4a55-bf41-5076c0a00288",
     "is_free": false,
@@ -2235,6 +2266,22 @@
     ],
     "source_repository": null,
     "last_published": "2026-11-11T15:52:46.334575Z"
+  },
+  {
+    "marketplace_id": "11e8515d-56fc-486c-8434-805506484e51",
+    "name": "System Monitor",
+    "author": "BoshiPlugins",
+    "description": "System Monitor for Stream Deck: live CPU, GPU, RAM, temperature, network and disk stats on your keys, dials and the Stream Deck Neo Infobar.\nKeep an eye on your PC or Mac while you game, stream, edit or work, without switching to Task Manager or Activity Monitor. Every key shows one big, readable number with a live ...",
+    "icon": "https://mp-cdn.elgato.com/media/11e8515d-56fc-486c-8434-805506484e51/SystemMonitor-app-icon-optimized-38f3e3c6-8258-4f08-bb80-110460718902.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/system-monitor-11e8515d-56fc-486c-8434-805506484e51",
+    "is_free": false,
+    "price": "€4.95",
+    "platforms": [
+      "Mac",
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T11:57:33.907062Z"
   },
   {
     "marketplace_id": "11ec20c4-b9de-4c85-a3fc-81bf19cfb201",
@@ -2549,11 +2596,11 @@
     "marketplace_id": "149be7ab-75d2-4383-96f9-965b3bfa8180",
     "name": "One Dial Volume Mixer",
     "author": "ClickOtter Studio",
-    "description": "Turn down your game, bring up voice chat and mute your music without switching windows. One Dial Volume Mixer puts the Windows volume mixer on a single Stream Deck + dial, so you can control individual apps and system volume while you play.\nPress the dial to cycle through apps, turn to adjust volume and tap the touc...",
-    "icon": "https://mp-cdn.elgato.com/media/149be7ab-75d2-4383-96f9-965b3bfa8180/OneDialVolumeMixer-app-icon-optimized-c9b293ed-41d5-481e-8937-9811df69cf78.png",
+    "description": "\n🎉 EARLY BIRD DISCOUNT — SAVE 30%\nUse code ClickOtter27 at checkout.\n🖥️ Interactive Demo: https://clickotterstudio.com/plugins/one-dial-volume-mixer/\n\n\nOne Dial. Every App. Total Control.\nTurn a single Stream Deck + dial into a fully customisable Windows audio mixer with Smart App Detection, automatically discoverin...",
+    "icon": "https://mp-cdn.elgato.com/media/149be7ab-75d2-4383-96f9-965b3bfa8180/OneDialVolumeMixer-app-icon-optimized-53bdd560-2163-4454-93f3-bd710b103c91.png",
     "marketplace_url": "https://marketplace.elgato.com/product/one-dial-volume-mixer-149be7ab-75d2-4383-96f9-965b3bfa8180",
     "is_free": false,
-    "price": "$4.99",
+    "price": "$7.92",
     "platforms": [
       "Windows"
     ],
@@ -2668,6 +2715,21 @@
     ],
     "source_repository": null,
     "last_published": "2026-06-19T14:08:19.094217Z"
+  },
+  {
+    "marketplace_id": "160e3953-745f-4517-8097-f50ff8fe582f",
+    "name": "Adaptive Deck LITE for Word",
+    "author": "Angel Adaptive",
+    "description": "Word LITE is permanently free. In Microsoft Word on Mac, select text, a table or a picture to see matching Stream Deck keys. Each workspace has 32 commands, with 86 distinct commands across all three. LITE learns from Deck presses and supported clicks and shortcuts in Word. Your favourites move forward in each works...",
+    "icon": "https://mp-cdn.elgato.com/media/160e3953-745f-4517-8097-f50ff8fe582f/AdaptiveDeckLITEforWord-app-icon-optimized-b8a67049-aa1e-4b5a-9e11-c4d990220bbd.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/adaptive-deck-lite-for-word-160e3953-745f-4517-8097-f50ff8fe582f",
+    "is_free": true,
+    "price": null,
+    "platforms": [
+      "Mac"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T11:49:37.692477Z"
   },
   {
     "marketplace_id": "1635c0d8-ebc7-4cb5-9dde-fd698421dbb4",
@@ -3165,7 +3227,7 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-08-20T07:16:19.850737Z"
+    "last_published": "2026-12-21T13:50:25.150400Z"
   },
   {
     "marketplace_id": "18bf02e3-2efe-4fb3-9563-849a302ee68a",
@@ -3275,6 +3337,21 @@
     ],
     "source_repository": null,
     "last_published": "2026-12-17T15:29:51.562054Z"
+  },
+  {
+    "marketplace_id": "191b3742-08b8-44ad-ac18-4ea0db4afa0d",
+    "name": "SoundboardGuys",
+    "author": "SoundboardGuys",
+    "description": "Turn your Stream Deck into the ultimate meme soundboard with SoundboardGuys!\nPlay your favorite meme sounds, viral audio clips, and funny sound effects directly from your Elgato Stream Deck. With thousands of sounds available on SoundboardGuys.com, finding the perfect reaction for any moment has never been easier.\nF...",
+    "icon": "https://mp-cdn.elgato.com/media/191b3742-08b8-44ad-ac18-4ea0db4afa0d/SoundboardGuys-app-icon-optimized-92ccf6a9-210c-41ec-8d7a-89907f99c854.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/soundboardguys-191b3742-08b8-44ad-ac18-4ea0db4afa0d",
+    "is_free": true,
+    "price": null,
+    "platforms": [
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T12:35:36.570400Z"
   },
   {
     "marketplace_id": "191e22c3-0a5a-43e6-8880-5b672f6b91dc",
@@ -3782,7 +3859,7 @@
     "marketplace_id": "1dc2a1f6-de0f-4f47-ae78-69674035a7af",
     "name": "Straimo Q&A Controls",
     "author": "StrAImo",
-    "description": "Control your Straimo widgets and tools directly from Stream Deck. Connect your Straimo account once, then add the actions you need.\nMegathon\n- Show callout: Display the time and points added by each event.\n- Lock / Unlock: Control whether events can add time.\n- Sleep / Awake: Pause the timer and mute its sounds whil...",
+    "description": "Control your Straimo widgets and tools directly from Stream Deck. Connect your Straimo account once, then add the actions you need. The plugin is available in English and Spanish, following your Stream Deck language.\nMegathon\n- Show callout: Display the time and points added by each event.\n- Lock / Unlock: Control w...",
     "icon": "https://mp-cdn.elgato.com/media/1dc2a1f6-de0f-4f47-ae78-69674035a7af/StraimoQAControls-app-icon-optimized-cc2eb916-142f-469b-98be-251faa6eec53.png",
     "marketplace_url": "https://marketplace.elgato.com/product/straimo-qa-controls-1dc2a1f6-de0f-4f47-ae78-69674035a7af",
     "is_free": true,
@@ -4762,7 +4839,7 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-11-02T15:47:09.100262Z"
+    "last_published": "2026-12-21T13:51:45.001108Z"
   },
   {
     "marketplace_id": "272863b3-f7f2-488e-9fa7-89243d8d436c",
@@ -5110,6 +5187,21 @@
     ],
     "source_repository": "https://github.com/LiveTrack-X/DirectPipe",
     "last_published": "2026-11-20T03:06:47.349761Z"
+  },
+  {
+    "marketplace_id": "2a29536d-aa42-4705-82bd-e274ced3840d",
+    "name": "Build Order Deck for Age of Empires",
+    "author": "GRAMSHIFT",
+    "description": "Build Order Deck is a Stream Deck plugin that puts your Age of Empires build order on your keys: villagers on food, wood, gold and stone for the current step, notes, and what comes next. One press goes to the next step. For Age of Empires II: Definitive Edition (AoE2 DE), Age of Empires IV and Age of Mythology.\nThre...",
+    "icon": "https://mp-cdn.elgato.com/media/2a29536d-aa42-4705-82bd-e274ced3840d/BuildOrderDeckforAgeofEmpires-app-icon-optimized-b8d0600b-b633-443b-9660-7b055b3777a0.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/build-order-deck-for-age-of-empires-2a29536d-aa42-4705-82bd-e274ced3840d",
+    "is_free": false,
+    "price": "7.80 JPY",
+    "platforms": [
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T11:53:29.071780Z"
   },
   {
     "marketplace_id": "2a3512c4-c83a-4797-99bf-e1795a00a3d1",
@@ -5489,7 +5581,7 @@
     "marketplace_id": "2cc8f2d8-3037-4858-894f-e8f6dfad5912",
     "name": "Mac Color Picker+",
     "author": "JonHoltMedia",
-    "description": "A pro color studio for Stream Deck, made for Stream Deck +. Pick any pixel on any display, zoom in with a live magnifier on the touch strip, keep every color you pick and send palettes straight to your design apps.\nNine actions\n\nColor Picker+: pick and copy in any of 19 formats; turn a dial to go back through your h...",
+    "description": "A pro color studio for Stream Deck, made for Stream Deck +. Pick any pixel on any display, zoom in with a live magnifier on the touch strip, keep every color you pick and send palettes straight to your design apps.\nFrom the makers of Hueshot, the menu bar color picker for Mac, available on the Mac App Store now.\nNin...",
     "icon": "https://mp-cdn.elgato.com/media/2cc8f2d8-3037-4858-894f-e8f6dfad5912/MacColorPicker-app-icon-optimized-e64d3509-d0af-4c68-b8fe-1ca8380bdfd0.png",
     "marketplace_url": "https://marketplace.elgato.com/product/mac-color-picker-2cc8f2d8-3037-4858-894f-e8f6dfad5912",
     "is_free": false,
@@ -6156,7 +6248,7 @@
     "marketplace_id": "3276e2c2-dccc-4a54-bf7b-10edba9b6c18",
     "name": "3D Filament Tracker",
     "author": "Adx.cool",
-    "description": "**Spool inventory, print cost and a drying timer for 3D printing, on your Stream Deck.**\r\n\r\nA spool's remaining weight is the one number nobody has. The label says 1 kg, the slicer says this print takes 34 g, and somewhere between the two is the question you care about at 11pm: will this finish?\r\n\r\nAdd your spools ...",
+    "description": "Filament inventory, print cost and a drying timer for 3D printing, on your Stream Deck — the three things no other Stream Deck plugin keeps together.\nEach spool is a label in its own colour that empties as you print: the material on the band, the grams left as the number, the name under it. Amber at your low-stock l...",
     "icon": "https://mp-cdn.elgato.com/media/3276e2c2-dccc-4a54-bf7b-10edba9b6c18/3DFilamentTracker-app-icon-optimized-8aa981f6-1d25-41ef-8f63-ab6439ba4f9a.png",
     "marketplace_url": "https://marketplace.elgato.com/product/3d-filament-tracker-3276e2c2-dccc-4a54-bf7b-10edba9b6c18",
     "is_free": false,
@@ -6622,6 +6714,21 @@
     "last_published": "2025-08-13T17:50:41.963120Z"
   },
   {
+    "marketplace_id": "360c3c32-0184-4e4d-a1f3-512460282f7b",
+    "name": "Double Slide",
+    "author": "Oliver Koch",
+    "description": "Double Slide turns your 15-key Stream Deck into a number puzzle. Tap two neighboring keys in sequence to choose a direction. Each tile can slide one space per move. Match two 8s to make a 16 and earn 16 points, then plan your next move before the board fills up.\nAdd Play Double Slide to a single key on your regular ...",
+    "icon": "https://mp-cdn.elgato.com/media/360c3c32-0184-4e4d-a1f3-512460282f7b/DoubleSlide-app-icon-optimized-a584d63f-b88b-4924-917a-b15dbc459d2e.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/double-slide-360c3c32-0184-4e4d-a1f3-512460282f7b",
+    "is_free": false,
+    "price": "€2.99",
+    "platforms": [
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T12:51:43.876786Z"
+  },
+  {
     "marketplace_id": "360ff03c-5087-4014-af08-091dc2dae686",
     "name": "Cursor Usage Deck Lite",
     "author": "Everyday Evolution 🐸",
@@ -6704,7 +6811,7 @@
     "marketplace_id": "365e9172-8ddc-40fe-930a-6501f8d28e92",
     "name": "PixelDeck Lite",
     "author": "badpacket",
-    "description": "PixelDeck Lite turns your Stream Deck into a retro LED dot-matrix dashboard. Monitor CPU and RAM, check your network ping, see the weather,\nkeep time with clocks, timers and countdowns, and view what is playing, all drawn in a crisp pixel style.\nWhat you get:\n\n\nCPU and RAM monitor with sparklines and a high-usage al...",
+    "description": "PixelDeck Lite turns your Stream Deck into a retro LED dot-matrix dashboard. Monitor your PC, check your network ping, see the weather, keep time with clocks, timers and countdowns, and view what is playing, all drawn in a crisp pixel style.\nWhat you get:\n- Full system monitor: CPU, RAM, GPU, VRAM, network and disk ...",
     "icon": "https://mp-cdn.elgato.com/media/365e9172-8ddc-40fe-930a-6501f8d28e92/PixelDeckLite-app-icon-optimized-a5f46ac2-ce87-4f03-ae7d-44559fc2f4bb.png",
     "marketplace_url": "https://marketplace.elgato.com/product/pixeldeck-lite-365e9172-8ddc-40fe-930a-6501f8d28e92",
     "is_free": true,
@@ -7014,7 +7121,7 @@
     "marketplace_id": "39cd66e0-ce7c-4181-b331-032b3f2d5b60",
     "name": "Sky & Earth",
     "author": "Syecom Studios",
-    "description": "Sky & Earth shows sunrise, sunset, twilight, Moon phases, and live sky positions on Stream Deck. Set your location and true north once in a key’s properties. The related keys update together, and you can customize individual key layouts. \n\n18 actions include Sun and Moon paths, true bearings, North Arrow, local date...",
+    "description": "Follow sunrise, sunset, twilight and Moon phases on your Stream Deck. Set your location and true north once, then adjust the layout of individual keys. Astronomy works offline after installation.\nCheck the version shown on this page before purchasing. Version 0.12.1 includes 18 Classic actions. The Modern images and...",
     "icon": "https://mp-cdn.elgato.com/media/39cd66e0-ce7c-4181-b331-032b3f2d5b60/SkyEarth-app-icon-optimized-c1d74d4e-4b11-4efc-9d15-208c0e1aaa36.png",
     "marketplace_url": "https://marketplace.elgato.com/product/sky-earth-39cd66e0-ce7c-4181-b331-032b3f2d5b60",
     "is_free": false,
@@ -7503,7 +7610,7 @@
     "icon": "https://mp-cdn.elgato.com/media/3cbd0edb-9fc6-44cc-ae61-49df3f751b61/EditSyncforPremierePro-app-icon-optimized-ed5dac96-a438-499c-88a0-4288a2cb6c6d.png",
     "marketplace_url": "https://marketplace.elgato.com/product/editsync-for-premiere-pro-3cbd0edb-9fc6-44cc-ae61-49df3f751b61",
     "is_free": false,
-    "price": "2930.60 TRY",
+    "price": "2948.07 TRY",
     "platforms": [
       "Windows"
     ],
@@ -7693,7 +7800,7 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-12-17T15:41:12.627058Z"
+    "last_published": "2026-12-21T13:49:25.166368Z"
   },
   {
     "marketplace_id": "3e71df98-d475-45aa-9140-4e2c3a61c051",
@@ -8125,7 +8232,22 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-12-18T16:20:09.576281Z"
+    "last_published": "2026-12-21T13:52:02.281599Z"
+  },
+  {
+    "marketplace_id": "420a3650-2076-46b4-9fc8-792aedf0411e",
+    "name": "Stream Raffly",
+    "author": "CzeryGamer",
+    "description": "Run Kick and Twitch chat giveaways straight from your Stream Deck. This plugin controls Stream Raffly, a free Windows app that collects entrants from chat by keyword and picks a winner with a roulette or a wheel of fortune, with OBS overlays included.\nKeys:\n• Open / close entries – shows the live number of entrants\n...",
+    "icon": "https://mp-cdn.elgato.com/media/420a3650-2076-46b4-9fc8-792aedf0411e/StreamRaffly-app-icon-optimized-b6fbe7ad-79d1-46b1-aba9-351befee7b0a.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/stream-raffly-420a3650-2076-46b4-9fc8-792aedf0411e",
+    "is_free": true,
+    "price": null,
+    "platforms": [
+      "Windows"
+    ],
+    "source_repository": "https://github.com/CzeryGamer/stream-raffly",
+    "last_published": "2026-12-23T12:20:45.452627Z"
   },
   {
     "marketplace_id": "42317be8-909e-42a8-a0bb-b7c835fecb20",
@@ -8234,6 +8356,22 @@
     ],
     "source_repository": null,
     "last_published": "2026-12-01T15:10:13.382337Z"
+  },
+  {
+    "marketplace_id": "4322b39a-64e6-47cc-91f4-4821fa84b1f1",
+    "name": "Colour Picker Pro",
+    "author": "Digital Studio Ultra",
+    "description": "Pick any colour on screen with the Mac’s own colour loupe (no screen permission needed) or under the mouse on Windows, see it on the key and copy it as HEX, RGB, HSL, HSB, CMYK, SwiftUI, Flutter or a colour name. A live colour-under-mouse key, recent-colour swatches, a WCAG contrast checker and a colour dial.\n\n\nPick...",
+    "icon": "https://mp-cdn.elgato.com/media/4322b39a-64e6-47cc-91f4-4821fa84b1f1/ColourPickerPro-app-icon-optimized-e7d01cbf-e34b-48f0-99d5-8beaf34c8242.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/colour-picker-pro-4322b39a-64e6-47cc-91f4-4821fa84b1f1",
+    "is_free": false,
+    "price": "699.00 INR",
+    "platforms": [
+      "Mac",
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T12:43:00.888443Z"
   },
   {
     "marketplace_id": "43504a7a-dfb9-4af7-a989-a25ab51542ad",
@@ -8424,7 +8562,7 @@
       "Mac"
     ],
     "source_repository": null,
-    "last_published": "2026-12-15T16:25:09.708606Z"
+    "last_published": "2026-12-21T13:50:25.888274Z"
   },
   {
     "marketplace_id": "44abd432-581c-4a04-b28e-dee2c120c7d8",
@@ -8563,6 +8701,22 @@
     ],
     "source_repository": null,
     "last_published": "2026-11-11T15:37:12.303030Z"
+  },
+  {
+    "marketplace_id": "462a0b58-bdbf-4f8a-a23c-877a78e00afb",
+    "name": "Short Leash",
+    "author": "Short Leash",
+    "description": "Short Leash is a local development environment for macOS and Windows. It runs your sites and services, and your mobile apps on simulators, emulators and phones. This plugin puts it on your Stream Deck, so you can see what’s running and what just happened, and act on it with one press.\nThe plugin needs Short Leash 0....",
+    "icon": "https://mp-cdn.elgato.com/media/462a0b58-bdbf-4f8a-a23c-877a78e00afb/ShortLeash-app-icon-optimized-0cc8614a-0ded-46f5-9523-ab9d89c0e62e.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/short-leash-462a0b58-bdbf-4f8a-a23c-877a78e00afb",
+    "is_free": true,
+    "price": null,
+    "platforms": [
+      "Mac",
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T12:33:37.541536Z"
   },
   {
     "marketplace_id": "4645c500-6acd-4d52-9bc5-b81db55b2bf7",
@@ -8888,7 +9042,7 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-12-14T17:29:44.885704Z"
+    "last_published": "2026-12-21T13:50:25.792093Z"
   },
   {
     "marketplace_id": "48792e79-cc12-429b-92dd-a83dfef66d45",
@@ -8936,7 +9090,7 @@
       "Windows"
     ],
     "source_repository": "https://github.com/tml-studios/telemetry-stream-deck-plugin",
-    "last_published": "2026-03-18T11:22:10.877089Z"
+    "last_published": "2026-12-22T23:11:12.073644Z"
   },
   {
     "marketplace_id": "495357bb-ee55-49f1-915f-f67014c13bed",
@@ -9672,7 +9826,7 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-12-17T15:41:04.103086Z"
+    "last_published": "2026-12-21T13:50:24.891725Z"
   },
   {
     "marketplace_id": "4e2faadc-be03-411f-94c7-236cf9b6094d",
@@ -11193,7 +11347,7 @@
     "icon": "https://mp-cdn.elgato.com/media/5a55df65-e30a-4b32-8312-580bd4fcabca/GPUControlforRadeon-app-icon-optimized-9b25fe0d-aeb8-4214-9adb-5bb5984d0b3d.png",
     "marketplace_url": "https://marketplace.elgato.com/product/gpu-control-for-radeon-5a55df65-e30a-4b32-8312-580bd4fcabca",
     "is_free": false,
-    "price": "382.36 TRY",
+    "price": "384.64 TRY",
     "platforms": [
       "Windows"
     ],
@@ -11571,7 +11725,7 @@
       "Mac"
     ],
     "source_repository": null,
-    "last_published": "2026-12-04T19:21:15.364899Z"
+    "last_published": "2026-12-21T13:50:43.585312Z"
   },
   {
     "marketplace_id": "5dc26910-33c5-497f-b9cc-9acfd72133b7",
@@ -11934,7 +12088,7 @@
     "icon": "https://mp-cdn.elgato.com/media/5ff319e2-4016-4e7e-b527-22a3f36d672f/MonitorBrightness-app-icon-optimized-f1ee288d-084c-4266-885f-73e5b9074bc3.png",
     "marketplace_url": "https://marketplace.elgato.com/product/monitor-brightness-5ff319e2-4016-4e7e-b527-22a3f36d672f",
     "is_free": false,
-    "price": "318.20 TRY",
+    "price": "320.10 TRY",
     "platforms": [
       "Windows"
     ],
@@ -11969,7 +12123,7 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-11-06T17:33:14.886593Z"
+    "last_published": "2026-12-21T13:49:47.896405Z"
   },
   {
     "marketplace_id": "602b0957-8974-4554-a137-8399993913c3",
@@ -12006,7 +12160,7 @@
     "marketplace_id": "6062b1b8-117d-4cf2-8762-4ecb8c58cfb4",
     "name": "Mac Color Picker",
     "author": "JonHoltMedia",
-    "description": "Pick any color on your Mac with one press. Mac Color Picker reads the exact pixel under your cursor on any display, shows it on your Stream Deck key and copies it to your clipboard, ready to paste.\nFrom the makers of Hueshot, the menu bar color picker for Mac.\nVersion 2.0 is a full rebuild. Colors are now read corre...",
+    "description": "Pick any color on your Mac with one press. Mac Color Picker reads the exact pixel under your cursor on any display, shows it on your Stream Deck key and copies it to your clipboard, ready to paste.\nFrom the makers of Hueshot, the menu bar color picker for Mac, available on the Mac App Store now.\nVersion 2.0 is a ful...",
     "icon": "https://mp-cdn.elgato.com/media/6062b1b8-117d-4cf2-8762-4ecb8c58cfb4/MacColorPicker-app-icon-optimized-f06ed608-c921-445c-8f49-a5dccdd59216.png",
     "marketplace_url": "https://marketplace.elgato.com/product/mac-color-picker-6062b1b8-117d-4cf2-8762-4ecb8c58cfb4",
     "is_free": true,
@@ -12021,7 +12175,7 @@
     "marketplace_id": "607a3113-8f6a-4272-ae7d-627826ca653c",
     "name": "Advanced Toggles",
     "author": "Science Brew",
-    "description": "A Windows‑only 5‑state toggle that replaces multiple single‑purpose keys. Cycle through up to five modes with custom labels, icons, and hotkeys—ideal when two states aren’t enough.\r\n\r\n**Key Features**\r\n\r\n\r\n-   Five configurable states with optional enable/disable per state\r\n-   Per‑state hotkeys with clear visual c...",
+    "description": "Advanced Toggles replaces multiple single-purpose Stream Deck keys with one configurable key on Mac and Windows. Cycle through up to six states, each with a custom title, icon, and optional hotkey.\nKey Features\n\nEnable or disable each of the six states. Use optional per-state hotkeys or cycle through icons alone.\nSt...",
     "icon": "https://mp-cdn.elgato.com/media/607a3113-8f6a-4272-ae7d-627826ca653c/AdvancedToggles-app-icon-optimized-e28f9c9c-48db-4545-9bae-813d3e9c0543.png",
     "marketplace_url": "https://marketplace.elgato.com/product/advanced-toggles-607a3113-8f6a-4272-ae7d-627826ca653c",
     "is_free": false,
@@ -12031,7 +12185,7 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-11-12T11:24:00.112622Z"
+    "last_published": "2026-12-21T16:41:15.273630Z"
   },
   {
     "marketplace_id": "6083112b-4bc3-47c1-8486-f318df64b063",
@@ -12394,8 +12548,8 @@
     "marketplace_id": "62e13b96-083e-4ed7-9cc6-78560a6f648c",
     "name": "Live CFB Scores",
     "author": "ThatSportsGamer",
-    "description": "\\# Marketplace Listing Draft — Live CFB Scores\r\n\r\n\\## Name\r\n\r\nLive CFB Scores\r\n\r\n\\## Short tagline (optional, if Marketplace supports one)\r\n\r\nLive college football scores on every button.\r\n\r\n\\## Overview\r\n\r\nShows live college football scores on your Stream Deck.\r\n\r\nEach button tracks one FBS team — see the current ...",
-    "icon": "https://mp-cdn.elgato.com/media/62e13b96-083e-4ed7-9cc6-78560a6f648c/LiveCFBScores-app-icon-optimized-7e45230d-2724-42b3-9fb5-1c9356706fb6.png",
+    "description": "Live CFB Scores shows live college football scores on your Stream Deck. Follow any of the 136 FBS teams, one per key, or fill your keys with the week’s games. Keys update automatically every 30 seconds, and every 15 seconds during the two-minute timeout.\n- Live CFB Scores: one team per key, with score, quarter, cloc...",
+    "icon": "https://mp-cdn.elgato.com/media/62e13b96-083e-4ed7-9cc6-78560a6f648c/LiveCFBScores-app-icon-optimized-a1089853-70ac-4e80-8144-34fd3f6c4f3a.png",
     "marketplace_url": "https://marketplace.elgato.com/product/live-cfb-scores-62e13b96-083e-4ed7-9cc6-78560a6f648c",
     "is_free": true,
     "price": null,
@@ -12766,6 +12920,21 @@
     "last_published": "2026-12-15T16:02:07.412369Z"
   },
   {
+    "marketplace_id": "65e6cf70-37ac-46c9-a87b-2e4b803370fb",
+    "name": "Clock Screensaver",
+    "author": "Mythosaur",
+    "description": "After a few minutes without keyboard or mouse input, your Stream Deck shows a clock with a moving background, so the keys don't burn in. Press any key to return to your profile.",
+    "icon": "https://mp-cdn.elgato.com/media/65e6cf70-37ac-46c9-a87b-2e4b803370fb/ClockScreensaver-app-icon-optimized-66b82c0a-6ded-40ef-a085-02494121011f.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/clock-screensaver-65e6cf70-37ac-46c9-a87b-2e4b803370fb",
+    "is_free": true,
+    "price": null,
+    "platforms": [
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T12:39:03.248148Z"
+  },
+  {
     "marketplace_id": "65f148e7-43e9-4be0-aacd-95b5bfce0e36",
     "name": "Mouse Control",
     "author": "VIVRE-MOTION",
@@ -12935,6 +13104,21 @@
     ],
     "source_repository": null,
     "last_published": "2026-10-27T09:57:48.681674Z"
+  },
+  {
+    "marketplace_id": "6797faa4-6b9e-45ee-854f-e2b0c8ff61ea",
+    "name": "Thruline Teleprompter",
+    "author": "JonHoltMedia",
+    "description": "Control Thruline, the teleprompter app for Mac and iPad, from your Stream Deck. Play, pause and steer your scrolling script with real keys and dials while you record video, livestream or present, with OBS, DaVinci Resolve or any other app still in front.\nThruline is a teleprompter app for Mac and iPad, made for crea...",
+    "icon": "https://mp-cdn.elgato.com/media/6797faa4-6b9e-45ee-854f-e2b0c8ff61ea/ThrulineTeleprompter-app-icon-optimized-c44461a0-362f-43c7-b369-836be952c898.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/thruline-teleprompter-6797faa4-6b9e-45ee-854f-e2b0c8ff61ea",
+    "is_free": true,
+    "price": null,
+    "platforms": [
+      "Mac"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T13:31:42.609255Z"
   },
   {
     "marketplace_id": "67c06dca-5872-4fbb-8a4a-d3e1f6093b6f",
@@ -13301,7 +13485,7 @@
     "icon": "https://mp-cdn.elgato.com/media/6bcd25ca-f583-4256-a364-5e629611510c/MicMuteIndicator-app-icon-optimized-b6bf3821-379e-4864-ac58-8b017c076361.png",
     "marketplace_url": "https://marketplace.elgato.com/product/mic-mute-indicator-6bcd25ca-f583-4256-a364-5e629611510c",
     "is_free": false,
-    "price": "3.99 AUD",
+    "price": "8.00 AUD",
     "platforms": [
       "Windows"
     ],
@@ -13338,6 +13522,21 @@
     ],
     "source_repository": null,
     "last_published": "2026-11-11T16:56:33.220599Z"
+  },
+  {
+    "marketplace_id": "6c01ede3-06ef-48e5-bafb-4d25ae4bfe52",
+    "name": "Live Keys for FL Studio",
+    "author": "GRAMSHIFT",
+    "description": "A Stream Deck plugin for Windows with keys that show if FL Studio is playing or recording. Keys show the tempo, pattern name and metronome. Mixer keys mute, solo or arm a track with its name, color and meter. Stream Deck + dials set volume and pan. One-time setup with the free loopMIDI and FL Studio MIDI settings.\nF...",
+    "icon": "https://mp-cdn.elgato.com/media/6c01ede3-06ef-48e5-bafb-4d25ae4bfe52/LiveKeysforFLStudio-app-icon-optimized-bd011ace-2c47-4118-8bb9-f1959854d3a4.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/live-keys-for-fl-studio-6c01ede3-06ef-48e5-bafb-4d25ae4bfe52",
+    "is_free": false,
+    "price": "24.80 JPY",
+    "platforms": [
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T12:39:14.979113Z"
   },
   {
     "marketplace_id": "6c244ba5-e03e-4931-af90-ebaf148411ea",
@@ -13448,6 +13647,22 @@
     "last_published": "2026-12-17T15:32:50.169915Z"
   },
   {
+    "marketplace_id": "6cf4efdd-a30a-423d-bdfb-0d303b4f878b",
+    "name": "OffloadDeck",
+    "author": "Morgan Kessler",
+    "description": "OffloadDeck turns a Stream Deck key into a safe card offload station for photographers and filmmakers.\nInsert a card, press the key: OffloadDeck reads the card once and writes it to up to three drives at the same time (work SSD, backup drive, NAS). Every copy is then read back and compared with the card using xxHash...",
+    "icon": "https://mp-cdn.elgato.com/media/6cf4efdd-a30a-423d-bdfb-0d303b4f878b/OffloadDeck-app-icon-optimized-2adfdb15-af39-4b61-8e0a-13340088cf78.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/offloaddeck-6cf4efdd-a30a-423d-bdfb-0d303b4f878b",
+    "is_free": false,
+    "price": "€24.90",
+    "platforms": [
+      "Mac",
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T12:16:18.589257Z"
+  },
+  {
     "marketplace_id": "6cf535ec-acc0-436a-a7da-5a7697c56d0b",
     "name": "Audio Mixer",
     "author": "Javan Poirier",
@@ -13477,6 +13692,21 @@
     ],
     "source_repository": null,
     "last_published": "2026-04-22T17:36:18.640339Z"
+  },
+  {
+    "marketplace_id": "6cff02ec-aed8-4b7c-ae78-9276b41f2527",
+    "name": "Dawn of War IV Game Control Suite",
+    "author": "Laboratorio SD",
+    "description": "Play Dawn of War IV with one Stream Deck profile for four factions. When the plugin recognizes your faction’s emblem, your keys change color and selected commands adapt automatically. The same key can open Wargear for the Space Marines or queue a unit at the Orks’ Boyz Fort.\nOpen Profiles and guides, then Faction pr...",
+    "icon": "https://mp-cdn.elgato.com/media/6cff02ec-aed8-4b7c-ae78-9276b41f2527/DawnofWarIVGameControlSuite-app-icon-optimized-8579bb2d-ff22-493b-aec5-52cab4bbb4dd.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/dawn-of-war-iv-game-control-suite-6cff02ec-aed8-4b7c-ae78-9276b41f2527",
+    "is_free": false,
+    "price": "€4.12",
+    "platforms": [
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T13:23:35.858720Z"
   },
   {
     "marketplace_id": "6d35028e-eabd-4192-a00b-861b8fcc3589",
@@ -13545,7 +13775,7 @@
     "name": "DeckStats Counter Strike",
     "author": "BEN ABT",
     "description": "Bring your **Counter-Strike data** directly onto dedicated **Stream Deck keys** for fast, glanceable access during play or streaming.\r\n\r\n---\r\n\r\n**Features**\r\n\r\nDisplay key performance indicators at a glance:\r\n\r\n- Player name\r\n- Win rate\r\n- Leetify rating\r\n- Premier rank\r\n- FaceIT level\r\n- FaceIT Elo\r\n- Competitive ...",
-    "icon": "https://mp-cdn.elgato.com/media/6d5cdd2a-40eb-44c8-96c6-92ee9493afbf/DeckStatsCounterStrike-app-icon-optimized-85b9809d-ddcd-4761-97ee-b59687a4074a.png",
+    "icon": "https://mp-cdn.elgato.com/media/6d5cdd2a-40eb-44c8-96c6-92ee9493afbf/DeckStatsCounterStrike-app-icon-optimized-54493c83-b054-421d-bdf7-519e1bf6aa06.png",
     "marketplace_url": "https://marketplace.elgato.com/product/deckstats-counter-strike-6d5cdd2a-40eb-44c8-96c6-92ee9493afbf",
     "is_free": true,
     "price": null,
@@ -13554,7 +13784,7 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-09-15T17:06:45.520344Z"
+    "last_published": "2026-12-21T13:48:21.186277Z"
   },
   {
     "marketplace_id": "6da636be-3784-4c3a-a705-6f3e8ad9bbcd",
@@ -14057,22 +14287,6 @@
     "last_published": "2026-05-26T11:42:51.766131Z"
   },
   {
-    "marketplace_id": "71ff0906-5954-4beb-9837-2c3cbed66fec",
-    "name": "RustPlusBot",
-    "author": "JaviteSoft",
-    "description": "Control your paired devices or view your server's map with the RustPlusBot plugin.",
-    "icon": "https://mp-cdn.elgato.com/media/71ff0906-5954-4beb-9837-2c3cbed66fec/5931208e-000d-4aad-9fd8-6a1d2ecf6ef1/RustPlusBot-app-icon-optimized-2820885d-dec6-4ac1-96f6-4c6c9c5af29e.png",
-    "marketplace_url": "https://marketplace.elgato.com/product/rustplusbot-71ff0906-5954-4beb-9837-2c3cbed66fec",
-    "is_free": true,
-    "price": null,
-    "platforms": [
-      "Mac",
-      "Windows"
-    ],
-    "source_repository": null,
-    "last_published": "2026-12-07T19:09:40.336801Z"
-  },
-  {
     "marketplace_id": "723f2b6a-1b27-4710-ae5d-8d7be7d0d743",
     "name": "NHL Tracker",
     "author": "PackRat 🐀",
@@ -14473,7 +14687,7 @@
       "Windows"
     ],
     "source_repository": "https://github.com/ft-t/apimonkey",
-    "last_published": "2026-07-20T13:38:33.561943Z"
+    "last_published": "2026-12-21T13:51:44.838510Z"
   },
   {
     "marketplace_id": "756e68ee-b961-40bb-b19c-cb0a39635679",
@@ -15143,6 +15357,22 @@
     "last_published": "2026-06-03T17:47:34.446500Z"
   },
   {
+    "marketplace_id": "7a43187f-f36d-4701-9d67-5f0c7a26c71c",
+    "name": "Port Warden",
+    "author": "Dloper",
+    "description": "Port Warden brings local TCP port awareness to your Stream Deck. See what is listening, find the process behind a busy port, and clear your development workspace without switching to a terminal.\nWATCH A PORT\nGive a key to the port you use most. Single Port Warden shows whether it is free or occupied, with process de...",
+    "icon": "https://mp-cdn.elgato.com/media/7a43187f-f36d-4701-9d67-5f0c7a26c71c/PortWarden-app-icon-optimized-6570e7bc-aa21-4456-be79-69eff482c239.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/port-warden-7a43187f-f36d-4701-9d67-5f0c7a26c71c",
+    "is_free": false,
+    "price": "€4.49",
+    "platforms": [
+      "Mac",
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T12:29:36.248125Z"
+  },
+  {
     "marketplace_id": "7a590308-8f38-47fc-82ca-4076b7d79c24",
     "name": "Info Display",
     "author": "Nicco Hagedorn",
@@ -15799,7 +16029,7 @@
     "marketplace_id": "8021b76b-e452-45bf-8b36-3e0dd7b0f6fa",
     "name": "Neumorphism for Apple Music",
     "author": "Starmaze Studios",
-    "description": "This is Neumorphism for Apple Music on your Stream Deck! Its soft buttons and clean, minimal look invite you to press play. Your music, right at your fingertips. \nIt comes with 15 premade looks in 3 different styles for you to choose from and is packed with features and customization options.\nYou get full Apple Musi...",
+    "description": "This is Neumorphism for Apple Music on your Stream Deck! Its soft buttons and clean, minimal look invite you to press play. Your music, right at your fingertips.\nIt comes with 15 premade looks in 3 different styles for you to choose from and is packed with features and customization options.\nYou get full Apple Music...",
     "icon": "https://mp-cdn.elgato.com/media/8021b76b-e452-45bf-8b36-3e0dd7b0f6fa/NeumorphismforAppleMusic-app-icon-optimized-59467d6b-c438-46c8-b7bc-c5a986e826f5.png",
     "marketplace_url": "https://marketplace.elgato.com/product/neumorphism-for-apple-music-8021b76b-e452-45bf-8b36-3e0dd7b0f6fa",
     "is_free": false,
@@ -16547,7 +16777,7 @@
     "marketplace_id": "86b9312b-a7ae-4ea9-83c0-76c119ec2dba",
     "name": "VibeDeck: Claude Code & Agents",
     "author": "Inventive Hill",
-    "description": "Stop alt-tabbing between AI coding agents. Your deck shows agent status: who’s working, who needs you.\nPut Anthropic Claude status on a key beside OpenAI Codex, Google Gemini CLI, Cursor, OpenCode, Antigravity, Grok, GitHub Copilot and Pi.\nApprove a Claude AI prompt, answer questions or dictate into a Claude session...",
+    "description": "Stop alt-tabbing between AI coding agents. Your deck shows agent status.\nSee Anthropic Claude status beside OpenAI Codex, Cursor, OpenCode, Antigravity, Grok, GitHub Copilot, Pi and Muse. For Google Gemini, plugin keys show CLI status.\nApprove a Claude AI prompt, answer questions or dictate into a Claude session by ...",
     "icon": "https://mp-cdn.elgato.com/media/86b9312b-a7ae-4ea9-83c0-76c119ec2dba/VibeDeckClaudeCodeAgents-app-icon-optimized-c933c802-1d16-4882-9137-4091e12210b1.png",
     "marketplace_url": "https://marketplace.elgato.com/product/vibedeck-claude-code-agents-86b9312b-a7ae-4ea9-83c0-76c119ec2dba",
     "is_free": false,
@@ -16557,7 +16787,7 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-12-11T21:25:30.220128Z"
+    "last_published": "2026-12-22T17:44:44.649461Z"
   },
   {
     "marketplace_id": "86c90ad0-ad36-4f96-b388-bd4704b2eb23",
@@ -17458,7 +17688,7 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-12-04T19:18:08.269813Z"
+    "last_published": "2026-12-21T13:47:32.198029Z"
   },
   {
     "marketplace_id": "8d5e8a3e-0a38-4f57-9b87-6dfe589013dd",
@@ -17475,6 +17705,22 @@
     ],
     "source_repository": null,
     "last_published": "2026-06-12T14:48:06.261702Z"
+  },
+  {
+    "marketplace_id": "8d5efbf4-17db-476a-9514-74e69b9abe45",
+    "name": "Pocket Slots",
+    "author": "PocketMoney GmbH",
+    "description": "Play a quick round of slots between tasks, right on your Stream Deck. Pocket Slots turns your keys into one slot machine: every column is a reel, and the reels roll across the keys and stop one by one. For fun only, no real money.\nSlot Machine\n\nInstall the Pocket Slots profile, or put it on a rectangle of at least 3...",
+    "icon": "https://mp-cdn.elgato.com/media/8d5efbf4-17db-476a-9514-74e69b9abe45/PocketSlots-app-icon-optimized-dc990bae-707f-4332-9e5f-cee4fa177089.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/pocket-slots-8d5efbf4-17db-476a-9514-74e69b9abe45",
+    "is_free": false,
+    "price": "€5.35",
+    "platforms": [
+      "Mac",
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T11:52:17.857069Z"
   },
   {
     "marketplace_id": "8d743e60-ad87-48d6-901c-dbdd74011768",
@@ -17585,7 +17831,7 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-12-01T14:57:42.920325Z"
+    "last_published": "2026-12-21T13:49:24.013199Z"
   },
   {
     "marketplace_id": "8e97e9ed-3056-4a6c-9379-82aa50c8da18",
@@ -17637,8 +17883,8 @@
     "marketplace_id": "8f051659-5306-4f5f-b1ff-c91aa8ecc0ea",
     "name": "Live NBA Scores",
     "author": "ThatSportsGamer",
-    "description": "Shows live NBA, WNBA, NBA G League, and Division I men’s and women’s college basketball scores on your Stream Deck.\nTwo actions:\n- Live NBA Scores: each key tracks one team: current score, quarter, and clock at a glance.\n- Live NBA Scoreboard: fill keys with today’s games for the NBA, WNBA, G League, or college (the...",
-    "icon": "https://mp-cdn.elgato.com/media/8f051659-5306-4f5f-b1ff-c91aa8ecc0ea/LiveNBAScores-app-icon-optimized-da204db8-3998-4062-8500-5af55c976244.png",
+    "description": "Live NBA Scores shows live basketball scores on your Stream Deck: NBA, WNBA, NBA G League, and Division I men’s and women’s college basketball. Follow one team per key, or fill your keys with a day’s games. Scores update every 30 seconds, and every 15 in crunch time.\n- Live NBA Scores: one team per key, with score, ...",
+    "icon": "https://mp-cdn.elgato.com/media/8f051659-5306-4f5f-b1ff-c91aa8ecc0ea/LiveNBAScores-app-icon-optimized-acda6d99-e696-4424-b032-1a88eb92477c.png",
     "marketplace_url": "https://marketplace.elgato.com/product/live-nba-scores-8f051659-5306-4f5f-b1ff-c91aa8ecc0ea",
     "is_free": true,
     "price": null,
@@ -18330,7 +18576,7 @@
     "icon": "https://mp-cdn.elgato.com/media/92eebb11-11ba-4425-8521-fd11ebc08e2e/GPUControlforNVIDIA-app-icon-optimized-ee8b2ae7-5f2e-4de0-b3c3-53f455f7bcc6.png",
     "marketplace_url": "https://marketplace.elgato.com/product/gpu-control-for-nvidia-92eebb11-11ba-4425-8521-fd11ebc08e2e",
     "is_free": false,
-    "price": "513.24 TRY",
+    "price": "516.30 TRY",
     "platforms": [
       "Windows"
     ],
@@ -18345,7 +18591,7 @@
     "icon": "https://mp-cdn.elgato.com/media/92efc49f-4bee-45b3-95ad-2f39e860a93f/AppWheelLauncher-app-icon-optimized-10b29f72-b4e5-45da-a4ee-d2eb4cb6f5ce.png",
     "marketplace_url": "https://marketplace.elgato.com/product/app-wheel-launcher-92efc49f-4bee-45b3-95ad-2f39e860a93f",
     "is_free": false,
-    "price": "513.24 TRY",
+    "price": "516.30 TRY",
     "platforms": [
       "Windows"
     ],
@@ -18399,6 +18645,21 @@
     ],
     "source_repository": null,
     "last_published": "2026-07-06T13:44:18.711047Z"
+  },
+  {
+    "marketplace_id": "93264f7f-1a14-4376-a330-f54072c92c21",
+    "name": "QR-Drop",
+    "author": "Oliver Koch",
+    "description": "Send files from your phone to your Windows PC with a Stream Deck key. Scan the QR code, choose files in your phone’s browser and tap Send. No phone app or cloud service is needed.\nSend photos, videos, MP3s, PDFs, ZIP archives or any other file type your browser can select. QR-Drop saves files one at a time and shows...",
+    "icon": "https://mp-cdn.elgato.com/media/93264f7f-1a14-4376-a330-f54072c92c21/QR-Drop-app-icon-optimized-0976b7bb-ab3e-4198-bd6e-913c51b9f3a2.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/qr-drop-93264f7f-1a14-4376-a330-f54072c92c21",
+    "is_free": false,
+    "price": "€4.99",
+    "platforms": [
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T12:49:51.454646Z"
   },
   {
     "marketplace_id": "93416bed-7791-449d-afbe-38ac1d76b9d3",
@@ -18694,6 +18955,21 @@
     ],
     "source_repository": null,
     "last_published": null
+  },
+  {
+    "marketplace_id": "95e8dade-4f91-4358-abab-98f4c57f0532",
+    "name": "Power Station for EcoFlow",
+    "author": "Netsil",
+    "description": "Live data from your EcoFlow DELTA 2 / DELTA 2 Max power station on Stream Deck: battery level, power source (grid / battery / solar), input and output power, runtime, plus USB / 12V / AC / X-Boost / beep switches and AC charge limit. Works through the EcoFlow cloud with your EcoFlow app login or EcoFlow Developer Pl...",
+    "icon": "https://mp-cdn.elgato.com/media/95e8dade-4f91-4358-abab-98f4c57f0532/PowerStationforEcoFlow-app-icon-optimized-bf1d5588-85f7-4644-a27f-952c0081e41d.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/power-station-for-ecoflow-95e8dade-4f91-4358-abab-98f4c57f0532",
+    "is_free": true,
+    "price": null,
+    "platforms": [
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T12:50:06.198516Z"
   },
   {
     "marketplace_id": "960b04d9-236e-4a4d-b973-41c4b0713215",
@@ -18996,7 +19272,7 @@
     "marketplace_id": "97df61bd-c9e4-430a-9a25-c825372eab49",
     "name": "Lights",
     "author": "Frenetiq Design",
-    "description": "Lights puts your smart lights on your Stream Deck. Turn a dial to set brightness, warmth or colour, press a key to switch a room, pick a scene or start an animation, and watch the strip show the real colours of your lights. Works with Philips Hue.\nEverything opens from the Lights Home: Spaces (your rooms and zones),...",
+    "description": "Walking over to change the lights? Lights puts your smart lights on your Stream Deck. Turn a dial to set brightness, warmth or colour, press a key to switch a room or pick a scene, and see their real colours on the strip. Works with Philips Hue.\nEverything opens from the Lights Home: Spaces (your rooms and zones), P...",
     "icon": "https://mp-cdn.elgato.com/media/97df61bd-c9e4-430a-9a25-c825372eab49/Lights-app-icon-optimized-945c644b-603a-4443-b0d0-cadd2aabad6c.png",
     "marketplace_url": "https://marketplace.elgato.com/product/lights-97df61bd-c9e4-430a-9a25-c825372eab49",
     "is_free": false,
@@ -19162,6 +19438,22 @@
     ],
     "source_repository": null,
     "last_published": "2023-10-10T20:56:18.939785Z"
+  },
+  {
+    "marketplace_id": "99db5410-2ec1-495c-b6ea-72ac7aa4f6ed",
+    "name": "Gleem",
+    "author": "Gleem",
+    "description": "Gleem for Stream Deck\nRun your IRL stream, serve your Treat queue and set your stream’s title and category on Twitch, Kick and YouTube without leaving your keys.\nIRL\n\nIRL status: see at a glance whether your IRL Sidekick or the Gleem IRL app is offline, ready or live. While live, the key shows your bitrate, how many...",
+    "icon": "https://mp-cdn.elgato.com/media/99db5410-2ec1-495c-b6ea-72ac7aa4f6ed/Gleem-app-icon-optimized-635aa166-6d3b-4f30-a1e5-4c344ab379cf.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/gleem-99db5410-2ec1-495c-b6ea-72ac7aa4f6ed",
+    "is_free": true,
+    "price": null,
+    "platforms": [
+      "Mac",
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T11:56:07.724097Z"
   },
   {
     "marketplace_id": "99e55e93-4ff4-4190-b618-692274177711",
@@ -19676,6 +19968,21 @@
     ],
     "source_repository": null,
     "last_published": "2026-10-07T17:31:55.323314Z"
+  },
+  {
+    "marketplace_id": "9cfed57c-cf24-442c-aaf7-ac28f4e91761",
+    "name": "Screen Share for Discord",
+    "author": "frmjar",
+    "description": "Share the exact monitor or game you want in Discord — one key press.\nScreen Share for Discord turns Discord’s multi-step screen-share flow into a single key press. Choose a monitor or game once in the key settings, then press the key whenever you want to share it.\nHow it works\n\nPress once to share. The plugin opens ...",
+    "icon": "https://mp-cdn.elgato.com/media/9cfed57c-cf24-442c-aaf7-ac28f4e91761/ScreenShareforDiscord-app-icon-optimized-59a96ad9-5505-4993-a759-67b4634beffe.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/screen-share-for-discord-9cfed57c-cf24-442c-aaf7-ac28f4e91761",
+    "is_free": false,
+    "price": "€4.99",
+    "platforms": [
+      "Windows"
+    ],
+    "source_repository": "https://github.com/frmjar/streamdeck-discord-screenshare-site",
+    "last_published": "2026-12-23T12:41:51.097409Z"
   },
   {
     "marketplace_id": "9d097e90-94a7-4e7f-a95d-f51361edf9bf",
@@ -20419,7 +20726,7 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-11-06T17:42:23.143545Z"
+    "last_published": "2026-12-21T13:51:14.657024Z"
   },
   {
     "marketplace_id": "a38ac924-1167-40fe-a807-78f4ff981fff",
@@ -20600,7 +20907,7 @@
     "icon": "https://mp-cdn.elgato.com/media/a491b189-2358-46e2-9c70-d25e1696598a/UniversalMeetingKeys-app-icon-optimized-04426022-cc02-4e62-b60c-c615b05ff171.png",
     "marketplace_url": "https://marketplace.elgato.com/product/universal-meeting-keys-a491b189-2358-46e2-9c70-d25e1696598a",
     "is_free": false,
-    "price": "877.64 TRY",
+    "price": "882.87 TRY",
     "platforms": [
       "Windows"
     ],
@@ -20918,7 +21225,7 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-12-04T19:15:23.240852Z"
+    "last_published": "2026-12-21T13:47:45.260252Z"
   },
   {
     "marketplace_id": "a66ef244-7273-4f70-b22d-98f9918bf8e0",
@@ -20983,6 +21290,22 @@
     ],
     "source_repository": null,
     "last_published": "2022-09-05T08:00:57.765489Z"
+  },
+  {
+    "marketplace_id": "a6e5c3de-c253-4c00-a9f2-b0d466346520",
+    "name": "Stream Counters",
+    "author": "Digital Studio Ultra",
+    "description": "Counters for deaths, wins, kills, laps, reps or anything else: press to count, hold to reset, any step, limits and a goal with a progress ring and a sound. Show and change one counter from many keys and dials, reset groups, and write counts or chosen text to files for OBS. Counts are saved.\n\n\nCounter: Press to count...",
+    "icon": "https://mp-cdn.elgato.com/media/a6e5c3de-c253-4c00-a9f2-b0d466346520/StreamCounters-app-icon-optimized-9cafaab6-277d-4560-ba99-96e330a0d971.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/stream-counters-a6e5c3de-c253-4c00-a9f2-b0d466346520",
+    "is_free": false,
+    "price": "699.00 INR",
+    "platforms": [
+      "Mac",
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T12:42:41.982437Z"
   },
   {
     "marketplace_id": "a7167b48-010b-40f7-b42c-0c09e243cb7e",
@@ -21214,13 +21537,13 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-11-06T17:54:29.583507Z"
+    "last_published": "2026-12-21T13:52:03.101130Z"
   },
   {
     "marketplace_id": "a8e079a0-2ce5-411b-80bf-2fc20d6fc172",
     "name": "NoicePatch",
     "author": "starks.design",
-    "description": "Turn your Stream Deck into a live audio mixer for macOS. Every key shows a real meter fed straight from the audio engine, so you can see levels move while you talk, play music or take a call, and mute, fade or reroute any app with a single press.\r\n\r\nNoicePatch requires the NoicePatch app for macOS, sold separately ...",
+    "description": "Turn your Stream Deck into a live audio mixer for macOS. Every key shows a real meter fed straight from the audio engine, so you can see levels move while you talk, play music or take a call, and mute, fade or reroute any app with a single press.\nNoicePatch requires the NoicePatch app for macOS, sold separately at n...",
     "icon": "https://mp-cdn.elgato.com/media/a8e079a0-2ce5-411b-80bf-2fc20d6fc172/NoicePatch-app-icon-optimized-2757b920-0378-4a41-ae6e-d523612e6e15.png",
     "marketplace_url": "https://marketplace.elgato.com/product/noicepatch-a8e079a0-2ce5-411b-80bf-2fc20d6fc172",
     "is_free": true,
@@ -21839,6 +22162,21 @@
     "last_published": "2026-11-09T16:55:30.812628Z"
   },
   {
+    "marketplace_id": "ad6ecfed-03ea-4b21-8709-40a14327ccc9",
+    "name": "YourDeck",
+    "author": "Frenetiq Design",
+    "description": "Your whole deck, one key away. YourDeck keeps your Stream Deck + or Stream Deck + XL in order: apps, favorite sites, games and your own actions in tidy folders that build themselves.\nIt sorts the apps from your Windows Start menu into categories, adds your Chrome and Edge bookmarks, and collects your games from Stea...",
+    "icon": "https://mp-cdn.elgato.com/media/ad6ecfed-03ea-4b21-8709-40a14327ccc9/YourDeck-app-icon-optimized-68961db1-7683-4292-b00a-c23c80c75a48.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/yourdeck-ad6ecfed-03ea-4b21-8709-40a14327ccc9",
+    "is_free": false,
+    "price": "€6.99",
+    "platforms": [
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T17:24:12.532107Z"
+  },
+  {
     "marketplace_id": "ad6f5fff-323a-4928-8269-9e13ee31212d",
     "name": "Browser Media Controls",
     "author": "Qaem",
@@ -21960,7 +22298,7 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-12-14T17:28:03.148393Z"
+    "last_published": "2026-12-21T13:51:14.841845Z"
   },
   {
     "marketplace_id": "ae74fe42-9b55-4a20-a3f8-68592f80d886",
@@ -22083,7 +22421,7 @@
       "Windows"
     ],
     "source_repository": "https://github.com/moeilijk/lhm-streamdeck",
-    "last_published": "2026-06-25T19:00:35.681830Z"
+    "last_published": "2026-12-21T13:51:45.396469Z"
   },
   {
     "marketplace_id": "af68410b-2d99-49a2-ae77-124bc9605dcd",
@@ -22627,7 +22965,7 @@
       "Mac"
     ],
     "source_repository": null,
-    "last_published": "2026-10-27T10:58:12.821285Z"
+    "last_published": "2026-12-21T13:50:43.528809Z"
   },
   {
     "marketplace_id": "b269286b-48b1-4156-9034-62ec84506a69",
@@ -22833,8 +23171,8 @@
     "marketplace_id": "b463d273-9e52-4062-bfba-c30089b0c677",
     "name": "Live NHL Scores",
     "author": "ThatSportsGamer",
-    "description": "Shows live hockey scores directly on your Stream Deck—NHL, AHL, ECHL, PWHL, and Division I men’s and women’s college hockey. When either team scores, the key plays a goal-lamp animation.\nTwo actions:\n- Live NHL Scores: each key tracks one team and updates automatically every 30 seconds.\n- Live NHL Scoreboard: fill k...",
-    "icon": "https://mp-cdn.elgato.com/media/b463d273-9e52-4062-bfba-c30089b0c677/LiveNHLScores-app-icon-optimized-b8e0b004-1bc3-495b-a539-ab69355ce302.png",
+    "description": "Live NHL Scores shows live hockey scores on your Stream Deck: NHL, AHL, ECHL, PWHL, and Division I men’s and women’s college hockey. Follow one team per key, or fill a group of keys with a whole day’s games. Scores update automatically every 30 seconds.\n- Live NHL Scores: one team per key, with a goal lamp on every ...",
+    "icon": "https://mp-cdn.elgato.com/media/b463d273-9e52-4062-bfba-c30089b0c677/LiveNHLScores-app-icon-optimized-512d4858-8815-4579-9f71-7a0972071c08.png",
     "marketplace_url": "https://marketplace.elgato.com/product/live-nhl-scores-b463d273-9e52-4062-bfba-c30089b0c677",
     "is_free": true,
     "price": null,
@@ -22874,6 +23212,22 @@
     ],
     "source_repository": null,
     "last_published": "2026-10-08T15:53:54.059955Z"
+  },
+  {
+    "marketplace_id": "b4e4dd1a-b4bc-4af6-a935-ec2ec89bf8fc",
+    "name": "TokElements for TikTok LIVE",
+    "author": "TokElements",
+    "description": "Control TikTok LIVE overlays, AI TTS character voices, Subathon timers, live counters, on-screen alerts, custom AI widgets, and real-time LIVE stats right from your Stream Deck.\nControl your entire TikTok LIVE stream in OBS Studio or TikTok LIVE Studio directly from your Elgato Stream Deck & Stream Deck+.\nConnect on...",
+    "icon": "https://mp-cdn.elgato.com/media/b4e4dd1a-b4bc-4af6-a935-ec2ec89bf8fc/TokElementsforTikTokLIVE-app-icon-optimized-ff75fb19-8abb-4f65-819e-9369b927ffa9.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/tokelements-for-tiktok-live-b4e4dd1a-b4bc-4af6-a935-ec2ec89bf8fc",
+    "is_free": true,
+    "price": null,
+    "platforms": [
+      "Mac",
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T12:15:46.745814Z"
   },
   {
     "marketplace_id": "b4faf60d-baf2-438a-8acb-a348e8130782",
@@ -23263,7 +23617,7 @@
       "Windows"
     ],
     "source_repository": "https://github.com/lenadweb/stream-deck-ai-limits",
-    "last_published": "2026-12-17T15:38:42.564240Z"
+    "last_published": "2026-12-21T13:51:13.791762Z"
   },
   {
     "marketplace_id": "b799d21a-92cc-4dea-bc32-ac9def7ab3e7",
@@ -23445,11 +23799,10 @@
     "is_free": true,
     "price": null,
     "platforms": [
-      "Mac",
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2024-11-06T17:34:41.895826Z"
+    "last_published": "2026-12-21T13:50:25.480459Z"
   },
   {
     "marketplace_id": "b8bde273-01ac-49ea-9bda-60a116ec9558",
@@ -23750,7 +24103,7 @@
     "marketplace_id": "bb02014e-2f81-403e-8b3c-e446f2bdbee2",
     "name": "Home Assistant Media Player",
     "author": "Peeter Tomberg",
-    "description": "Home assistant media player",
+    "description": "Your smart home’s media. One dial away.\nTurn down the music, pause a show or skip a track without reaching for your phone. Home Assistant Media Player turns your Stream Deck + into a physical remote for your connected media players.\nSee what’s playing. Check the active device, media title, progress and volume at a g...",
     "icon": "https://mp-cdn.elgato.com/media/bb02014e-2f81-403e-8b3c-e446f2bdbee2/HomeAssistantMediaPlayer-app-icon-optimized-7ad0b108-8349-4a74-8063-d694c1f34fd9.png",
     "marketplace_url": "https://marketplace.elgato.com/product/home-assistant-media-player-bb02014e-2f81-403e-8b3c-e446f2bdbee2",
     "is_free": false,
@@ -25168,7 +25521,7 @@
     "marketplace_id": "c6042df0-cafb-4cc1-97d2-7a25fe61c987",
     "name": "Prayer Times",
     "author": "OLYMPUS",
-    "description": "Never miss a prayer again. Prayer Times shows the next prayer and its time right on a Stream Deck key.\nHow it works:\n\nEnter your country and city in the key settings.\nThe key shows the upcoming prayer and its time on a green background.\nWhen the adhan arrives, the key turns red until you press it.\nIf you haven’t pre...",
+    "description": "Never miss a prayer again. Prayer Times shows the next prayer and its time right on a Stream Deck key.\nHow it works:\n* Enter your country and city in the key settings.\n* The key shows the upcoming prayer and its time on a green background.\n* When the adhan arrives, the key turns red until you press it.\n* If you have...",
     "icon": "https://mp-cdn.elgato.com/media/c6042df0-cafb-4cc1-97d2-7a25fe61c987/PrayerTimes-app-icon-optimized-64fef445-c925-4b6b-9c97-be12edaef74e.png",
     "marketplace_url": "https://marketplace.elgato.com/product/prayer-times-c6042df0-cafb-4cc1-97d2-7a25fe61c987",
     "is_free": true,
@@ -25263,7 +25616,7 @@
     "marketplace_id": "c69eba2c-86ce-4e0d-8815-5958acbc9e48",
     "name": "AppKeys",
     "author": "Frenetiq Design",
-    "description": "AppKeys is a Stream Deck plugin for per-app keys: one key changes its icon, title and action with the active window. Your shortcuts, launchers and media keys follow the app in front, so you stop flipping pages or hunting for the right hotkey.\nPick an app, choose what the key does, and the key switches by itself when...",
+    "description": "Flipping pages for every app’s shortcuts? AppKeys is a Stream Deck plugin for per-app keys: one key changes its icon, title and action with the active window, so your shortcuts, launchers and media keys follow the app in front.\nPick an app, choose what the key does, and the key switches by itself when you switch win...",
     "icon": "https://mp-cdn.elgato.com/media/c69eba2c-86ce-4e0d-8815-5958acbc9e48/AppKeys-app-icon-optimized-40332a9d-7382-4d47-a22a-7fae1a5bb18e.png",
     "marketplace_url": "https://marketplace.elgato.com/product/appkeys-c69eba2c-86ce-4e0d-8815-5958acbc9e48",
     "is_free": false,
@@ -25294,7 +25647,7 @@
     "marketplace_id": "c74f5fc3-a2eb-4f8e-b2a3-69ecd8ceff1b",
     "name": "Intently for Plexamp",
     "author": "Intentional Technologies, LLC",
-    "description": "Music. On Purpose. Intently for Plexamp turns your Stream Deck into a control console for every Plexamp in your home. Spread album art across up to 16 keys, read synced lyrics across your dials, and start the records you love with one press. It works on Windows and Mac, with any Stream Deck.\nAlbum art, your way\n- Sh...",
+    "description": "Music. On Purpose. Intently for Plexamp turns your Stream Deck into a control console for every Plexamp in your home. Spread album art across up to 16 keys, read synced lyrics across your dials, and start the records you love with one press. It works on Windows and Mac, with any Stream Deck.\nAlbum art, your way\n\nSho...",
     "icon": "https://mp-cdn.elgato.com/media/c74f5fc3-a2eb-4f8e-b2a3-69ecd8ceff1b/IntentlyforPlexamp-app-icon-optimized-92d1fdcd-41f0-410a-bdc4-d756aa5d17ba.png",
     "marketplace_url": "https://marketplace.elgato.com/product/intently-for-plexamp-c74f5fc3-a2eb-4f8e-b2a3-69ecd8ceff1b",
     "is_free": false,
@@ -25775,7 +26128,7 @@
     "icon": "https://mp-cdn.elgato.com/media/ca6883a1-9d7e-44e1-8b4b-cb39554e758e/MonitorBrightnessPlus-app-icon-optimized-3625af89-c098-4ea0-8725-ce62c27949bc.png",
     "marketplace_url": "https://marketplace.elgato.com/product/monitor-brightness-plus-ca6883a1-9d7e-44e1-8b4b-cb39554e758e",
     "is_free": false,
-    "price": "513.24 TRY",
+    "price": "516.30 TRY",
     "platforms": [
       "Windows"
     ],
@@ -26064,7 +26417,7 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-12-04T19:24:07.317088Z"
+    "last_published": "2026-12-21T13:52:01.935177Z"
   },
   {
     "marketplace_id": "cc827204-fbf3-4f83-b9c9-d6ab3c1ef018",
@@ -26170,7 +26523,7 @@
       "Mac"
     ],
     "source_repository": null,
-    "last_published": "2026-12-15T16:25:09.237115Z"
+    "last_published": "2026-12-21T13:51:13.263660Z"
   },
   {
     "marketplace_id": "ccf461d7-ee4d-4421-a043-0e75174582ac",
@@ -26404,6 +26757,22 @@
     "last_published": "2026-11-30T14:37:22.777043Z"
   },
   {
+    "marketplace_id": "ceb96b8c-e8fd-46ac-acfb-825d929d4924",
+    "name": "Downloads Janitor - Folder Cleaner",
+    "author": "Dloper",
+    "description": "Downloads Janitor brings a clearer Downloads folder to your Stream Deck. See how many loose files you have, sort them into categories, and move eligible older files out of the way without opening a file manager first.\nSEE YOUR DOWNLOADS AT A GLANCE\nDownloads Radar displays the number and combined size of loose files...",
+    "icon": "https://mp-cdn.elgato.com/media/ceb96b8c-e8fd-46ac-acfb-825d929d4924/DownloadsJanitor-FolderCleaner-app-icon-optimized-6839964a-8ab9-45ff-9e3e-9f5a3da73a44.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/downloads-janitor-folder-cleaner-ceb96b8c-e8fd-46ac-acfb-825d929d4924",
+    "is_free": false,
+    "price": "€4.49",
+    "platforms": [
+      "Mac",
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T12:29:59.897057Z"
+  },
+  {
     "marketplace_id": "cee10445-4b7e-4e48-89ec-dd64e8161f25",
     "name": "Simply Voicemeeter",
     "author": "Simple Plugins",
@@ -26557,7 +26926,7 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-12-17T15:40:00.795888Z"
+    "last_published": "2026-12-21T13:52:02.486816Z"
   },
   {
     "marketplace_id": "cfae218b-da2e-45b2-b37e-a11b4c9e52eb",
@@ -26688,8 +27057,8 @@
     "marketplace_id": "d082e710-07bc-4b5a-95dc-5e276515f937",
     "name": "Live NFL Scores",
     "author": "ThatSportsGamer",
-    "description": "Shows live NFL scores on your Stream Deck.\r\n\r\nEach button tracks one team — see the current score, quarter, clock, and possession at a glance.\r\n\r\n**Setup**\r\n\r\n1\\. Drag the **Live NFL Scores** action onto any button\r\n\r\n2\\. In the settings panel on the right, search for your team or browse by division\r\n\r\n3\\. (Optiona...",
-    "icon": "https://mp-cdn.elgato.com/media/d082e710-07bc-4b5a-95dc-5e276515f937/LiveNFLScores-app-icon-optimized-b732b7a9-bdcd-4d57-a1fc-ecf4f4eee121.png",
+    "description": "Live NFL Scores shows live NFL scores on your Stream Deck keys. Follow your favorite team on a single key, or fill a page of keys with the whole week’s games. Keys update automatically every 30 seconds, and every 15 seconds during the two-minute warning.\n- Live NFL Scores: one team per key, with score, quarter, cloc...",
+    "icon": "https://mp-cdn.elgato.com/media/d082e710-07bc-4b5a-95dc-5e276515f937/LiveNFLScores-app-icon-optimized-03a8faa1-c66f-4196-b698-6628ffd71d03.png",
     "marketplace_url": "https://marketplace.elgato.com/product/live-nfl-scores-d082e710-07bc-4b5a-95dc-5e276515f937",
     "is_free": true,
     "price": null,
@@ -26806,6 +27175,21 @@
     ],
     "source_repository": null,
     "last_published": "2026-12-14T17:31:20.092440Z"
+  },
+  {
+    "marketplace_id": "d19cc4b1-a3a5-403b-b9f2-f5e9f8d6edf7",
+    "name": "YEDI",
+    "author": "7bp Solutions",
+    "description": "YEDI is a Stream Deck plugin that turns any key into a small live tool. Pick a recipe and the key shows the weather in your city, a world clock, a countdown, a stock, crypto or Bitcoin price, an exchange rate, whether your website is up, or GitHub pull requests waiting for review. Or it runs your own AI on the text ...",
+    "icon": "https://mp-cdn.elgato.com/media/d19cc4b1-a3a5-403b-b9f2-f5e9f8d6edf7/YEDI-app-icon-optimized-3411df18-f761-449d-b086-309169a35775.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/yedi-d19cc4b1-a3a5-403b-b9f2-f5e9f8d6edf7",
+    "is_free": false,
+    "price": "€1.99",
+    "platforms": [
+      "Mac"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T13:14:40.628332Z"
   },
   {
     "marketplace_id": "d1b1e9b5-b4b8-4542-8b43-4ec1ec3e8bdf",
@@ -28475,7 +28859,7 @@
       "Windows"
     ],
     "source_repository": "https://github.com/moeilijk/hwinfo-streamdeck",
-    "last_published": "2026-07-31T15:00:40.696605Z"
+    "last_published": "2026-12-21T13:51:45.250439Z"
   },
   {
     "marketplace_id": "ddced3e7-6d70-42f2-9e41-5de3e4260428",
@@ -28734,7 +29118,7 @@
     "marketplace_id": "dfaae5bd-9286-4751-9f37-b3b950ec70ef",
     "name": "BeamNG.drive Game Control Suite",
     "author": "Laboratorio SD",
-    "description": "Control BeamNG.drive from Stream Deck with 12 actions for Steam launch, vehicle shortcuts, simulation speed and an optional live dashboard. Assign your own in-game keys, capture combinations on your keyboard and save changes automatically. Orange and charcoal icons match the game’s visual style.\r\n\r\nLaunch the game ...",
+    "description": "Control BeamNG.drive from Stream Deck with 12 actions for Steam launch, vehicle shortcuts, simulation speed and an optional live dashboard. Assign your own in-game keys, capture combinations on your keyboard and save changes automatically. Orange and charcoal icons match the game’s visual style.\nLaunch the game with...",
     "icon": "https://mp-cdn.elgato.com/media/dfaae5bd-9286-4751-9f37-b3b950ec70ef/BeamNG.driveGameControlSuite-app-icon-optimized-0284d1f6-8be0-457c-83ae-793e55edff70.png",
     "marketplace_url": "https://marketplace.elgato.com/product/beamngdrive-game-control-suite-dfaae5bd-9286-4751-9f37-b3b950ec70ef",
     "is_free": false,
@@ -29564,6 +29948,22 @@
     "last_published": "2026-10-08T15:23:03.230034Z"
   },
   {
+    "marketplace_id": "e66b44b9-8cf9-4ef2-b7b1-cfd47580e7ca",
+    "name": "Wake & Ping Keys",
+    "author": "Digital Studio Ultra",
+    "description": "Wake a PC, Mac, NAS or server with Wake-on-LAN and watch it come online on the key. Watch any computer, printer or server by ping or TCP port (online, starting, off), with sounds when one goes down, a ping graph key and a dial for all your hosts. Finds a computer’s MAC address for you.\n\n\nWake Computer: Press to wake...",
+    "icon": "https://mp-cdn.elgato.com/media/e66b44b9-8cf9-4ef2-b7b1-cfd47580e7ca/WakePingKeys-app-icon-optimized-de7ea6a4-7b04-487f-87e1-0208f73988a1.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/wake-ping-keys-e66b44b9-8cf9-4ef2-b7b1-cfd47580e7ca",
+    "is_free": false,
+    "price": "699.00 INR",
+    "platforms": [
+      "Mac",
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T12:43:01.482743Z"
+  },
+  {
     "marketplace_id": "e6d213a5-208f-41a6-a5f6-933fe8840bbc",
     "name": "KiCad Hotkeys",
     "author": "Pathfinder Prototyping",
@@ -29701,7 +30101,7 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-12-04T19:18:07.561479Z"
+    "last_published": "2026-12-21T13:47:30.889070Z"
   },
   {
     "marketplace_id": "e829b8cc-85d1-4675-8b5a-d842f87d61f4",
@@ -30577,7 +30977,7 @@
     "name": "DeckPulse Synology DSM 7",
     "author": "BEN ABT",
     "description": "Turn your **Stream Deck** into a live **Synology NAS status panel** with dedicated keys for every important metric.\r\n\r\n---\r\n\r\n**Features**\r\n\r\nEight dedicated actions for instant NAS visibility:\r\n\r\n- CPU usage\r\n- RAM usage\r\n- System temperature\r\n- Disk temperature (individual disk or hottest)\r\n- Volume usage (percen...",
-    "icon": "https://mp-cdn.elgato.com/media/edd8f207-e287-48ae-87a6-61fc038facb2/DeckPulseSynologyDSM7-app-icon-optimized-99fc25d2-1c2c-4a61-979a-dcfa1327b58a.png",
+    "icon": "https://mp-cdn.elgato.com/media/edd8f207-e287-48ae-87a6-61fc038facb2/DeckPulseSynologyDSM7-app-icon-optimized-b66cce97-a735-40a3-83a6-8b7edc6d673b.png",
     "marketplace_url": "https://marketplace.elgato.com/product/deckpulse-synology-dsm-7-edd8f207-e287-48ae-87a6-61fc038facb2",
     "is_free": false,
     "price": "€1.99",
@@ -30586,7 +30986,7 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-09-15T17:06:48.217213Z"
+    "last_published": "2026-12-21T13:47:32.659834Z"
   },
   {
     "marketplace_id": "ee45e325-7ad9-41ac-8158-ed0dbfac1173",
@@ -30862,7 +31262,7 @@
     "icon": "https://mp-cdn.elgato.com/media/f064bfbe-80cd-44fd-aed3-e8095d2a4941/ClipDeck-app-icon-optimized-998e3c2d-234f-4438-893e-d1e967e06bf4.png",
     "marketplace_url": "https://marketplace.elgato.com/product/clipdeck-f064bfbe-80cd-44fd-aed3-e8095d2a4941",
     "is_free": false,
-    "price": "$7.99",
+    "price": "$5.99",
     "platforms": [
       "Mac",
       "Windows"
@@ -30945,7 +31345,7 @@
       "Windows"
     ],
     "source_repository": "https://github.com/xiaodoudou/streamdeck-helldivers2-stratagems-plugin",
-    "last_published": "2026-12-14T17:30:24.637662Z"
+    "last_published": "2026-12-21T13:52:03.688476Z"
   },
   {
     "marketplace_id": "f0f8f0f2-cf32-4819-95b7-5750c70af349",
@@ -31290,6 +31690,21 @@
     ],
     "source_repository": null,
     "last_published": "2026-12-10T17:16:28.991309Z"
+  },
+  {
+    "marketplace_id": "f368f06c-d579-4616-b66a-2f4d89ecb115",
+    "name": "Silksong Fishing UI",
+    "author": "Spiritendo",
+    "description": "Stream Deck controls for the free Fishing UI mod for Hollow Knight: Silksong (Nexus Mods).\nThe mod shows every Reelbug in a native-looking overlay, grouped by area: what you caught, how many, and what is still missing. Spoiler-free by default and works in every game language. With this plugin you control it from you...",
+    "icon": "https://mp-cdn.elgato.com/media/f368f06c-d579-4616-b66a-2f4d89ecb115/SilksongFishingUI-app-icon-optimized-7589117e-b345-482a-904d-2a445ec93d6c.png",
+    "marketplace_url": "https://marketplace.elgato.com/product/silksong-fishing-ui-f368f06c-d579-4616-b66a-2f4d89ecb115",
+    "is_free": true,
+    "price": null,
+    "platforms": [
+      "Windows"
+    ],
+    "source_repository": null,
+    "last_published": "2026-12-23T12:38:36.743760Z"
   },
   {
     "marketplace_id": "f3769000-f2bf-4b30-a26c-ab3d40843fbd",
@@ -31754,7 +32169,7 @@
     "icon": "https://mp-cdn.elgato.com/media/f685015b-fa67-44a8-80ff-1292674a0771/HerdrAgents-app-icon-optimized-355d17dd-f146-4abc-a8dc-26b33d2c1d60.png",
     "marketplace_url": "https://marketplace.elgato.com/product/herdr-agents-f685015b-fa67-44a8-80ff-1292674a0771",
     "is_free": false,
-    "price": "10.00 JPY",
+    "price": "8.00 JPY",
     "platforms": [
       "Mac"
     ],
@@ -32229,10 +32644,10 @@
   },
   {
     "marketplace_id": "fac3f57d-db4b-4fbc-9131-a82a688c8036",
-    "name": "Steamscroll",
+    "name": "Game Scroller",
     "author": "Zoran Stefanovic",
-    "description": "A dial/touchbar plugin that loads up installed Steam games and lets you scroll through them by rotating the dial and launching selected game by pressing the dial.",
-    "icon": "https://mp-cdn.elgato.com/media/fac3f57d-db4b-4fbc-9131-a82a688c8036/Steamscroll-app-icon-optimized-f114d7c7-9869-4af0-8bc1-a1d75dfa7599.png",
+    "description": "A dial/touchbar plugin that loads up installed Steam games and lets you scroll through them by rotating the dial and launching selected game by pressing the dial. You can use the action multiple times, for example to seperate games from tools or software. \nUsage: \n\nDrag action to where you want it\nClick on the actio...",
+    "icon": "https://mp-cdn.elgato.com/media/fac3f57d-db4b-4fbc-9131-a82a688c8036/Steamscroll-app-icon-optimized-577a24b8-cc91-4dfe-9f8f-13b09392a331.png",
     "marketplace_url": "https://marketplace.elgato.com/product/steamscroll-fac3f57d-db4b-4fbc-9131-a82a688c8036",
     "is_free": true,
     "price": null,
@@ -32323,22 +32738,6 @@
     "last_published": "2026-09-14T19:16:02.984403Z"
   },
   {
-    "marketplace_id": "fb6a7052-2b1a-4500-ba2a-13996edf0b47",
-    "name": "ChatGPT & Codex",
-    "author": "Elgato",
-    "description": "Keep ChatGPT and Codex within reach while you work. Stream Deck gives you a dedicated surface for following active chats, sending input, steering ongoing tasks, and adjusting how Codex works without repeatedly jumping back into the desktop app.\r\n\r\nSee when a chat is working, waiting for input, or ready for you. Mov...",
-    "icon": "https://mp-cdn.elgato.com/media/fb6a7052-2b1a-4500-ba2a-13996edf0b47/ChatGPTCodex-app-icon-optimized-d5c8673c-f9f8-4bfa-94f0-7fdbb00923f9.png",
-    "marketplace_url": "https://marketplace.elgato.com/product/chatgpt-codex-fb6a7052-2b1a-4500-ba2a-13996edf0b47",
-    "is_free": true,
-    "price": null,
-    "platforms": [
-      "Mac",
-      "Windows"
-    ],
-    "source_repository": null,
-    "last_published": "2026-12-11T15:42:48.592902Z"
-  },
-  {
     "marketplace_id": "fba3946b-9178-465d-8b29-4af6b71cc034",
     "name": "VTT Deck",
     "author": "Thelba creation",
@@ -32352,7 +32751,7 @@
       "Windows"
     ],
     "source_repository": null,
-    "last_published": "2026-12-07T20:37:51.192898Z"
+    "last_published": "2026-12-21T14:27:56.415597Z"
   },
   {
     "marketplace_id": "fbafac13-4e61-4452-b677-5e60fea52639",
@@ -32607,7 +33006,7 @@
     "marketplace_id": "fde90c1f-c98f-4c16-9f57-90d0b0229dfa",
     "name": "PixelDeck Pro",
     "author": "badpacket",
-    "description": "PixelDeck Pro turns your Windows Stream Deck into one retro LED dot-matrix screen. Only in Pro: games on the dials and touch strip, Cinema across all four dials, Canvas drawing one big picture across your keys, and Ambient mode, which takes over a Stream Deck + while you are away.\nEverything in PixelDeck Lite, plus:...",
+    "description": "PixelDeck Pro turns your Windows Stream Deck into one retro LED dot-matrix screen. Only in Pro: Cinema across all four dials, Canvas drawing one big picture across your keys, and Ambient mode, which takes over a Stream Deck + while you are away.\nEverything in PixelDeck Lite, plus:\n- 18 arcade games with high scores ...",
     "icon": "https://mp-cdn.elgato.com/media/fde90c1f-c98f-4c16-9f57-90d0b0229dfa/PixelDeckPro-app-icon-optimized-88ce45a2-3d74-44bb-9d8e-c28aab670d58.png",
     "marketplace_url": "https://marketplace.elgato.com/product/pixeldeck-pro-fde90c1f-c98f-4c16-9f57-90d0b0229dfa",
     "is_free": false,
