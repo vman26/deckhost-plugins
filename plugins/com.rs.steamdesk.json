@@ -1,0 +1,11 @@
+{
+  "id": "com.rs.steamdesk",
+  "name": "RS SteamDesk",
+  "author": "RS",
+  "description": "Hodiny, monitor systému, hlasitost, právě hraje, počasí a Avengers Key v jednom nativním pluginu bez Node.js.",
+  "version": "0.3.0.0",
+  "repository": "https://github.com/dyeabel/RS.SteamDesk",
+  "download_url": "https://github.com/dyeabel/RS.SteamDesk/releases/download/v0.3.0/com.rs.steamdesk.streamDeckPlugin",
+  "sha256": "dfbfd2b39695d27897b044ad0b9cb93b85a2ab79d80e69a880dd8f540252269a",
+  "license": "MIT"
+}
