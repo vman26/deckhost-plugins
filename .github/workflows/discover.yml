@@ -4,7 +4,7 @@ name: discover
 # streamdeck-plugin, stream-deck-plugin, openaction-plugin) with a plugin file in a release that
 # aren't listed yet, and puts their entries in one pull request: the open one when there is one, else a
 # new one. An entry a maintainer removes from the open pull request stays out of it, and packages that
-# fail the check are left out. Nothing is listed until a maintainer reviews and merges it.
+# fail the check are left out; an entry whose release was deleted gets the newest one. Nothing is listed until a maintainer reviews and merges it.
 on:
   schedule:
     - cron: "17 4 * * 1"
@@ -40,6 +40,7 @@ jobs:
               | sort -u | xargs -r -n1 basename | sed 's/\.json$//' | paste -sd, -)"
             # Its entries count as listed, so only new ones are looked up. Tools and workflows stay main's.
             cp --update=none pull-request/plugins/*.json plugins/
+            git ls-files --others --exclude-standard -- 'plugins/*.json' > waiting.txt
           else
             branch="discover/$(date -u +%Y-%m-%d)"
             git worktree add -B "$branch" pull-request origin/main
@@ -47,6 +48,14 @@ jobs:
           git add plugins
           echo "branch=$branch" >> "$GITHUB_OUTPUT"
           echo "removed=$removed" >> "$GITHUB_OUTPUT"
+
+      - name: Renew waiting entries whose release was deleted
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [[ -s waiting.txt ]]; then
+            xargs -a waiting.txt python3 tools/catalog.py renew
+          fi
 
       - name: New plugins
         env:
@@ -58,7 +67,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          mapfile -t files < <(git ls-files --others --exclude-standard -- 'plugins/*.json')
+          mapfile -t files < <(git ls-files --others --exclude-standard -- 'plugins/*.json'; git diff --name-only --diff-filter=M -- 'plugins/*.json')
           if [[ ${#files[@]} -gt 0 ]] && ! tools/check-packages.sh "${files[@]}"; then
             while read -r file; do
               [[ -z "$file" ]] || rm -f -- "$file"
@@ -70,12 +79,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           BRANCH: ${{ steps.open.outputs.branch }}
         run: |
-          mapfile -t files < <(git ls-files --others --exclude-standard -- 'plugins/*.json')
-          if [[ ${#files[@]} -eq 0 ]]; then
+          mapfile -t files < <(git ls-files --others --exclude-standard -- 'plugins/*.json'; git diff --name-only --diff-filter=M -- 'plugins/*.json')
+          mapfile -t gone < <(git diff --name-only --diff-filter=D -- 'plugins/*.json')
+          if [[ ${#files[@]} -eq 0 && ${#gone[@]} -eq 0 ]]; then
             echo "Nothing new."
             exit 0
           fi
-          cp -- "${files[@]}" pull-request/plugins/
+          [[ ${#files[@]} -eq 0 ]] || cp -- "${files[@]}" pull-request/plugins/
+          [[ ${#gone[@]} -eq 0 ]] || (cd pull-request && rm -f -- "${gone[@]}")
           cd pull-request
           git add plugins
           git commit -m "Plugins found on GitHub"
