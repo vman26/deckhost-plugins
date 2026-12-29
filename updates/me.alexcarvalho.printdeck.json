@@ -1,0 +1,9 @@
+{
+  "id": "me.alexcarvalho.printdeck",
+  "version": "0.3.1.0",
+  "download_url": "https://github.com/AlexMC/print-deck/releases/download/v0.3.1/me.alexcarvalho.printdeck.streamDeckPlugin",
+  "sha256": "91a432e411be714ad20b3a1ffc1184045c1c24657d9fd6d1643f602e68ba4763",
+  "name": "Print Deck",
+  "author": "Alexandre Carvalho",
+  "description": "Watch and drive your Bambu Lab printers from a Stream Deck +: progress, AMS spools, temperatures, alerts."
+}

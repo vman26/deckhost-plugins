@@ -1,0 +1,9 @@
+{
+  "id": "au.gkw.orcadeck",
+  "version": "0.8.7.0",
+  "download_url": "https://github.com/Glenno-H/Orca-ADE-streamdeck/releases/download/v0.8.7/au.gkw.orcadeck.streamDeckPlugin",
+  "sha256": "26de085cdf9609d4d8ff191da23a406817e1930f3588692ba622f258128e35d2",
+  "name": "Orca ADE",
+  "author": "GKW",
+  "description": "Stream Deck companion for the Orca desktop app on Windows: a live board of your Orca agents, one press to open a chat, and Approve/Deny for Orca's permission prompts. Pairs like Orca's phone app. Unofficial; not affiliated with Stably."
+}

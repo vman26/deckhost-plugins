@@ -1,0 +1,9 @@
+{
+  "id": "io.github.prgrow.workspacedeck",
+  "version": "1.0.3.0",
+  "download_url": "https://github.com/PRGROW/workspacedeck/releases/download/v1.0.3/WorkspaceDeck.streamDeckPlugin",
+  "sha256": "d720a6f5179083c508ae19bc8fb4fe2e1ef407a7455ef5a638cc09ed9e91b0c0",
+  "name": "WorkspaceDeck",
+  "author": "SlateDesk",
+  "description": "Auto-switching Google Workspace plugin for Stream Deck. Watches your active browser tab locally (zero extensions, zero cloud) and switches between Sheets, Docs, Slides, Gmail, Calendar, Drive, and Meet automatically."
+}

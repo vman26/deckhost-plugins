@@ -1,0 +1,9 @@
+{
+  "id": "com.martyrer.crewfader",
+  "version": "0.3.0.0",
+  "download_url": "https://github.com/Martyrer/crewfader/releases/download/v0.3.0/com.martyrer.crewfader.streamDeckPlugin",
+  "sha256": "4cf6e4e192360faac76177397e29bfa3e4ebe2843e820185e85139378a338c84",
+  "name": "CrewFader",
+  "author": "Martyrer",
+  "description": "Balance your friends' voices against everything else you hear, with one dial or button."
+}
