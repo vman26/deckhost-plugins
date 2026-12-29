@@ -56,6 +56,13 @@
     "linux"
    ]
   },
+  "au.gkw.orcadeck": {
+   "source": "deckhost",
+   "version": "0.7.0.0",
+   "platforms": [
+    "windows"
+   ]
+  },
   "au.gkw.orcaslicer": {
    "source": "deckhost",
    "version": "0.1.0.0",
@@ -94,6 +101,14 @@
     "windows"
    ]
   },
+  "city.vena.akhet": {
+   "source": "deckhost",
+   "version": "0.2.2.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "co.abetterhome.lighterstreamdeck": {
    "source": "elgato",
    "version": "1.1.5",
@@ -110,10 +125,17 @@
    ]
   },
   "co.meldstudio.streamdeck": {
-   "source": "elgato",
-   "version": "0.3.0",
+   "source": "deckhost",
+   "version": "0.2.0",
    "platforms": [
     "macos"
+   ]
+  },
+  "co.raphii.streamdeck-display-brightness": {
+   "source": "deckhost",
+   "version": "1.1.0.0",
+   "platforms": [
+    "windows"
    ]
   },
   "co.uk.clarionmusic.midibutton": {
@@ -126,6 +148,30 @@
   "co.weimeng.streamdeck-gitlab": {
    "source": "elgato",
    "version": "1.1",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.4xsdev.axis-liveview": {
+   "source": "deckhost",
+   "version": "0.4.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.4xsdev.genetec-sd": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.4xsdev.milestone-sc": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
    "platforms": [
     "windows",
     "macos"
@@ -162,6 +208,22 @@
     "linux"
    ]
   },
+  "com.alejandrom2.turnkey": {
+   "source": "deckhost",
+   "version": "1.3.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.alexanderdalesio.focusrite-control": {
+   "source": "deckhost",
+   "version": "1.1.4.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "com.alphalaneous.loquibot": {
    "source": "elgato",
    "version": "1.2",
@@ -177,11 +239,33 @@
     "macos"
    ]
   },
+  "com.andre.homedeck": {
+   "source": "deckhost",
+   "version": "0.3.2.0",
+   "platforms": [
+    "windows"
+   ]
+  },
   "com.animapix.oscremote": {
    "source": "elgato",
    "version": "1.0.2",
    "platforms": [
     "macos"
+   ]
+  },
+  "com.animelore.docksync.yamusic": {
+   "source": "deckhost",
+   "version": "0.0.1",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.antvenom.glorymouseunlock": {
+   "source": "deckhost",
+   "version": "1.0.0.7",
+   "platforms": [
+    "windows"
    ]
   },
   "com.appgineering.atvo": {
@@ -199,15 +283,31 @@
    ]
   },
   "com.arkyasmal.windowactions": {
-   "source": "openaction",
-   "version": "https://github.com/aasmal97/Window-Actions/releases/download/v4.2.2/com.arkyasmal.windowactions.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "4.2.2",
    "platforms": [
     "windows"
    ]
   },
   "com.ascend.japanesereviews": {
-   "source": "openaction",
-   "version": "https://github.com/ascendedguard/streamdeck-japanesereviews/releases/download/v2.0.0/com.ascend.japanesereviews.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "2.0.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.awot.element-iv": {
+   "source": "deckhost",
+   "version": "1.11.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.awot.lg-c6": {
+   "source": "deckhost",
+   "version": "1.3.0.0",
    "platforms": [
     "windows",
     "macos"
@@ -216,6 +316,28 @@
   "com.aximmetry": {
    "source": "elgato",
    "version": "2.0",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "com.bact.obs-audio-meter": {
+   "source": "deckhost",
+   "version": "0.1.9.0",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "com.bad-duck.audiofuse": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.bad-duck.teamscontrol": {
+   "source": "deckhost",
+   "version": "1.14.0.0",
    "platforms": [
     "windows"
    ]
@@ -547,11 +669,18 @@
    ]
   },
   "com.chrisregado.googlemeet": {
-   "source": "openaction",
-   "version": "https://github.com/ChrisRegado/streamdeck-googlemeet/releases/download/v1.6.3/com.chrisregado.googlemeet.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "1.6.3.0",
    "platforms": [
     "windows",
     "macos"
+   ]
+  },
+  "com.christitustech.codex-status": {
+   "source": "deckhost",
+   "version": "1.0.1",
+   "platforms": [
+    "linux"
    ]
   },
   "com.cloudcastsystems.remoteplay": {
@@ -579,6 +708,13 @@
     "windows",
     "macos",
     "linux"
+   ]
+  },
+  "com.corrugator.streamdeck-musik-viewer": {
+   "source": "deckhost",
+   "version": "1.0.0.11",
+   "platforms": [
+    "macos"
    ]
   },
   "com.corsair.icue": {
@@ -628,12 +764,33 @@
     "macos"
    ]
   },
+  "com.danferd13.homebattery": {
+   "source": "deckhost",
+   "version": "0.4.0.0",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "com.darkdragon.rog-battery": {
+   "source": "deckhost",
+   "version": "0.1.1.0",
+   "platforms": [
+    "windows"
+   ]
+  },
   "com.darkdragon14.elgato-docker": {
-   "source": "openaction",
-   "version": "https://github.com/Darkdragon14/streamdeck-docker/releases/download/v2.2.0.1/com.darkdragon14.elgato-docker.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "2.2.0.1",
    "platforms": [
     "windows",
     "macos"
+   ]
+  },
+  "com.darkmatterdavson.spotify-free-smtc": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "windows"
    ]
   },
   "com.davidborzek.foobar2000": {
@@ -655,6 +812,14 @@
    "version": "https://github.com/DavidGolunski/GoveeLightController/raw/refs/heads/main/Plugin/com.davidgolunski.goveelightcontroller.streamDeckPlugin",
    "platforms": [
     "windows"
+   ]
+  },
+  "com.dawidniedzwiedz.ai-monitor": {
+   "source": "deckhost",
+   "version": "1.10.0.0",
+   "platforms": [
+    "windows",
+    "macos"
    ]
   },
   "com.dddice.app": {
@@ -682,8 +847,16 @@
    ]
   },
   "com.dim.streamdeck": {
-   "source": "openaction",
-   "version": "https://github.com/dim-stream-deck/com.dim.streamdeck/releases/download/3.4.0/com.dim.streamdeck.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "3.4.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.dinsley.ampdeck": {
+   "source": "deckhost",
+   "version": "0.2.0.0",
    "platforms": [
     "windows",
     "macos"
@@ -707,6 +880,14 @@
   "com.dms.streamdeck.github": {
    "source": "openaction",
    "version": "https://github.com/rdohms/com.dms.streamdeck.github/raw/refs/heads/main/release/com.dms.streamdeck.github.streamDeckPlugin",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.dreadheadhippy.ampdeckplus": {
+   "source": "deckhost",
+   "version": "2.0.23.0",
    "platforms": [
     "windows",
     "macos"
@@ -954,7 +1135,7 @@
   },
   "com.emaspa.openxlr": {
    "source": "openaction",
-   "version": "https://github.com/emaspa/openxlr/releases/download/v0.9.10/com.emaspa.openxlr.sdPlugin.zip",
+   "version": "https://github.com/emaspa/openxlr/releases/download/v0.9.11/com.emaspa.openxlr.sdPlugin.zip",
    "platforms": [
     "linux"
    ]
@@ -989,6 +1170,14 @@
     "macos"
    ]
   },
+  "com.ez.sho-metrics": {
+   "source": "deckhost",
+   "version": "0.4.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "com.f00d4tehg0dz.aipaints": {
    "source": "openaction",
    "version": "https://github.com/f00d4tehg0dz/elgato-streamdeck-ai-paints/releases/download/1.0.3/com.f00d4tehg0dz.aipaints.streamDeckPlugin",
@@ -1014,8 +1203,8 @@
    ]
   },
   "com.f00d4tehg0dz.teslafi": {
-   "source": "openaction",
-   "version": "https://github.com/f00d4tehg0dz/Teslafi-Status-Plugin-for-Eglato-Streamdeck/releases/download/release-4-2-1/com.f00d4tehg0dz.teslafi.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "4.1.2.0",
    "platforms": [
     "windows",
     "macos"
@@ -1060,8 +1249,8 @@
    ]
   },
   "com.feydelight.serialirblaster": {
-   "source": "openaction",
-   "version": "https://github.com/feydelight/StreamDeck-SerialIRBlaster/releases/download/release/1.2/com.feydelight.serialirblaster.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "1.2",
    "platforms": [
     "windows"
    ]
@@ -1096,11 +1285,25 @@
     "macos"
    ]
   },
+  "com.fms.winlauncher": {
+   "source": "deckhost",
+   "version": "1.1.1",
+   "platforms": [
+    "windows"
+   ]
+  },
   "com.foxy.magicqdeck": {
    "source": "deckhost",
    "version": "1.0.1.0",
    "platforms": [
     "windows"
+   ]
+  },
+  "com.freak4pc.super-engineering": {
+   "source": "deckhost",
+   "version": "1.0.1.0",
+   "platforms": [
+    "macos"
    ]
   },
   "com.fredemmott.audiooutputswitch": {
@@ -1144,8 +1347,8 @@
    ]
   },
   "com.ftt.apimonkey": {
-   "source": "openaction",
-   "version": "https://github.com/ft-t/apimonkey/releases/download/1.0.18/com.ftt.apimonkey.sdPlugin.zip",
+   "source": "deckhost",
+   "version": "1.0.18.0",
    "platforms": [
     "windows",
     "macos"
@@ -1159,9 +1362,17 @@
     "macos"
    ]
   },
+  "com.gabe565.nightscout": {
+   "source": "deckhost",
+   "version": "1.1.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "com.gabe565.stopwatch": {
-   "source": "openaction",
-   "version": "https://github.com/gabe565/streamdeck-stopwatch/releases/download/v1.0.2/com.gabe565.stopwatch.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "1.0.2",
    "platforms": [
     "windows",
     "macos"
@@ -1175,8 +1386,8 @@
    ]
   },
   "com.gallowaylabs.tomato": {
-   "source": "openaction",
-   "version": "https://github.com/gallowaylabs/streamdeck-tomato-timer/releases/download/v0.6.0/com.gallowaylabs.tomato.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "0.6.0",
    "platforms": [
     "windows",
     "macos"
@@ -1230,6 +1441,29 @@
     "windows"
    ]
   },
+  "com.ggusev.loremflickr": {
+   "source": "deckhost",
+   "version": "1.3.2",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.ggusev.otp": {
+   "source": "deckhost",
+   "version": "1.0.3",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.ggusev.proxymanager": {
+   "source": "deckhost",
+   "version": "1.1.1",
+   "platforms": [
+    "macos"
+   ]
+  },
   "com.gingeraudio.room": {
    "source": "elgato",
    "version": "1.0.2",
@@ -1253,9 +1487,17 @@
     "linux"
    ]
   },
+  "com.github.dipsylala.big-clock": {
+   "source": "deckhost",
+   "version": "1.3.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "com.github.eliankars.multiple-counters": {
-   "source": "openaction",
-   "version": "https://github.com/ElianKars/StreamDeck-Multiple-Counters/releases/download/v1.2.2/com.github.eliankars.multiple-counters.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "1.2.2.0",
    "platforms": [
     "windows",
     "macos"
@@ -1335,6 +1577,31 @@
     "linux"
    ]
   },
+  "com.grades.reviews": {
+   "source": "deckhost",
+   "version": "0.1.0",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
+  },
+  "com.gtun.alarmdotcom": {
+   "source": "deckhost",
+   "version": "1.3.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.gtun.nowplaying": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "com.havner.uinput": {
    "source": "openaction",
    "version": "https://github.com/Havner/uinput-simulation/releases/download/v0.2.0/com.havner.uinput.zip",
@@ -1343,8 +1610,8 @@
    ]
   },
   "com.hmarr.amphetamine": {
-   "source": "openaction",
-   "version": "https://github.com/hmarr/streamdeck-amphetamine/releases/download/v0.1.0/com.hmarr.amphetamine.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "0.1.0",
    "platforms": [
     "macos"
    ]
@@ -1413,6 +1680,14 @@
     "linux"
    ]
   },
+  "com.imsammy.lightroom-control-deck": {
+   "source": "deckhost",
+   "version": "0.1.3.3",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "com.inet.cowork": {
    "source": "elgato",
    "version": "1.2.1",
@@ -1450,6 +1725,13 @@
     "macos"
    ]
   },
+  "com.jbrick2070.vjster": {
+   "source": "deckhost",
+   "version": "0.2.0.0",
+   "platforms": [
+    "windows"
+   ]
+  },
   "com.jelicanin.limitbeacon": {
    "source": "deckhost",
    "version": "1.3.1.0",
@@ -1458,9 +1740,17 @@
     "macos"
    ]
   },
+  "com.jeroen-oudshoorn.easy-lights": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "com.jetbrains.ide": {
-   "source": "openaction",
-   "version": "https://github.com/JetBrains/intellij-streamdeck-plugin/releases/download/1.0.6.1/com.jetbrains.ide.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "1.0.6.1",
    "platforms": [
     "windows",
     "macos"
@@ -1479,6 +1769,21 @@
    "version": "https://github.com/JaouherK/streamDeck-weatherPlugin/releases/download/v2.1.2/com.jk.weather.streamDeckPlugin",
    "platforms": [
     "windows",
+    "macos"
+   ]
+  },
+  "com.joern-arne.nagios": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.jonioliveira.orca": {
+   "source": "deckhost",
+   "version": "0.1.0.0",
+   "platforms": [
     "macos"
    ]
   },
@@ -1504,6 +1809,29 @@
     "linux"
    ]
   },
+  "com.kamil-leczkowski.librelink-plugin": {
+   "source": "deckhost",
+   "version": "0.0.0.3",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.kasuken.agentdeck": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "com.keygrid.canvas": {
+   "source": "deckhost",
+   "version": "0.1.1.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "com.kiswe.studio": {
    "source": "elgato",
    "version": "2.0.0",
@@ -1526,6 +1854,13 @@
    "platforms": [
     "windows",
     "macos"
+   ]
+  },
+  "com.koop.streamdeck-midi": {
+   "source": "deckhost",
+   "version": "1.1.5.0",
+   "platforms": [
+    "windows"
    ]
   },
   "com.krabs.clockworks": {
@@ -1627,6 +1962,14 @@
     "windows"
    ]
   },
+  "com.laxe4k.timecard-plugin": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "com.lazydeck.plugin": {
    "source": "deckhost",
    "version": "0.6.1.0",
@@ -1635,9 +1978,25 @@
     "macos"
    ]
   },
+  "com.len.busy": {
+   "source": "deckhost",
+   "version": "0.1.2.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "com.len.fetcher": {
    "source": "deckhost",
    "version": "0.2.5.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.len.free-space": {
+   "source": "deckhost",
+   "version": "0.1.3.0",
    "platforms": [
     "windows",
     "macos"
@@ -1681,6 +2040,27 @@
     "windows"
    ]
   },
+  "com.local.cockpitdeck": {
+   "source": "deckhost",
+   "version": "1.2.3.0",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "com.local.gsync-toggle": {
+   "source": "deckhost",
+   "version": "1.0.1.0",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "com.local.tellarecorder": {
+   "source": "deckhost",
+   "version": "1.0.3.0",
+   "platforms": [
+    "macos"
+   ]
+  },
   "com.localmediacontrollers.vlc": {
    "source": "deckhost",
    "version": "1.1.0.0",
@@ -1696,6 +2076,21 @@
     "macos"
    ]
   },
+  "com.lukas.shutdown": {
+   "source": "deckhost",
+   "version": "0.3.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.lumendeck.bulb": {
+   "source": "deckhost",
+   "version": "0.14.0.0",
+   "platforms": [
+    "windows"
+   ]
+  },
   "com.lumiacove.stream": {
    "source": "elgato",
    "version": "2.6.1",
@@ -1704,9 +2099,24 @@
     "macos"
    ]
   },
+  "com.lysgarrt.decktoolkit": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "windows"
+   ]
+  },
   "com.maagames.versus": {
-   "source": "elgato",
-   "version": "2.3.0",
+   "source": "deckhost",
+   "version": "2.4.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.manankakkar.free-teams-controls": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
    "platforms": [
     "windows"
    ]
@@ -1728,11 +2138,25 @@
     "macos"
    ]
   },
+  "com.martyrer.crewfader": {
+   "source": "deckhost",
+   "version": "0.2.0.0",
+   "platforms": [
+    "windows"
+   ]
+  },
   "com.matextrem.tickertap": {
-   "source": "openaction",
-   "version": "https://github.com/matextrem/streamdeck-tickertap/releases/download/v1.13.1/com.matextrem.tickertap.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "1.13.1.0",
    "platforms": [
     "windows",
+    "macos"
+   ]
+  },
+  "com.matmolni.herdrdeck": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
     "macos"
    ]
   },
@@ -1743,6 +2167,14 @@
     "windows"
    ]
   },
+  "com.maxrodrigo.dark-mode": {
+   "source": "deckhost",
+   "version": "1.1.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "com.mazecreator.udcontrol": {
    "source": "openaction",
    "version": "https://github.com/Mazecreator/udcontrol-streamdeck/releases/download/1.0.0/com.mazecreator.udcontrol.streamDeckPlugin",
@@ -1751,9 +2183,16 @@
     "macos"
    ]
   },
+  "com.mcristoni.windows-shortcuts": {
+   "source": "deckhost",
+   "version": "1.1.0.0",
+   "platforms": [
+    "windows"
+   ]
+  },
   "com.mediabounds.streamdeck.jira": {
-   "source": "openaction",
-   "version": "https://github.com/mediabounds/streamdeck-jira/releases/download/1.8.0/com.mediabounds.streamdeck.jira.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "1.8.0",
    "platforms": [
     "windows",
     "macos"
@@ -1766,9 +2205,31 @@
     "windows"
    ]
   },
+  "com.megarohas.deck": {
+   "source": "deckhost",
+   "version": "1.5.0",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "com.memebox.memebox-streamdeck": {
+   "source": "deckhost",
+   "version": "1.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "com.mevo-companion": {
    "source": "deckhost",
    "version": "0.1.4.0",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "com.mgieseking.doremote-deck": {
+   "source": "deckhost",
+   "version": "0.1.0.0",
    "platforms": [
     "windows"
    ]
@@ -1779,6 +2240,13 @@
    "platforms": [
     "windows",
     "macos"
+   ]
+  },
+  "com.miguel.poe2precios": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "windows"
    ]
   },
   "com.mika.plugins.opendeck-duo87": {
@@ -1833,8 +2301,8 @@
    ]
   },
   "com.mongeon.mm": {
-   "source": "openaction",
-   "version": "https://github.com/mongeon/MattermostAPI/releases/download/v0.1.1/com.mongeon.mm.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "0.1",
    "platforms": [
     "windows"
    ]
@@ -1902,6 +2370,20 @@
     "macos"
    ]
   },
+  "com.muzexp.currency-monitor": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "com.myika.code-deck": {
+   "source": "deckhost",
+   "version": "1.0.1.0",
+   "platforms": [
+    "windows"
+   ]
+  },
   "com.nagopy.streamdeck.tasktimer": {
    "source": "openaction",
    "version": "https://github.com/75py/streamdeck-tasktimer/releases/download/1.1.0/com.nagopy.streamdeck.tasktimer.streamDeckPlugin",
@@ -1950,8 +2432,8 @@
    ]
   },
   "com.neil-enns.trackaudio": {
-   "source": "openaction",
-   "version": "https://github.com/neilenns/streamdeck-trackaudio/releases/download/v4.4.0/com.neil-enns.trackaudio.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "4.4.0.0",
    "platforms": [
     "windows",
     "macos"
@@ -2036,15 +2518,15 @@
    ]
   },
   "com.nicollasr.streamdeckunity.mac": {
-   "source": "elgato",
+   "source": "deckhost",
    "version": "2.0.1",
    "platforms": [
     "macos"
    ]
   },
   "com.nicollasr.streamdeckvs": {
-   "source": "openaction",
-   "version": "https://github.com/nicollasricas/streamdeckvs/releases/download/3.3.3/com.nicollasr.streamdeckvs.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "3.3.3",
    "platforms": [
     "windows"
    ]
@@ -2057,7 +2539,7 @@
    ]
   },
   "com.nicollasr.streamdeckvsc.mac": {
-   "source": "elgato",
+   "source": "deckhost",
    "version": "5.1.3",
    "platforms": [
     "macos"
@@ -2066,6 +2548,42 @@
   "com.niklas970.faderust": {
    "source": "deckhost",
    "version": "0.3.7.0",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "com.niqzen.pomodoro": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "com.nisemonox.audioswitch": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "com.nocture.prvitals": {
+   "source": "deckhost",
+   "version": "2.0.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.nonsonoaxel.gameaudiolink": {
+   "source": "deckhost",
+   "version": "1.2.0.0",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "com.novil.steelseriessonar-by-novil": {
+   "source": "deckhost",
+   "version": "3.0.0.0",
    "platforms": [
     "windows"
    ]
@@ -2079,8 +2597,8 @@
    ]
   },
   "com.nthompson.gpu": {
-   "source": "openaction",
-   "version": "https://github.com/thompsonnoahe/StreamDeckGpu/releases/download/v2.1.0.0/GPU.Metrics-2.1-windows.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "2.1.0.0",
    "platforms": [
     "windows"
    ]
@@ -2124,6 +2642,22 @@
     "macos"
    ]
   },
+  "com.pedrofuentes.cloudflare-utilities": {
+   "source": "deckhost",
+   "version": "1.2.1.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.pedrofuentes.github-utilities": {
+   "source": "deckhost",
+   "version": "2.3.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "com.pedrofuentes.ical": {
    "source": "openaction",
    "version": "https://github.com/pedrofuentes/stream-deck-ical/releases/download/v2.4.5/com.pedrofuentes.ical.streamDeckPlugin",
@@ -2140,9 +2674,31 @@
     "macos"
    ]
   },
+  "com.petter.entur": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.phantas-weng.openstack": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "macos"
+   ]
+  },
+  "com.phantomdeck.deck": {
+   "source": "deckhost",
+   "version": "0.1.5.0",
+   "platforms": [
+    "macos"
+   ]
+  },
   "com.philipgerke.awake": {
-   "source": "openaction",
-   "version": "https://github.com/pgerke/streamdeck-awake/releases/download/v2.1.1/com.philipgerke.awake.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "2.1.1",
    "platforms": [
     "windows"
    ]
@@ -2154,9 +2710,39 @@
     "windows"
    ]
   },
+  "com.pomodorodesk": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.promptityourself.dial-it-countdown": {
+   "source": "deckhost",
+   "version": "5.0.1.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.protomothis.kaset-deck": {
+   "source": "deckhost",
+   "version": "0.3.0.0",
+   "platforms": [
+    "macos"
+   ]
+  },
   "com.protomothis.spotify-deck-plus": {
    "source": "deckhost",
    "version": "0.1.0.0",
+   "platforms": [
+    "macos"
+   ]
+  },
+  "com.pshkrh.pulse-deck": {
+   "source": "deckhost",
+   "version": "1.1.3",
    "platforms": [
     "macos"
    ]
@@ -2167,6 +2753,20 @@
    "platforms": [
     "windows",
     "macos"
+   ]
+  },
+  "com.quentin-su.webflow": {
+   "source": "deckhost",
+   "version": "1.0.0",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "com.randombehavior.vjoycontrol": {
+   "source": "deckhost",
+   "version": "0.1",
+   "platforms": [
+    "windows"
    ]
   },
   "com.ratio32.faderlight.mixer": {
@@ -2200,6 +2800,14 @@
     "macos"
    ]
   },
+  "com.refractored.mystreamtimer": {
+   "source": "deckhost",
+   "version": "2.0.1.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "com.remote.ytmd": {
    "source": "openaction",
    "version": "https://github.com/levindecaro/streamdeck-ytmd-remote/releases/download/v2.0.0/com.remote.ytmd.streamDeckPlugin",
@@ -2208,12 +2816,34 @@
     "macos"
    ]
   },
+  "com.remyducros.dofuswindowmanager": {
+   "source": "deckhost",
+   "version": "0.8.1.0",
+   "platforms": [
+    "windows"
+   ]
+  },
   "com.renewedvision.propresenter": {
    "source": "elgato",
    "version": "2.0",
    "platforms": [
     "windows",
     "macos"
+   ]
+  },
+  "com.replay-buffer-pro.obs": {
+   "source": "deckhost",
+   "version": "2.1.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.resnexsoft.freestyler.remote": {
+   "source": "deckhost",
+   "version": "1.3.0.0",
+   "platforms": [
+    "windows"
    ]
   },
   "com.rgpaul.vlc": {
@@ -2232,9 +2862,38 @@
     "macos"
    ]
   },
+  "com.rirzon.inputswitch": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "com.ritooon.neomusic": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "macos"
+   ]
+  },
   "com.ronyladouceur.quota-meter": {
    "source": "deckhost",
    "version": "1.0.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.rs.steamdesk": {
+   "source": "deckhost",
+   "version": "0.3.0.0",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "com.saeedkolivand.claude-usage": {
+   "source": "deckhost",
+   "version": "1.16.1.0",
    "platforms": [
     "windows",
     "macos"
@@ -2252,6 +2911,14 @@
    "version": "https://github.com/sam-horne/streamdeck-mediamonkey/releases/download/v1.2.4/com.samhorne.mediamonkey5.streamDeckPlugin",
    "platforms": [
     "windows"
+   ]
+  },
+  "com.samjenkins.claudeometer": {
+   "source": "deckhost",
+   "version": "2.1.1.0",
+   "platforms": [
+    "windows",
+    "macos"
    ]
   },
   "com.sdn.homey": {
@@ -2292,11 +2959,42 @@
    ]
   },
   "com.simonedenadai.motu-avb": {
-   "source": "openaction",
-   "version": "https://github.com/Hecsall/streamdeck-motu-avb/releases/download/2.2.0/com.simonedenadai.motu-avb.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "2.2.0.0",
    "platforms": [
     "windows",
     "macos"
+   ]
+  },
+  "com.skynewz.yeelight": {
+   "source": "deckhost",
+   "version": "0.0.3",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.slashpaf.audioforge": {
+   "source": "deckhost",
+   "version": "1.0.5.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.smok3y97.tilemetrics.beszel": {
+   "source": "deckhost",
+   "version": "0.1.2.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.smok3y97.ytmusicweb": {
+   "source": "deckhost",
+   "version": "2.2.0.0",
+   "platforms": [
+    "windows"
    ]
   },
   "com.sobolevn.bluetooth": {
@@ -2405,6 +3103,22 @@
     "macos"
    ]
   },
+  "com.subtixx.philips-hue": {
+   "source": "deckhost",
+   "version": "1.5",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.switchbot.controller": {
+   "source": "deckhost",
+   "version": "1.0.2.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "com.t01ik.macoscontrols": {
    "source": "openaction",
    "version": "https://github.com/T01iK/opendeck-mac-controls/releases/download/v1.0.0/macos-controls.plugin.zip",
@@ -2427,9 +3141,40 @@
     "windows"
    ]
   },
+  "com.teamvrotek.caffeinetracker": {
+   "source": "deckhost",
+   "version": "2.3",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.teamvrotek.catattention": {
+   "source": "deckhost",
+   "version": "2.1",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.teamvrotek.claudepeak": {
+   "source": "deckhost",
+   "version": "1.5",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.teamvrotek.hmacontrols": {
+   "source": "deckhost",
+   "version": "1.0",
+   "platforms": [
+    "macos"
+   ]
+  },
   "com.thejoeiaut.bitwarden": {
-   "source": "openaction",
-   "version": "https://github.com/TheJoeIaut/Bitwarden-Streamdeck-Plugin/releases/download/v2.0.1/com.thejoeiaut.bitwarden.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "2.0.1.0",
    "platforms": [
     "windows"
    ]
@@ -2447,6 +3192,14 @@
    "version": "0.0.1",
    "platforms": [
     "windows"
+   ]
+  },
+  "com.tim0-12432.opencode-streamdeck-traffic-lights": {
+   "source": "deckhost",
+   "version": "1.0.6.0",
+   "platforms": [
+    "windows",
+    "macos"
    ]
   },
   "com.tipeeestream.actions": {
@@ -2519,9 +3272,25 @@
     "windows"
    ]
   },
+  "com.vaguedustin.spindle": {
+   "source": "deckhost",
+   "version": "1.2.1.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.var.contextdeck": {
+   "source": "deckhost",
+   "version": "0.6.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "com.verringer.lastfm": {
-   "source": "openaction",
-   "version": "https://github.com/Verringer/streamdeck-lastfm/releases/download/v1.0.2/com.verringer.lastfm.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "1.0.2",
    "platforms": [
     "windows",
     "macos"
@@ -2542,22 +3311,22 @@
    ]
   },
   "com.victorgrycuk.keepass": {
-   "source": "openaction",
-   "version": "https://github.com/VictorGrycuk/StreamDeck-KeePass/releases/download/v1.7.0/com.victorgrycuk.keepass.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "1.7.0",
    "platforms": [
     "windows"
    ]
   },
   "com.victorgrycuk.magnifier": {
-   "source": "openaction",
-   "version": "https://github.com/VictorGrycuk/streamdeck-magnifier/releases/download/v1.3.0/com.victorgrycuk.magnifier.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "1.3.0",
    "platforms": [
     "windows"
    ]
   },
   "com.victorgrycuk.repositorywatcher": {
-   "source": "openaction",
-   "version": "https://github.com/VictorGrycuk/streamdeck-repository-watcher/releases/download/v1.1/com.victorgrycuk.repositorywatcher.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "1.1",
    "platforms": [
     "windows"
    ]
@@ -2582,6 +3351,13 @@
    "platforms": [
     "windows",
     "macos"
+   ]
+  },
+  "com.visualdeck.vs": {
+   "source": "deckhost",
+   "version": "0.3.0.0",
+   "platforms": [
+    "windows"
    ]
   },
   "com.vivremotion.autotranslate": {
@@ -2712,9 +3488,33 @@
     "windows"
    ]
   },
+  "com.wayzeer.claude-approve": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.wegastudios.codex-usage": {
+   "source": "deckhost",
+   "version": "1.1.1.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "com.welshtroll.preflightchecklist": {
    "source": "elgato",
    "version": "0.2.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "com.wingedkeys.hermes": {
+   "source": "deckhost",
+   "version": "0.10.0.0",
    "platforms": [
     "windows",
     "macos"
@@ -2732,6 +3532,21 @@
    "version": "1.2.2110.1501",
    "platforms": [
     "windows"
+   ]
+  },
+  "com.yandexmusic.streamdock": {
+   "source": "deckhost",
+   "version": "1.0.0",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "com.zaepho.ercot": {
+   "source": "deckhost",
+   "version": "1.0.3",
+   "platforms": [
+    "windows",
+    "macos"
    ]
   },
   "com.zaphop.quickalarm": {
@@ -2769,6 +3584,14 @@
     "windows"
    ]
   },
+  "de.boriskemper.ha-controller": {
+   "source": "deckhost",
+   "version": "0.1.2.6",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "de.boriskemper.sonos-controller": {
    "source": "deckhost",
    "version": "0.4.10.0",
@@ -2785,16 +3608,16 @@
    ]
   },
   "de.felitendo.obs-tools": {
-   "source": "openaction",
-   "version": "https://github.com/FeloDeck/obs-tools/releases/download/v0.3.2/OBS-Tools-v0.3.2.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "0.3.2",
    "platforms": [
     "macos",
     "linux"
    ]
   },
   "de.felitendo.voicenux": {
-   "source": "openaction",
-   "version": "https://github.com/Voicenux/Voicenux-plugin/releases/download/v0.4.0/Voicenux-v0.4.0.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "0.4.0",
    "platforms": [
     "linux"
    ]
@@ -2832,9 +3655,40 @@
     "macos"
    ]
   },
+  "de.nichtlegacy.ilovemusic": {
+   "source": "deckhost",
+   "version": "0.1.1.0",
+   "platforms": [
+    "macos"
+   ]
+  },
   "de.perdoctus.streamdeck.homeassistant": {
    "source": "openaction",
    "version": "https://github.com/cgiesche/streamdeck-homeassistant/releases/download/3.9.0/de.perdoctus.streamdeck.homeassistant.streamDeckPlugin",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "de.rweich.datetime": {
+   "source": "deckhost",
+   "version": "2.1.1",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "de.rweich.livescores": {
+   "source": "deckhost",
+   "version": "4.0.2",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "de.rweich.numberdisplay": {
+   "source": "deckhost",
+   "version": "2.1.2",
    "platforms": [
     "windows",
     "macos"
@@ -2848,9 +3702,24 @@
     "macos"
    ]
   },
+  "de.shells.osc": {
+   "source": "deckhost",
+   "version": "3.2.1.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "de.shells.totalmix": {
    "source": "elgato",
    "version": "3.2.2",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "de.simonbalzer.prismatik": {
+   "source": "deckhost",
+   "version": "1.0",
    "platforms": [
     "windows"
    ]
@@ -2878,6 +3747,14 @@
     "windows",
     "macos",
     "linux"
+   ]
+  },
+  "dev.74nu5.ytmdstrip": {
+   "source": "deckhost",
+   "version": "1.0.2.0",
+   "platforms": [
+    "windows",
+    "macos"
    ]
   },
   "dev.aperez.tado": {
@@ -2912,9 +3789,48 @@
     "macos"
    ]
   },
+  "dev.flowingspdg.atem": {
+   "source": "deckhost",
+   "version": "0.1.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "dev.flowingspdg.newtek": {
+   "source": "deckhost",
+   "version": "0.1.3",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "dev.jduabe.obsideck": {
    "source": "openaction",
    "version": "https://github.com/j4ckofalltrades/obsideck/releases/download/v1.1.4/dev.jduabe.obsideck.streamDeckPlugin",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "dev.jerez.sds.usb-link": {
+   "source": "deckhost",
+   "version": "0.1.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "dev.kyobinoyo.flameaudio": {
+   "source": "deckhost",
+   "version": "1.7.1.0",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "dev.mdawson.agh": {
+   "source": "deckhost",
+   "version": "0.1.0",
    "platforms": [
     "windows",
     "macos"
@@ -2944,6 +3860,14 @@
     "macos"
    ]
   },
+  "dev.s2m.magpie-quota-sd": {
+   "source": "deckhost",
+   "version": "0.1.2.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "dev.santiagomartin.devops": {
    "source": "openaction",
    "version": "https://github.com/SantiMA10/devops-streamdeck/releases/download/v1.7.0/dev.santiagomartin.devops.streamDeckPlugin.zip"
@@ -2951,6 +3875,14 @@
   "dev.sean.lifx": {
    "source": "elgato",
    "version": "0.7.1",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "dev.tapparello.agent-vitals": {
+   "source": "deckhost",
+   "version": "1.8.2.0",
    "platforms": [
     "windows",
     "macos"
@@ -2965,16 +3897,16 @@
    ]
   },
   "dev.theca11.multiobs": {
-   "source": "openaction",
-   "version": "https://github.com/theca11/multi-obs-controller/releases/download/v0.8.2/Multi-OBS-Controller-Plugin-v0.8.2.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "0.8.2",
    "platforms": [
     "windows",
     "macos"
    ]
   },
   "dev.theca11.steam-price-tracker": {
-   "source": "openaction",
-   "version": "https://github.com/theca11/steam-price-tracker/releases/download/v1.2.0/Steam-Price-Tracker-Plugin-v1.2.0.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "1.2.0.0",
    "platforms": [
     "windows",
     "macos"
@@ -3003,8 +3935,8 @@
    ]
   },
   "dude.serveny.tile-rain-matrix": {
-   "source": "openaction",
-   "version": "https://github.com/Serveny/streamdeck-matrix/releases/download/v1.1.2.0/dude.serveny.tile-rain-matrix.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "1.1.2.0",
    "platforms": [
     "windows",
     "macos"
@@ -3111,11 +4043,26 @@
     "macos"
    ]
   },
+  "git.renaudcerrato.deckforge": {
+   "source": "deckhost",
+   "version": "0.1.1.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "hu.voji.keyboard": {
    "source": "openaction",
    "version": "https://github.com/voji/sendkey_sd/raw/refs/heads/main/hu.voji.keyboard.streamDeckPlugin",
    "platforms": [
     "windows"
+   ]
+  },
+  "im.snapapp.screenshots": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "macos"
    ]
   },
   "in.std.streamdeck.workplace": {
@@ -3157,12 +4104,27 @@
     "windows"
    ]
   },
+  "io.github.alexander566.commanddeck": {
+   "source": "deckhost",
+   "version": "1.0.1.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "io.github.cdcxd.herdr": {
    "source": "openaction",
    "version": "https://github.com/cdcxd/opendeck-herdr-plugin/releases/download/v0.2.0/io.github.cdcxd.herdr.streamDeckPlugin",
    "platforms": [
     "macos",
     "linux"
+   ]
+  },
+  "io.github.denzonl.lamzuctl": {
+   "source": "deckhost",
+   "version": "2.1.0",
+   "platforms": [
+    "windows"
    ]
   },
   "io.github.hsalazr.deck-for-t3code": {
@@ -3180,11 +4142,32 @@
     "macos"
    ]
   },
+  "io.github.markcsegal.light-control.streamdeck": {
+   "source": "deckhost",
+   "version": "0.2.2.0",
+   "platforms": [
+    "macos"
+   ]
+  },
+  "io.github.markcsegal.webcam-control.streamdeck": {
+   "source": "deckhost",
+   "version": "0.1.6.0",
+   "platforms": [
+    "macos"
+   ]
+  },
   "io.github.marvin-bay.miccontrol": {
    "source": "deckhost",
    "version": "1.0.0.0",
    "platforms": [
     "macos"
+   ]
+  },
+  "io.github.matesss123.rnote": {
+   "source": "deckhost",
+   "version": "1.1.0.0",
+   "platforms": [
+    "windows"
    ]
   },
   "io.github.millenniumambiguity.saitekmultipanel": {
@@ -3200,6 +4183,34 @@
    "version": "https://github.com/millennIumAMbiguity/opendeck-warthunder/releases/download/v0.1.0/io.github.millenniumambiguity.warthunder.sdPlugin.zip",
    "platforms": [
     "windows",
+    "linux"
+   ]
+  },
+  "io.github.mspiechowicz.applauncher": {
+   "source": "deckhost",
+   "version": "2.0.0",
+   "platforms": [
+    "linux"
+   ]
+  },
+  "io.github.mspiechowicz.bodyhydration": {
+   "source": "deckhost",
+   "version": "3.1.0",
+   "platforms": [
+    "linux"
+   ]
+  },
+  "io.github.mspiechowicz.countdowntimer": {
+   "source": "deckhost",
+   "version": "2.0.1",
+   "platforms": [
+    "linux"
+   ]
+  },
+  "io.github.mspiechowicz.systemmonitor": {
+   "source": "deckhost",
+   "version": "3.0.1",
+   "platforms": [
     "linux"
    ]
   },
@@ -3220,6 +4231,29 @@
     "linux"
    ]
   },
+  "io.github.prgrow.calldeck": {
+   "source": "deckhost",
+   "version": "1.2.1.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "io.github.prgrow.workspacedeck": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "io.github.smaxxup.paddock": {
+   "source": "deckhost",
+   "version": "0.2.0.0",
+   "platforms": [
+    "windows"
+   ]
+  },
   "io.github.tonyheadband.opendeck-steam": {
    "source": "openaction",
    "version": "https://github.com/TonyHeadband/opendeck-steam-plugin/releases/download/v1.0.2/opendeck-steam-1.0.2.zip",
@@ -3227,9 +4261,45 @@
     "linux"
    ]
   },
+  "io.github.tufacker.streamdeck-neumann-mt48": {
+   "source": "deckhost",
+   "version": "1.0.2.0",
+   "platforms": [
+    "macos"
+   ]
+  },
+  "io.github.web-monster.stream-deck-control": {
+   "source": "deckhost",
+   "version": "1.1.1.0",
+   "platforms": [
+    "macos"
+   ]
+  },
+  "io.github.yowatanabe.flip-calendar": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "macos"
+   ]
+  },
+  "io.github.yowatanabe.github-streak": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "macos"
+   ]
+  },
   "io.moeritz.streamdeck.toggl": {
    "source": "elgato",
    "version": "1.4.1",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "io.paymos.monitor": {
+   "source": "deckhost",
+   "version": "1.0.1.0",
    "platforms": [
     "windows",
     "macos"
@@ -3241,6 +4311,13 @@
    "platforms": [
     "windows",
     "macos"
+   ]
+  },
+  "io.sessioncontrol.claudecode": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
+   "platforms": [
+    "windows"
    ]
   },
   "io.streamhydra.execut": {
@@ -3266,12 +4343,49 @@
     "macos"
    ]
   },
+  "jaipasdblazz.banana-deck": {
+   "source": "deckhost",
+   "version": "0.1.3.0",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ]
+  },
+  "local.lanzador": {
+   "source": "deckhost",
+   "version": "0.4.2.0",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "me.alexcarvalho.printdeck": {
+   "source": "deckhost",
+   "version": "0.3.0.0",
+   "platforms": [
+    "macos"
+   ]
+  },
+  "me.alexcarvalho.rexdeck": {
+   "source": "deckhost",
+   "version": "0.2.0.0",
+   "platforms": [
+    "macos"
+   ]
+  },
   "me.alhazmy13.sensibo": {
    "source": "openaction",
    "version": "https://github.com/alhazmy13/streamdeck-sensibo/releases/download/1.1.0/me.alhazmy13.sensibo.streamDeckPlugin",
    "platforms": [
     "windows",
     "macos"
+   ]
+  },
+  "me.alsaiari.prayertimes": {
+   "source": "deckhost",
+   "version": "1.0.3.0",
+   "platforms": [
+    "windows"
    ]
   },
   "me.amankhanna.oacounter": {
@@ -3352,8 +4466,8 @@
    ]
   },
   "me.reinii.harvest-billables": {
-   "source": "openaction",
-   "version": "https://github.com/reiniiriarios/stream-deck-billables-harvest/releases/download/v0.5.3/build-v0.5.3.zip",
+   "source": "deckhost",
+   "version": "0.5.3",
    "platforms": [
     "windows",
     "macos"
@@ -3390,6 +4504,14 @@
     "macos"
    ]
   },
+  "net.jwowk.feishin": {
+   "source": "deckhost",
+   "version": "2.1.0.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "net.jwowk.voicemeeter": {
    "source": "deckhost",
    "version": "1.0.1.0",
@@ -3416,6 +4538,13 @@
   "net.parrec.deck.windows-essentials": {
    "source": "openaction",
    "version": "https://github.com/xaviparrec/windows-essentials-opendeck/releases/download/v0.16.3/Windows-Essentials-0.16.3.streamDeckPlugin",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "net.planetrenner.simhub": {
+   "source": "deckhost",
+   "version": "2.5.28.40081",
    "platforms": [
     "windows"
    ]
@@ -3473,6 +4602,28 @@
     "macos"
    ]
   },
+  "org.deverman.ejectalldisks": {
+   "source": "deckhost",
+   "version": "4.0.0.0",
+   "platforms": [
+    "macos"
+   ]
+  },
+  "org.illama.passerelle": {
+   "source": "deckhost",
+   "version": "1.3.0.0",
+   "platforms": [
+    "windows"
+   ]
+  },
+  "org.open-gma3-deck": {
+   "source": "deckhost",
+   "version": "0.1.6.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
   "org.smyck.reaper-osc-action": {
    "source": "openaction",
    "version": "https://github.com/hukl/reaper_osc_action/releases/download/v1.1.0/org.smyck.reaper-osc-action.streamDeckPlugin",
@@ -3509,6 +4660,13 @@
    "version": "2023.1.3",
    "platforms": [
     "macos"
+   ]
+  },
+  "pl.nieprzecietny.hyper-ai-terminal": {
+   "source": "deckhost",
+   "version": "0.1.3.0",
+   "platforms": [
+    "windows"
    ]
   },
   "pl.sotomski.opendeck.openmasterhub": {
@@ -3608,22 +4766,22 @@
    ]
   },
   "systems.garcia.countdown": {
-   "source": "openaction",
-   "version": "https://github.com/NyleGarcia/countdown-opendeck/releases/download/v0.3.0/countdown-opendeck-0.3.0.zip",
+   "source": "deckhost",
+   "version": "0.3.0",
    "platforms": [
     "linux"
    ]
   },
   "systems.garcia.cztimer": {
-   "source": "openaction",
-   "version": "https://github.com/NyleGarcia/cztimer-opendeck/releases/download/v0.2.0/cztimer-opendeck-0.2.0.zip",
+   "source": "deckhost",
+   "version": "0.2.0",
    "platforms": [
     "linux"
    ]
   },
   "systems.garcia.gsr": {
-   "source": "openaction",
-   "version": "https://github.com/NyleGarcia/gpu-screen-recorder-opendeck/releases/download/v2.1.0/gpu-screen-recorder-opendeck-2.1.0.zip",
+   "source": "deckhost",
+   "version": "2.1.0",
    "platforms": [
     "linux"
    ]
@@ -3651,8 +4809,16 @@
    ]
   },
   "tf.josh.fxcommands": {
-   "source": "openaction",
-   "version": "https://github.com/josh-tf/fxcommands/releases/download/v2.1.1/tf.josh.fxcommands.streamDeckPlugin",
+   "source": "deckhost",
+   "version": "2.1.1.0",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "to.free-bots.gitea": {
+   "source": "deckhost",
+   "version": "0.1.1",
    "platforms": [
     "windows",
     "macos"
@@ -3676,6 +4842,22 @@
   "tv.twitch.studio": {
    "source": "elgato",
    "version": "1.2",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "uk.ac.arts.obs": {
+   "source": "deckhost",
+   "version": "0.1.4",
+   "platforms": [
+    "windows",
+    "macos"
+   ]
+  },
+  "us.ibrhoom.pihole": {
+   "source": "deckhost",
+   "version": "1.0.0.0",
    "platforms": [
     "windows",
     "macos"
