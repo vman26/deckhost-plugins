@@ -36,6 +36,7 @@ import zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PLUGINS = ROOT / "plugins"
+IGNORED = ROOT / "tools" / "discover-ignore.json"  # plugins discover leaves out, each with the reason
 ID = re.compile(r"^[a-z0-9][a-z0-9._-]{2,63}$")
 SHA = re.compile(r"^[0-9a-fA-F]{64}$")
 REQUIRED = ["id", "name", "author", "description", "version"]
@@ -242,9 +243,12 @@ def search_repositories(query: str):
 
 def discover(topics: list[str], skipped: set[str] | None = None) -> int:
     """Entries for repositories with plugin topics and a plugin file in a release, not listed yet.
-    Ids in `skipped` (a maintainer took them out of the open pull request) are left out."""
-    skipped = skipped or set()
+    Ids in `skipped` (a maintainer took them out of the open pull request) and the plugins in
+    discover-ignore.json are left out."""
+    ignored = load(IGNORED)
+    skipped = (skipped or set()) | {plugin["id"] for plugin in ignored}
     listed = {load(path).get("repository", "").lower() for path in PLUGINS.glob("*.json")}
+    listed |= {plugin["repository"].lower() for plugin in ignored}
     written = 0
     for topic in topics:
         for repo in search_repositories(f"topic:{topic} archived:false"):
@@ -258,7 +262,7 @@ def discover(topics: list[str], skipped: set[str] | None = None) -> int:
                 print(f"skip {url}: {error}")
                 continue
             if entry["id"] in skipped:
-                print(f"skip {url}: {entry['id']} was taken out of the pull request")
+                print(f"skip {url}: {entry['id']} is ignored or was taken out of the pull request")
                 continue
             path = PLUGINS / f"{entry['id']}.json"
             if path.exists():

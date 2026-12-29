@@ -79,7 +79,8 @@ Once a week the **discover** workflow looks for repositories with the topics `de
 and aren't listed yet, and puts their entries in one pull request; while that is open, new finds are
 added to it. Give your repository one of these topics to be found. Nothing is listed until a maintainer
 merges it. Maintainers: remove an entry from that branch to keep it out of the pull request. An entry whose release was deleted while it waited gets
-the newest release.
+the newest release. [`tools/discover-ignore.json`](tools/discover-ignore.json) keeps plugins out for good,
+each with the reason; delete a line there and the next run finds the plugin again.
 
 ### Updating
 
