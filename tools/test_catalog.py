@@ -186,12 +186,36 @@ class DiscoverTests(unittest.TestCase):
         found = UpdateTests.entry("1.0", "v1", "a" * 64)
 
         # Act
-        with (mock.patch.object(catalog, "PLUGINS", plugins), mock.patch.object(catalog, "entry_from_release", return_value=found),
+        with (mock.patch.object(catalog, "PLUGINS", plugins), mock.patch.object(catalog, "load", return_value=[]),
+              mock.patch.object(catalog, "entry_from_release", return_value=found),
               mock.patch.object(catalog, "search_repositories", return_value=repositories(1))):
             catalog.discover(["topic"], {PLUGIN_ID})
 
         # Assert
         self.assertEqual(list(plugins.iterdir()), [])
+
+    def test_discover_ignored_repository_is_not_looked_up(self):
+        # Arrange
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        plugins = pathlib.Path(folder.name)
+        ignored = [{"id": PLUGIN_ID, "repository": repositories(1)[0]["html_url"].upper()}]
+
+        # Act
+        with (mock.patch.object(catalog, "PLUGINS", plugins), mock.patch.object(catalog, "load", return_value=ignored),
+              mock.patch.object(catalog, "entry_from_release") as looked_up,
+              mock.patch.object(catalog, "search_repositories", return_value=repositories(1))):
+            catalog.discover(["topic"])
+
+        # Assert
+        looked_up.assert_not_called()
+
+    def test_ignored_every_plugin_has_an_id_a_repository_and_a_reason(self):
+        # Act
+        incomplete = [plugin for plugin in catalog.load(catalog.IGNORED) if not (plugin.get("id") and plugin.get("repository") and plugin.get("reason"))]
+
+        # Assert
+        self.assertEqual(incomplete, [])
 
 
 class RenewTests(unittest.TestCase):
