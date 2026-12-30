@@ -1,9 +1,9 @@
 {
   "id": "com.visualdeck.vs",
-  "version": "0.4.0.0",
-  "download_url": "https://github.com/remostirnimann/VisualDeck/releases/download/v0.4.0/VisualDeck-0.4.0.streamDeckPlugin",
-  "sha256": "4f7888ff8975f5ed1528aa933652589f26d856c36783632d0e6807bb43aeb66a",
+  "version": "0.5.0.0",
+  "download_url": "https://github.com/remostirnimann/VisualDeck/releases/download/v0.5.0/VisualDeck-0.5.0.streamDeckPlugin",
+  "sha256": "26ccd0dd102cdf13c1970bab97873c7254301f2da58971f490716ffa27955897",
   "name": "VisualDeck",
   "author": "VisualDeck",
-  "description": "Controls Visual Studio (debugging, build, editor) through a Visual Studio extension, without keyboard emulation. Includes an instance switcher and a debug overview."
+  "description": "Controls Visual Studio and VS Code (debugging, build, editor) through IDE extensions, without keyboard emulation. Includes an instance switcher and a debug overview."
 }
