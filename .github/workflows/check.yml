@@ -2,10 +2,10 @@ name: check
 
 # Checks the plugin entries a pull request adds or changes: the fields, the package (checksum, id
 # and version) and that DeckHost loads it (DeckHost --check-plugin, from DeckHost's latest release).
-# Shared layouts (layouts/) are checked for their form and for anything private.
+# Shared layouts (layouts/) and USB devices (devices/) are checked for their form and for anything private.
 on:
   pull_request:
-    paths: ["plugins/**", "layouts/**", "tools/**", "mirror/**", ".github/workflows/mirror.yml"]
+    paths: ["plugins/**", "layouts/**", "devices/**", "tools/**", "mirror/**", ".github/workflows/mirror.yml"]
 
 permissions:
   contents: read
@@ -36,6 +36,9 @@ jobs:
 
       - name: Shared layouts
         run: python3 -I tools/layouts.py check
+
+      - name: Shared USB devices
+        run: python3 -I tools/devices.py check
 
       - name: Packages (download, checksum, DeckHost loads them)
         if: steps.changed.outputs.files != ''

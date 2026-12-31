@@ -177,6 +177,28 @@ Shared layouts may be used, changed and shared by everyone
 Say no to commands that download something and run it, to addresses that aren't what the name says, and to
 names or texts you wouldn't want in DeckHost.
 
+## Shared USB devices
+
+[`devices/`](devices) has the button boxes, pedals and pads people taught DeckHost in its device creator. When somebody
+plugs one in, DeckHost recognizes it by its USB ids and offers it, so nobody has to teach it the same device again.
+
+1. In DeckHost, open **Device button → Add a USB device** and click **Share…** next to your device. DeckHost asks for the
+   maker and the model, shows what goes along, and opens the **Share a USB device** form here.
+2. The **share-device** workflow checks it (`tools/devices.py`) and makes a pull request that lists its keys and knobs.
+   When something is wrong it says so on the issue; edit the issue to try again.
+3. A maintainer merges it, and the **publish** workflow puts all devices in `devices.json`.
+
+**One file per real device.** The file's name is the maker and the model (`acme-foot-pedal-fp3.json`), so sharing a device
+that is listed already improves that one. A device is only data: nothing in it runs. It is for devices that send keys and
+knobs; one with screens or lights needs a device plugin.
+
+Shared devices may be used, changed and shared by everyone
+([CC0](https://creativecommons.org/publicdomain/zero/1.0/)). To have yours removed, open an issue.
+
+**For maintainers:** check that the maker and the model are the ones on the real device, not a name somebody made up. When the
+pull request warns about another device with the same USB ids, find out if it is the same one under another name: cheap pads
+often share their USB ids, and then both may be listed.
+
 ## Rules
 
 - The plugin works with the current DeckHost and does what its description says.
