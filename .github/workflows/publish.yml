@@ -36,6 +36,8 @@ jobs:
       - run: python3 tools/catalog.py build site/catalog.json --overrides overrides/updates
       # What people shared from DeckHost (Ready-made, More made by other people).
       - run: python3 -I tools/layouts.py build site/layouts.json
+      # The USB devices people taught DeckHost, which it recognizes when they are plugged in.
+      - run: python3 -I tools/devices.py build site/devices.json
       # The Elgato mirror (mirror workflow): its catalog, notice and icons, when it has run.
       - name: Mirror
         run: |

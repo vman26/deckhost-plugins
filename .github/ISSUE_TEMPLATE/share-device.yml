@@ -1,0 +1,52 @@
+name: Share a USB device
+description: Share a USB device you taught DeckHost. Start in DeckHost with Share; it fills this in.
+title: "Share device: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        In DeckHost, open **Device button → Add a USB device** and click **Share…** next to your device. That shows what goes
+        along, and opens this form. A workflow then checks the device and makes a pull request; a maintainer looks at it,
+        and after that DeckHost recognizes the device for everyone who plugs one in. This issue is public.
+  - type: input
+    id: maker
+    attributes:
+      label: Maker
+      description: The brand on the device.
+      placeholder: Acme
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      description: The name or number on the device or its box, not a name of your own.
+      placeholder: Foot Pedal FP3
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Good to know
+      description: For example a mode it has to be in, or another brand that sells the same device.
+  - type: input
+    id: author
+    attributes:
+      label: Taught by
+      description: A name everyone may see. Leave it empty to share it without one.
+  - type: textarea
+    id: device
+    attributes:
+      label: Device
+      description: The text DeckHost made, starting with DHD1. When it isn't here yet, it is on your clipboard, so paste it.
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Before you share it
+      options:
+        - label: I pressed every key and turned every knob in DeckHost, and the right one lit up.
+          required: true
+        - label: Everyone may use, change and share this description (CC0).
+          required: true

@@ -63,25 +63,26 @@ def load(path: pathlib.Path) -> dict:
 # ---------------------------------------------------------------- reading an issue
 
 
-def unpack(text: str) -> dict:
-    """The layout in a text with a DHL1: code."""
-    match = CODE.search(text)
+def unpack(text: str, pattern: re.Pattern = CODE, what: str = "layout") -> dict:
+    """What is packed in a text with a DHL1: code (tools/devices.py has a code of its own)."""
+    match = pattern.search(text)
     if match is None:
-        raise LayoutError("There is no layout in it. Copy it in DeckHost with Share on GitHub, and paste all of it in the field Layout.")
+        raise LayoutError(f"There is no {what} in it. Copy it in DeckHost with Share on GitHub, and paste all of it in the field {what.capitalize()}.")
+    unreadable = f"The {what} can't be read. Paste it again, all of it."
     code = re.sub(r"\s", "", match.group(1))
     try:
         unzip = zlib.decompressobj()
         data = unzip.decompress(base64.urlsafe_b64decode(code + "=" * (-len(code) % 4)), LARGEST + 1)
         if len(data) > LARGEST:
-            raise LayoutError("The layout is too large.")
+            raise LayoutError(f"The {what} is too large.")
         if not unzip.eof:
-            raise LayoutError("A part of the layout is missing. Paste all of it.")
-        layout = json.loads(data.decode("utf-8"))
+            raise LayoutError(f"A part of the {what} is missing. Paste all of it.")
+        packed = json.loads(data.decode("utf-8"))
     except (zlib.error, binascii.Error, ValueError, RecursionError) as error:
-        raise LayoutError("The layout can't be read. Paste it again, all of it.") from error
-    if not isinstance(layout, dict):
-        raise LayoutError("The layout can't be read. Paste it again, all of it.")
-    return layout
+        raise LayoutError(unreadable) from error
+    if not isinstance(packed, dict):
+        raise LayoutError(unreadable)
+    return packed
 
 
 def fields(body: str) -> dict[str, str]:
