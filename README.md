@@ -158,6 +158,25 @@ changed since the last run, at most 200 a run.
 A catalog entry may give `platforms` itself (`["windows", "macos", "linux"]`); leave it out and the
 package's manifest decides. A DeckHost plugin without `platforms` runs everywhere DeckHost does.
 
+## Shared layouts
+
+[`layouts/`](layouts) has the pages and profiles people share from DeckHost. DeckHost shows them under
+**Ready-made → More, made by other people**.
+
+1. In DeckHost, right-click a page or profile and choose **Share…**. DeckHost takes out passwords, texts to type,
+   pictures and files of your computer, shows what goes along, and opens the **Share a layout** form here.
+2. The **share-layout** workflow checks the layout again (`tools/layouts.py`) and makes a pull request that lists
+   the plugins it uses and everything its keys start, open, send or type. When something is wrong it says so on
+   the issue; edit the issue to try again.
+3. A maintainer reads that list and merges it. The **publish** workflow puts all layouts in `layouts.json`.
+
+Shared layouts may be used, changed and shared by everyone
+([CC0](https://creativecommons.org/publicdomain/zero/1.0/)). To have yours removed, open an issue.
+
+**For maintainers:** merge only when you know what every line under *What its keys start, open, send or type* does.
+Say no to commands that download something and run it, to addresses that aren't what the name says, and to
+names or texts you wouldn't want in DeckHost.
+
 ## Rules
 
 - The plugin works with the current DeckHost and does what its description says.

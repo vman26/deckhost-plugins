@@ -1,0 +1,73 @@
+name: share-layout
+
+# Makes a pull request from a "Share a layout" issue: the layout is unpacked, checked (tools/layouts.py) and written to
+# layouts/<name>-<issue number>.json, and the pull request says what it uses and runs. Changing the issue makes it again.
+# Nothing is listed until a maintainer merges it. The issue is anyone's text: it only reaches the tool as an environment variable.
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: share-layout-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  share:
+    if: github.event.issue.state == 'open' && startsWith(github.event.issue.title, 'Share layout:')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: The layout
+        id: layout
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          if ! python3 -I tools/layouts.py from-issue "$ISSUE" > result.txt; then
+            { cat result.txt; printf '\nEdit the issue to try again.\n'; } > comment.md
+            gh issue comment "$ISSUE" --body-file comment.md
+            echo "::error::The layout can't be added; the reason is on the issue."
+            exit 1
+          fi
+          echo "file=$(cat result.txt)" >> "$GITHUB_OUTPUT"
+
+      - name: The pull request
+        env:
+          FILE: ${{ steps.layout.outputs.file }}
+        run: |
+          branch="layout/$ISSUE"
+          id="$(basename "$FILE" .json)"
+          {
+            printf 'Shared in #%s. Closes #%s.\n\n' "$ISSUE" "$ISSUE"
+            python3 -I tools/layouts.py summary "$FILE"
+          } > body.md
+          # GitHub takes 65,536 characters.
+          if [[ "$(wc -m < body.md)" -gt 60000 ]]; then
+            printf 'Shared in #%s. Closes #%s.\n\nToo much to list here: read the file, or run `python3 tools/layouts.py summary %s`.\n' "$ISSUE" "$ISSUE" "$FILE" > body.md
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add "$FILE"
+          git commit -m "Add the layout $id" -m "From #$ISSUE"
+          git push --force origin "$branch"
+          number="$(gh pr list --state open --head "$branch" --json number --jq '.[0].number // ""')"
+          if [[ -n "$number" ]]; then
+            gh pr edit "$number" --title "Add the layout $id" --body-file body.md
+            exit 0
+          fi
+          if ! pr="$(gh pr create --head "$branch" --title "Add the layout $id" --body-file body.md)"; then
+            # Actions may not be allowed to open pull requests (Settings > Actions > General): link the branch instead.
+            pr="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/${{ github.event.repository.default_branch }}...$branch?expand=1"
+            echo "::warning::Could not open the pull request. Open it from $pr"
+          fi
+          echo "$pr"
+          gh issue comment "$ISSUE" --body "Thanks for sharing! A maintainer looks at it in $pr. Once that is merged, it is in DeckHost under Ready-made."
