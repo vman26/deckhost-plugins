@@ -1,0 +1,42 @@
+name: Share a layout
+description: Share a page or profile from DeckHost. Start in DeckHost with Share; it fills this in.
+title: "Share layout: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        In DeckHost, right-click a page or profile in the list on the left and choose **Share…**. That shows what goes
+        along, and opens this form. A workflow then checks the layout and makes a pull request; a maintainer
+        looks at it, and after that everyone finds it in DeckHost under **Ready-made**. This issue is public.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      placeholder: Photoshop retouching
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What it is for
+  - type: input
+    id: author
+    attributes:
+      label: Made by
+      description: A name everyone may see. Leave it empty to share it without one.
+  - type: textarea
+    id: layout
+    attributes:
+      label: Layout
+      description: The text DeckHost made, starting with DHL1. When it isn't here yet, it is on your clipboard, so paste it.
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Before you share it
+      options:
+        - label: I made this layout, and everyone may use, change and share it (CC0).
+          required: true
+        - label: I looked at what goes along in DeckHost, and there is nothing private in it.
+          required: true
