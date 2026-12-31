@@ -1,8 +1,8 @@
 {
   "id": "com.stan.spotify",
-  "version": "2.5.0.0",
-  "download_url": "https://github.com/StanvanDaalen/streamdeck-plugins/releases/download/v1.1.143/BetterSpotifyDial.streamDeckPlugin",
-  "sha256": "787ab06c4e1bca5e1110437262aa47451a3b466fb8dd941980d4498496045c0a",
+  "version": "2.6.4.0",
+  "download_url": "https://github.com/StanvanDaalen/streamdeck-plugins/releases/download/v1.1.144/BetterSpotifyDial.streamDeckPlugin",
+  "sha256": "c85e475f165c8069d0d21528a8875d426c42737e87a00a6f1b47fc14b2a14b18",
   "name": "Better Spotify",
   "author": "Stan",
   "description": "Spotify on Stream Deck: a dial like the official plugin with your own action for every click, lyrics, the queue, and a key for everything."
